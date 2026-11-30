@@ -523,3 +523,43 @@ Title: Remote sensing technology-supported comprehensive forestry ...
 Snippet: 3 days ago ... Remote sensing technology-supported comprehensive forestry management: focus on monitoring methods, challenges, and prospects in forests.
 Link: https://acquire.cqu.edu.au/articles/journal_contribution/Remote_sensing_technology-supported_comprehensive_forestry_management_focus_on_monitoring_methods_challenges_and_prospects_in_forests/35069743
 ----------------------------------------
+Date Scraped: 2026-11-30
+Title: Drone lidar forest mapping from canopy to terrain - Facebook
+Snippet: 6 days ago ... ... outbreaks of pests and infection. Such monitoring ... https: //thedronelifenj.com/drone-lidar-vegetation/ #lidar #landdevelopment #development #drones.
+Link: https://www.facebook.com/dronestechlab/posts/a-forest-may-appear-as-one-continuous-stretch-of-green-from-above-but-beneath-th/1204830688544002/
+----------------------------------------
+Date Scraped: 2026-11-30
+Title: Drone-based LiDAR for monitoring cherry tree canopies
+Snippet: Nov 19, 2026 ... “Plant area index estimation from UAV LiDAR time-series over cherry orchards. ... In Chile, Agroseguros offers 100% subsidized insurance against fruit fly ...
+Link: https://cherrytimes.it/en/news/lidar-pai-cherry-orchards-southeastern-france-canopy
+----------------------------------------
+Date Scraped: 2026-11-30
+Title: GEO-S LiDAR Forestry: 3D Forest to Single Tree Stem Analysis
+Snippet: Nov 22, 2026 ... #drones #lidar #survey #mapping #dronesurvey #dronemapping #forestry #esri #djienterprise.
+Link: https://www.facebook.com/geo.shpk/posts/from-300-hectares-to-a-single-tree-scanned-at-a-flight-altitude-of-250-metres-wi/1157621226616276/
+----------------------------------------
+Date Scraped: 2026-11-30
+Title: Drovid: How Wildfire Detection Drones Help Protect Forests Worldwide
+Snippet: Nov 2, 2026 ... From a Patagonian wildfire to a globally protected trademark · AI-powered wildfire risk detection · Field-testing wildfire-detection drone technology · Protecting ...
+Link: https://www.upov.int/en/web/ip-advantage/w/stories/drovid-from-a-patagonian-wildfire-to-a-globally-protected-trademark
+----------------------------------------
+Date Scraped: 2026-11-30
+Title: Haimanote Bayabil - UF/IFAS Agricultural and Biological Engineering
+Snippet: 7 days ago ... His group integrates field experimentation, sensor networks, UAV and satellite remote sensing, hydrologic and crop modeling, and machine learning to ...
+Link: https://abe.ufl.edu/people/faculty/haimanote-bayabil/
+----------------------------------------
+Date Scraped: 2026-11-30
+Title: Remote Sensing UAVs - Global Strategic Business Report 2026 ...
+Snippet: 6 days ago ... Precision agriculture remains a major source of demand. Farmers and agricultural enterprises use UAV-based remote sensing for crop monitoring, soil analysis ...
+Link: https://finance.yahoo.com/technology/articles/remote-sensing-uavs-global-strategic-150800030.html
+----------------------------------------
+Date Scraped: 2026-11-30
+Title: A High-Resolution UAV Benchmark Dataset and Baseline ... - arXiv
+Snippet: 8 days ago ... Tian, “Bamforests: Bamberg benchmark forest dataset of individual tree crowns in very-high-resolution uav images,” Remote Sensing, vol. 16, no. 11, p. 1935 ...
+Link: https://arxiv.org/html/2611.30888v1
+----------------------------------------
+Date Scraped: 2026-11-30
+Title: A Remote Sensing-Based Framework for Detecting and Monitoring ...
+Snippet: Nov 13, 2026 ... A Remote Sensing-Based Framework for Detecting and Monitoring Brown Spot Needle Blight Symptoms in Pine Forests ... UAV multispectral classification achieved ...
+Link: https://auetd.auburn.edu/handle/10415/10668
+----------------------------------------
