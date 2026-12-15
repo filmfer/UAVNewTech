@@ -498,3 +498,33 @@ Title: Remote sensing of invasive alien plant species - ScienceDirect.com
 Snippet: 9 hours ago ... ... UAV-mounted sensors under UAV. Reported overall accuracy (OA) values were ... ) in forest ecosystems using Indian remote sensing satellite data. Int. J ...
 Link: https://www.sciencedirect.com/science/article/pii/S2352938526003678
 ----------------------------------------
+Date Scraped: 2026-12-15
+Title: DJI Matrice 5T - Masterdrone
+Snippet: Nov 17, 2026 ... DJI Matrice 5T: professional drone with 1K thermal camera, LiDAR and night vision. Up to 59 minutes of flight time for inspections and search and rescue.
+Link: https://www.masterdrone.it/en/products/dji-matrice-5t
+----------------------------------------
+Date Scraped: 2026-12-15
+Title: Dense foliage hides what a forest survey needs to measure ...
+Snippet: 5 days ago ... #drones #survey #mapping #lidar #pointcloud #forestry #djienterprise.
+Link: https://www.facebook.com/DJIEnterpriseOfficial/posts/dense-foliage-hides-what-a-forest-survey-needs-to-measure-mellanskog-used-the-dj/1659813255944713/
+----------------------------------------
+Date Scraped: 2026-12-15
+Title: LiDAR in precision agriculture for orchards and perennial tree crops
+Snippet: Nov 15, 2026 ... Among the available sensing technologies, Light Detection and Ranging (LiDAR) has emerged as a particularly valuable tool for perennial tree cropping systems.
+Link: https://www.sciencedirect.com/science/article/abs/pii/S0168169926006447
+----------------------------------------
+Date Scraped: 2026-12-15
+Title: AI Firefighting Drones Are Taking Off in the Wildfire-Prone West
+Snippet: 8 days ago ... Several communities in California and Colorado are deploying autonomous aircraft to stop destructive fires. ... As a fire ignites on farmland north of San ...
+Link: https://www.bloomberg.com/news/features/2026-12-07/how-ai-firefighting-drones-are-fighting-wildfires-out-west
+----------------------------------------
+Date Scraped: 2026-12-15
+Title: A Forest Fire and Smoke Detection Algorithm Based on Improved ...
+Snippet: 2 days ago ... To address the issue of low accuracy such as false detections and missed detections in forest fire and smoke detection from a drone perspective, ...
+Link: https://ieeexplore.ieee.org/document/11559810/
+----------------------------------------
+Date Scraped: 2026-12-15
+Title: Remote Sensing UAVs - Global Strategic Business Report
+Snippet: Nov 24, 2026 ... Precision agriculture remains a major source of demand. Farmers and agricultural enterprises use UAV-based remote sensing for crop monitoring, soil analysis ...
+Link: https://www.globenewswire.com/news-release/2026/11/24/3409481/28124/en/remote-sensing-uavs-global-strategic-business-report-2026-2032-featuring-aerovironment-boeing-elbit-systems-and-general-atomics.html
+----------------------------------------
