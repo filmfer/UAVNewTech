@@ -528,3 +528,38 @@ Title: Remote Sensing UAVs - Global Strategic Business Report
 Snippet: Nov 24, 2026 ... Precision agriculture remains a major source of demand. Farmers and agricultural enterprises use UAV-based remote sensing for crop monitoring, soil analysis ...
 Link: https://www.globenewswire.com/news-release/2026/11/24/3409481/28124/en/remote-sensing-uavs-global-strategic-business-report-2026-2032-featuring-aerovironment-boeing-elbit-systems-and-general-atomics.html
 ----------------------------------------
+Date Scraped: 2026-12-21
+Title: Kingsmen Completes Drone Airborne Magnetic and LiDAR Surveys ...
+Snippet: 4 days ago ... MWH's UAV LiDAR system utilized a heavy-lift drone platform paired with a ... outbreaks of viruses and infectious diseases; risks related to negative ...
+Link: https://www.otcmarkets.com/stock/KNGRF/news/Kingsmen-Completes-Drone-Airborne-Magnetic-and-LiDAR-Surveys-Las-Coloradas-Project-Chihuahua-Mexico?id=545782
+----------------------------------------
+Date Scraped: 2026-12-21
+Title: Kingsmen Completes Drone Airborne Magnetic and LiDAR Surveys ...
+Snippet: 4 days ago ... MWH's UAV LiDAR system utilized a heavy-lift drone platform paired with a ... outbreaks of viruses and infectious diseases; risks related to negative ...
+Link: https://markets.businessinsider.com/release/329214/kingsmen-completes-drone-airborne-magnetic-and-lidar-surveys-las-coloradas-project-chihuahua-mexico-shmc7e
+----------------------------------------
+Date Scraped: 2026-12-21
+Title: Innoviz LiDAR Successfully Integrated with Octave Coda Spatial
+Snippet: Dec 8, 2026 ... Agriculture · Chemical · Construction & Building · General Manufacturing ... LiDAR technology across critical infrastructure and other security-focused markets.".
+Link: https://www.prnewswire.com/news-releases/innoviz-lidar-successfully-integrated-with-octave-coda-spatial-302960380.html
+----------------------------------------
+Date Scraped: 2026-12-21
+Title: Topography Analysis for Precision Agriculture | GeoPard Tutorials ...
+Snippet: Nov 22, 2026 ... ... LIDAR. This allows GeoPard to provide the best possible topography analytics. See the interactive topography analytics page on geopard.tech: Topography ...
+Link: https://docs.geopard.tech/geopard-tutorials/product-tour-web-app/topography-analysis-for-precision-agriculture
+----------------------------------------
+Date Scraped: 2026-12-21
+Title: Fire Detection Automation in Search Drones Using a Modified ...
+Snippet: 22 hours ago ... Drones have become a key component in current search and rescue applications such as wildfire detection. The accurate detection of fire in forests plays a ...
+Link: https://ieeexplore.ieee.org/document/11004293/
+----------------------------------------
+Date Scraped: 2026-12-21
+Title: Drones in Wildfire Response (COLLARIS2 Webinar)
+Snippet: Dec 4, 2026 ... ... forest fires fighting in the Netherlands ... Topics included regulatory requirements and BVLOS permissions, the detection and handling of private drones ...
+Link: https://civil-protection-knowledge-network.europa.eu/news/lessons-field-drones-wildfire-response-collaris2-webinar
+----------------------------------------
+Date Scraped: 2026-12-21
+Title: UAV-Based Remote Sensing for Forest Health Monitoring - MDPI
+Snippet: 8 hours ago ... Novel applications in remote sensing of forest health using UAVs;; The modeling and estimation of forest disturbances using UAVs;; Enhanced forest inventories ...
+Link: https://www.mdpi.com/journal/remotesensing/special_issues/8J58RWLYXT
+----------------------------------------
