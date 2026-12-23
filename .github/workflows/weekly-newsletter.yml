@@ -26,6 +26,8 @@ jobs:
         env:
           EMAIL_USER: ${{ secrets.EMAIL_USER }}
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           WEBAPP_URL: ${{ secrets.WEBAPP_URL }}
           NEWSLETTER_API_SECRET: ${{ secrets.NEWSLETTER_API_SECRET }}
         run: python newsletter.py

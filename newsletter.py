@@ -16,6 +16,7 @@ import json
 import os
 import smtplib
 import ssl
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from email.mime.multipart import MIMEMultipart
@@ -33,6 +34,10 @@ PREVIEW_HTML = BASE_DIR / "newsletter_preview.html"
 EMAIL_SENDER = os.getenv("EMAIL_USER", "").strip()
 EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "").strip()
 FALLBACK_RECEIVER = os.getenv("EMAIL_RECEIVER", "").strip() or EMAIL_SENDER
+
+BREVO_API_KEY = os.getenv("BREVO_API_KEY", "").strip()
+RESEND_API_KEY = os.getenv("RESEND_API_KEY", "").strip()
+RESEND_FROM = os.getenv("RESEND_FROM", "UAVNewTech <onboarding@resend.dev>").strip()
 
 WEBAPP_URL = os.getenv("WEBAPP_URL", "https://uavnewtech.vercel.app").rstrip("/")
 NEWSLETTER_API_SECRET = os.getenv("NEWSLETTER_API_SECRET", "").strip()
@@ -441,6 +446,176 @@ def send_individual_emails(curated: Dict[str, List[Dict[str, Any]]], subscribers
     print(f"Delivery complete: {sent_count} sent, {failed_count} failed.")
 
 
+def send_via_brevo_https(
+    curated: Dict[str, List[Dict[str, Any]]],
+    subscribers: List[Dict[str, str]],
+    now: datetime,
+    subject: str,
+) -> bool:
+    """Delivers individual emails over HTTPS port 443 via Brevo API (never blocked in CI)."""
+    if not BREVO_API_KEY:
+        return False
+
+    sender_email = EMAIL_SENDER or "filmfer@gmail.com"
+    sent = 0
+    failed = 0
+    for sub in subscribers:
+        recipient = (sub.get("email") or "").strip()
+        unsub_url = (sub.get("unsubscribe_url") or f"{WEBAPP_URL}/unsubscribe").strip()
+        if not recipient:
+            continue
+
+        html_body = generate_newsletter_html(curated, unsubscribe_url=unsub_url, issue_date=now)
+        plain_fallback = (
+            f"UAVNewTech Weekly Research Briefing ({now.strftime('%B %d, %Y')})\n"
+            f"View the full categorized archive: {WEBAPP_URL}\n"
+            f"Unsubscribe: {unsub_url}\n"
+        )
+        payload = json.dumps({
+            "sender": {"name": "UAVNewTech Research Briefing", "email": sender_email},
+            "to": [{"email": recipient}],
+            "subject": subject,
+            "htmlContent": html_body,
+            "textContent": plain_fallback,
+            "headers": {
+                "List-Unsubscribe": f"<{unsub_url}>",
+                "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+            },
+        }).encode("utf-8")
+
+        req = urllib.request.Request(
+            "https://api.brevo.com/v3/smtp/email",
+            data=payload,
+            headers={
+                "api-key": BREVO_API_KEY,
+                "Content-Type": "application/json",
+                "Accept": "application/json",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=20, context=SSL_CONTEXT):
+                sent += 1
+        except Exception:
+            failed += 1
+
+    print(f"Brevo HTTPS delivery complete: {sent} sent, {failed} failed.")
+    return True
+
+
+def send_via_resend_https(
+    curated: Dict[str, List[Dict[str, Any]]],
+    subscribers: List[Dict[str, str]],
+    now: datetime,
+    subject: str,
+) -> bool:
+    """Delivers individual emails over HTTPS port 443 via Resend API (never blocked in CI)."""
+    if not RESEND_API_KEY:
+        return False
+
+    sent = 0
+    failed = 0
+    for sub in subscribers:
+        recipient = (sub.get("email") or "").strip()
+        unsub_url = (sub.get("unsubscribe_url") or f"{WEBAPP_URL}/unsubscribe").strip()
+        if not recipient:
+            continue
+
+        html_body = generate_newsletter_html(curated, unsubscribe_url=unsub_url, issue_date=now)
+        plain_fallback = (
+            f"UAVNewTech Weekly Research Briefing ({now.strftime('%B %d, %Y')})\n"
+            f"View the full categorized archive: {WEBAPP_URL}\n"
+            f"Unsubscribe: {unsub_url}\n"
+        )
+        payload = json.dumps({
+            "from": RESEND_FROM,
+            "to": [recipient],
+            "subject": subject,
+            "html": html_body,
+            "text": plain_fallback,
+            "headers": {
+                "List-Unsubscribe": f"<{unsub_url}>",
+                "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+            },
+        }).encode("utf-8")
+
+        req = urllib.request.Request(
+            "https://api.resend.com/emails",
+            data=payload,
+            headers={
+                "Authorization": f"Bearer {RESEND_API_KEY}",
+                "Content-Type": "application/json",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=20, context=SSL_CONTEXT):
+                sent += 1
+        except Exception:
+            failed += 1
+
+    print(f"Resend HTTPS delivery complete: {sent} sent, {failed} failed.")
+    return True
+
+
+def send_via_vercel_relay(
+    curated: Dict[str, List[Dict[str, Any]]],
+    now: datetime,
+    subject: str,
+) -> bool:
+    """
+    Zero-egress delivery via Vercel /api/internal/send-newsletter over HTTPS port 443.
+    Subscriber emails never leave Vercel's runtime.
+    """
+    if not WEBAPP_URL or not NEWSLETTER_API_SECRET:
+        return False
+
+    html_template = generate_newsletter_html(
+        curated, unsubscribe_url="{{UNSUBSCRIBE_URL}}", issue_date=now
+    )
+    text_template = (
+        f"UAVNewTech Weekly Research Briefing ({now.strftime('%B %d, %Y')})\n"
+        f"View the full categorized archive: {WEBAPP_URL}\n"
+        "Unsubscribe: {{UNSUBSCRIBE_URL}}\n"
+    )
+    payload = json.dumps({
+        "subject": subject,
+        "html_template": html_template,
+        "text_template": text_template,
+    }).encode("utf-8")
+
+    req = urllib.request.Request(
+        f"{WEBAPP_URL}/api/internal/send-newsletter",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {NEWSLETTER_API_SECRET}",
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "User-Agent": "UAVNewTech-Mailer/2.0",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=55, context=SSL_CONTEXT) as resp:
+            result = json.loads(resp.read().decode("utf-8"))
+            if result.get("ok"):
+                print(
+                    f"Vercel zero-egress delivery complete: "
+                    f"{result.get('sent', 0)} sent, {result.get('failed', 0)} failed."
+                )
+                return True
+    except urllib.error.HTTPError as exc:
+        if exc.code == 503:
+            print("Vercel email transport not configured yet; falling back to local transport.")
+            return False
+        print(f"Vercel relay returned HTTP {exc.code}; falling back.")
+        return False
+    except Exception as exc:
+        print(f"Vercel relay unavailable ({exc}); falling back.")
+        return False
+    return False
+
+
 def main() -> None:
     print("Loading curated scientific & editorial articles...")
     curated = load_curated_articles()
@@ -451,12 +626,25 @@ def main() -> None:
 
     print(f"Selected {len(curated['scientific'])} scientific papers and {len(curated['editorial'])} editorials.")
 
+    now = datetime.now(timezone.utc)
+    subject = f"UAVNewTech Weekly — Research Briefing ({now.strftime('%b %d, %Y')})"
+
     # Write clean public preview (zero subscriber data)
-    preview_html = generate_newsletter_html(curated, unsubscribe_url=f"{WEBAPP_URL}/unsubscribe")
+    preview_html = generate_newsletter_html(curated, unsubscribe_url=f"{WEBAPP_URL}/unsubscribe", issue_date=now)
     PREVIEW_HTML.write_text(preview_html, encoding="utf-8")
     print(f"Saved editorial preview to {PREVIEW_HTML.name}.")
 
+    # 1. Preferred: Zero-egress delivery through Vercel (subscriber emails never leave Vercel)
+    if send_via_vercel_relay(curated, now, subject):
+        return
+
+    # 2. Otherwise fetch subscribers over TLS and deliver via HTTPS API (Brevo/Resend) or SMTP
     subscribers = fetch_subscribers_securely()
+    if send_via_brevo_https(curated, subscribers, now, subject):
+        return
+    if send_via_resend_https(curated, subscribers, now, subject):
+        return
+
     send_individual_emails(curated, subscribers)
 
 

@@ -17,7 +17,98 @@ function getTransporter() {
 }
 
 export function isMailerConfigured(): boolean {
-  return Boolean(process.env.EMAIL_USER?.trim() && process.env.EMAIL_PASSWORD?.trim());
+  return Boolean(
+    process.env.BREVO_API_KEY?.trim() ||
+      process.env.RESEND_API_KEY?.trim() ||
+      (process.env.EMAIL_USER?.trim() && process.env.EMAIL_PASSWORD?.trim())
+  );
+}
+
+export interface IndividualEmailPayload {
+  to: string;
+  subject: string;
+  html: string;
+  text: string;
+  unsubscribeUrl: string;
+}
+
+/**
+ * Sends a single individual email (never CC/BCC) via the best available
+ * configured transport: Brevo HTTPS API -> Resend HTTPS API -> Gmail SMTP.
+ */
+export async function sendSingleEmail(payload: IndividualEmailPayload): Promise<boolean> {
+  const brevoKey = process.env.BREVO_API_KEY?.trim();
+  const senderEmail = process.env.EMAIL_USER?.trim() || "filmfer@gmail.com";
+
+  if (brevoKey) {
+    const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+      method: "POST",
+      headers: {
+        "api-key": brevoKey,
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        sender: { name: "UAVNewTech Research Briefing", email: senderEmail },
+        to: [{ email: payload.to }],
+        subject: payload.subject,
+        htmlContent: payload.html,
+        textContent: payload.text,
+        headers: {
+          "List-Unsubscribe": `<${payload.unsubscribeUrl}>`,
+          "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+        },
+      }),
+    });
+    if (!res.ok) {
+      throw new Error(`Brevo API error: HTTP ${res.status}`);
+    }
+    return true;
+  }
+
+  const resendKey = process.env.RESEND_API_KEY?.trim();
+  if (resendKey) {
+    const fromAddr =
+      process.env.RESEND_FROM?.trim() || "UAVNewTech <onboarding@resend.dev>";
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${resendKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from: fromAddr,
+        to: [payload.to],
+        subject: payload.subject,
+        html: payload.html,
+        text: payload.text,
+        headers: {
+          "List-Unsubscribe": `<${payload.unsubscribeUrl}>`,
+          "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+        },
+      }),
+    });
+    if (!res.ok) {
+      throw new Error(`Resend API error: HTTP ${res.status}`);
+    }
+    return true;
+  }
+
+  const setup = getTransporter();
+  if (!setup) return false;
+
+  await setup.transporter.sendMail({
+    from: `UAVNewTech Research Briefing <${setup.user}>`,
+    to: payload.to,
+    subject: payload.subject,
+    text: payload.text,
+    html: payload.html,
+    headers: {
+      "List-Unsubscribe": `<${payload.unsubscribeUrl}>`,
+      "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+    },
+  });
+  return true;
 }
 
 export async function sendWelcomeEmail(
@@ -25,8 +116,7 @@ export async function sendWelcomeEmail(
   unsubscribeUrl: string,
   archiveUrl: string
 ): Promise<boolean> {
-  const setup = getTransporter();
-  if (!setup) return false;
+  if (!isMailerConfigured()) return false;
 
   const html = `
   <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;max-width:560px;margin:0 auto;padding:32px 24px;color:#12161E;background:#FFFFFF;border:1px solid #E4E2DA;">
@@ -47,26 +137,20 @@ export async function sendWelcomeEmail(
     </p>
   </div>`;
 
-  await setup.transporter.sendMail({
-    from: `UAVNewTech Research Briefing <${setup.user}>`,
+  return sendSingleEmail({
     to: recipient,
     subject: "Welcome to UAVNewTech Weekly Research Briefing",
     text: `Subscription confirmed. Browse archive: ${archiveUrl}\nUnsubscribe anytime: ${unsubscribeUrl}`,
     html,
-    headers: {
-      "List-Unsubscribe": `<${unsubscribeUrl}>`,
-      "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
-    },
+    unsubscribeUrl,
   });
-  return true;
 }
 
 export async function sendUnsubscribeConfirmationEmail(
   recipient: string,
   signedRemovalUrl: string
 ): Promise<boolean> {
-  const setup = getTransporter();
-  if (!setup) return false;
+  if (!isMailerConfigured()) return false;
 
   const html = `
   <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;max-width:560px;margin:0 auto;padding:32px 24px;color:#12161E;background:#FFFFFF;border:1px solid #E4E2DA;">
@@ -83,12 +167,11 @@ export async function sendUnsubscribeConfirmationEmail(
     </p>
   </div>`;
 
-  await setup.transporter.sendMail({
-    from: `UAVNewTech Research Briefing <${setup.user}>`,
+  return sendSingleEmail({
     to: recipient,
     subject: "Confirm unsubscription from UAVNewTech",
     text: `Confirm removal (link expires in 30 minutes): ${signedRemovalUrl}`,
     html,
+    unsubscribeUrl: signedRemovalUrl,
   });
-  return true;
 }
