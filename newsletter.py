@@ -357,6 +357,39 @@ def generate_newsletter_html(
 </html>"""
 
 
+def open_smtp_connection(sender: str, password: str) -> smtplib.SMTP:
+    """
+    Connects to Gmail SMTP reliably from cloud CI runners (GitHub Actions):
+    tries STARTTLS on port 587 first (avoids port-465 drops on Azure runners),
+    then falls back to implicit TLS on port 465.
+    """
+    errors: List[str] = []
+
+    # 1. Try STARTTLS on port 587
+    try:
+        smtp = smtplib.SMTP("smtp.gmail.com", 587, timeout=30)
+        smtp.ehlo()
+        smtp.starttls(context=SSL_CONTEXT)
+        smtp.ehlo()
+        smtp.login(sender, password)
+        print("Connected to Gmail SMTP via STARTTLS (port 587).")
+        return smtp
+    except Exception as exc:
+        errors.append(f"port 587 STARTTLS: {exc}")
+
+    # 2. Fallback to implicit SSL on port 465
+    try:
+        smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30, context=SSL_CONTEXT)
+        smtp.ehlo()
+        smtp.login(sender, password)
+        print("Connected to Gmail SMTP via SSL (port 465).")
+        return smtp
+    except Exception as exc:
+        errors.append(f"port 465 SSL: {exc}")
+
+    raise RuntimeError(" ; ".join(errors))
+
+
 def send_individual_emails(curated: Dict[str, List[Dict[str, Any]]], subscribers: List[Dict[str, str]]) -> None:
     if not EMAIL_SENDER or not EMAIL_PASSWORD:
         print("EMAIL_USER or EMAIL_PASSWORD not set; skipping SMTP delivery.")
@@ -372,8 +405,7 @@ def send_individual_emails(curated: Dict[str, List[Dict[str, Any]]], subscribers
     failed_count = 0
 
     try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=SSL_CONTEXT) as smtp:
-            smtp.login(EMAIL_SENDER, EMAIL_PASSWORD)
+        with open_smtp_connection(EMAIL_SENDER, EMAIL_PASSWORD) as smtp:
             for sub in subscribers:
                 recipient = (sub.get("email") or "").strip()
                 unsub_url = (sub.get("unsubscribe_url") or f"{WEBAPP_URL}/unsubscribe").strip()
