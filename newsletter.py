@@ -102,9 +102,10 @@ def fetch_subscribers_securely() -> List[Dict[str, str]]:
             with urllib.request.urlopen(req, timeout=20, context=SSL_CONTEXT) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
                 subs = data.get("subscribers", [])
-                if isinstance(subs, list):
+                if isinstance(subs, list) and len(subs) > 0:
                     print(f"Fetched {len(subs)} active subscriber(s) securely via API.")
                     return subs
+                print("API returned 0 active subscribers; falling back to maintainer address.")
         except Exception as exc:
             print(f"Warning: could not fetch subscribers from API ({exc}).")
 
