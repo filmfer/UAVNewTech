@@ -1,565 +1,126 @@
-Date Scraped: 2026-09-07
-Title: Powering the Low-Altitude Economy with Intelligent Aerial ...
-Snippet: Aug 26, 2026 ... ... shaping the next generation of industry. #CHCNAV #UAV #IndustrialDrone #drones #LiDAR #vietnam. Log in. CHCNAV Reality Capture's post. CHCNAV Reality Capture.
-Link: https://www.facebook.com/61573828110402/posts/powering-the-low-altitude-economy-with-intelligent-aerial-technology-in-vietnamt/122203338848794270/
-----------------------------------------
-Date Scraped: 2026-09-07
-Title: How drone mapping can strengthen disaster-resilient urban planning
-Snippet: 7 days ago ... Research on UAV remote sensing and mapping highlights the importance of appropriate image acquisition, navigation, photogrammetry, LiDAR and data-processing ...
-Link: https://www.preventionweb.net/drr-community-voices/how-drone-mapping-can-strengthen-disaster-resilient-urban-planning
-----------------------------------------
-Date Scraped: 2026-09-07
-Title: Suzano Advances Forest Fire Detection With AI and Drones
-Snippet: 5 days ago ... Suzano combines AI, satellites and drones to detect forest fires faster and improve emergency response across its Brazilian forests.
-Link: https://www.paperadvance.com/mills-technologies/digital-automation/suzano-advances-forest-fire-detection-with-ai-and-drones.html
-----------------------------------------
-Date Scraped: 2026-09-07
-Title: Using drones for wildfire safety in Boundary Waters - Facebook
-Snippet: 7 days ago ... USDA forest service uses drones for wildfire detection. Mark ... Drones aid in wildfire detection with infrared technology. TN Wildland Fire. 1y · Public ...
-Link: https://www.facebook.com/SuperiorNF/posts/from-shoreline-to-fireline-a-boundary-waters-story-seriespart-5-the-eyes-in-the-/1529814752520631/
-----------------------------------------
-Date Scraped: 2026-09-14
-Title: The Annapurna Express on X
-Snippet: 5 days ago ... ... drones, LiDAR systems, Bailey bridges, epidemic-prevention supplies, DNA testing kits, underwater drones, portable generators among others.
-Link: https://x.com/i/status/2097629449982210467
-----------------------------------------
-Date Scraped: 2026-09-14
-Title: Palmer Engineering's GIS team uses data and technology for project ...
-Snippet: 4 days ago ... https://www.basemapconsulting.com/drone-lidar- data-processing #drones #surveying #lidar #photogrammetry #solar #construction #engineering · No photo ...
-Link: https://www.facebook.com/PalmerEngineering/posts/new-on-the-palmer-blog-more-than-maps-a-look-at-palmers-gis-teamgis-is-about-a-l/1604030261519250/
-----------------------------------------
-Date Scraped: 2026-09-14
-Title: "Integrating UAV-borne LiDAR and deep learning for large-scale ...
-Snippet: Sep 3, 2026 ... 57 likes, 2 comments - ccarbon.usp on September 3, 2026: ""Integrating UAV-borne LiDAR and deep learning for large-scale detection of productive macaw palms ...
-Link: https://www.instagram.com/p/Dc0rp-Sm1Hg/
-----------------------------------------
-Date Scraped: 2026-09-14
-Title: John Deere's GUSS Taps Ouster Lidar for Autonomous Orchard ...
-Snippet: Aug 28, 2026 ... This announcement is about more than technology. It is about scaling reliable solutions that make agricultural operations more resilient and sustainable.” Rev8 ...
-Link: https://www.globalagtechinitiative.com/in-field-technologies/robotics-automation/john-deeres-guss-taps-ouster-lidar-for-autonomous-orchard-sprayers/
-----------------------------------------
-Date Scraped: 2026-09-14
-Title: A Benchmark for Sensor Placement and Drone Routing for Wildfire ...
-Snippet: 4 days ago ... To address this, we introduce WFDroneBench, an open-source Python benchmarking library for early wildfire detection that integrates machine-learned risk maps ...
-Link: https://arxiv.org/html/2609.11829v1
-----------------------------------------
-Date Scraped: 2026-09-14
-Title: U of I researcher Phinehas Lampman developed a drone-based AI ...
-Snippet: Aug 28, 2026 ... Their device ensures accurate assessments while minimizing risks. 🛩️Unmanned Arial Vehicles for Wildfire Detection Locating new wildfires quickly plays a ...
-Link: https://www.facebook.com/uidaho/posts/u-of-i-researcher-phinehas-lampman-developed-a-drone-based-ai-system-that-predic/1483494860491817/
-----------------------------------------
-Date Scraped: 2026-09-14
-Title: (PDF) A Review on UAV-Based Applications for Precision Agriculture
-Snippet: 7 days ago ... outcomes of each method and the potential applications of each one in the farming operations. Keywords: remote sensing; IoT; UAV; UAS; Unmanned ...
-Link: https://www.researchgate.net/publication/337187714_A_Review_on_UAV-Based_Applications_for_Precision_Agriculture
-----------------------------------------
-Date Scraped: 2026-09-14
-Title: UAV LiDAR-Assisted Multi-Source Remote Sensing Estimation an
-Snippet: 2 days ago ... Downloadable! Accurate estimation of regional forest carbon storage is essential for assessing forest carbon sink capacity and supporting climate change ...
-Link: https://ideas.repec.org/a/gam/jsusta/v18y2026i18p9340-d2038988.html
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: Forest recovery assessments Drone Guide
-Snippet: Sep 8, 2026 ... Drought can weaken trees across large landscapes, while disease and insect outbreaks can cause progressive canopy decline and mortality. Drones can help ...
-Link: https://associationfordrones.com/drone-applications/daa_1781081318491
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: Weed mapping drones in South East Queensland, Australia?
-Snippet: 7 days ago ... UAV/Drone/USV & Lidar Mappin... 7.2K members. Join. What are methods for drone ... The trial operation took place at Rinyirru National Park, where known outbreaks ...
-Link: https://www.facebook.com/groups/dronemappingandsurveying/posts/1394302709559595/
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: based remote sensing is a promising tool for mapping these species ...
-Snippet: 6 days ago ... Threatening a keystone species: how climate and host phenology interact to trigger eruptive outbreaks ... #ccarbonusp #usp #esalq #lidar #uav #deeplearning # ...
-Link: https://www.instagram.com/p/DdUZJeqoHmU/
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: LiDAR in Precision Agriculture: 3D Farming Technology - LinkedIn
-Snippet: Sep 4, 2026 ... LiDAR in Precision Agriculture: The 3D Future of Farming From 3D crop mapping to smarter yield prediction, technology is making farming more precise, ...
-Link: https://www.linkedin.com/posts/mohammad-sami-mir-78b066232_lidar-agtech-precisionagriculture-activity-7501630424507645953-O6FL
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: Geospatial Technology: The Core Layers | CHCNAV
-Snippet: 1 day ago ... Explore CHC Navigation precision agriculture technology: GNSS guidance, auto ... LiDAR and SLAM technology for 3D reality capture. SLAM Expands Mapping ...
-Link: https://www.chcnav.com/about/news/2026/from-gnss-to-spatial-intelligence-the-core-technologies-powering-location-based-industries
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: Zombie Fires: How Thermal Drones Detect Holdover Wildfires
-Snippet: 1 day ago ... The 2026 wildfire season is one of the most active Canada has seen in years, with hundreds of fires still burning across British Columbia and Alberta this ...
-Link: https://candrone.com/blogs/news/hunting-zombie-fires-with-drone-technology
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: Dual-path model for irrigation facility detection via UAV remote sensing
-Snippet: Sep 3, 2026 ... UAV-based remote sensing in plant stress imagine using high-resolution thermal sensor for digital agriculture practices: A meta-review. International ...
-Link: https://ijabe.org/index.php/ijabe/article/view/10532
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: IDAAS People - Purdue College of Agriculture
-Snippet: Sep 8, 2026 ... Specialties: remote sensing and UAV's, artificial intelligence, animal agriculture, digital forestry, automation and robots, soil, water, and environmental ...
-Link: https://ag.purdue.edu/idaas/people.html
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: Unveiling forest vertical structure across China through stratified ...
-Snippet: 1 day ago ... Unveiling forest vertical structure across China through stratified effective plant area index using extensive UAV LiDAR and multi-source remote sensing data.
-Link: https://www.sciencedirect.com/science/article/abs/pii/S0034425726002622
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: A High-Resolution UAV Color and CHM Dataset for Bamboo Forest ...
-Snippet: 3 days ago ... forest remote sensing and ecological monitoring. To support this, we present a high-resolution unmanned aerial vehicle (UAV) dataset for bamboo mapping in ...
-Link: https://www.nature.com/articles/s41597-026-08309-6
-----------------------------------------
-Date Scraped: 2026-09-21
-Title: MiMNet-STASF: a spatiotemporal decoupled network for sub-pixel ...
-Snippet: Sep 6, 2026 ... MiMNet-STASF: a spatiotemporal decoupled network for sub-pixel canopy structure retrieval of urban forests with multi-source long-term remote sensing time ...
-Link: https://www.sciencedirect.com/science/article/abs/pii/S0924271626003199
-----------------------------------------
-Date Scraped: 2026-09-28
-Title: Drones are getting harder to detect and easier to deploy. Cities are ...
-Snippet: Sep 13, 2026 ... Drones are getting harder to detect and easier to deploy. Cities are testing everything from nets to multimillion-dollar missiles as they race to protect...
-Link: https://www.facebook.com/bloombergbusiness/posts/drones-are-getting-harder-to-detect-and-easier-to-deploy-cities-are-testing-ever/1501391788513576/
-----------------------------------------
-Date Scraped: 2026-09-28
-Title: Drones in Forestry: Sustainable Forest Management from the Air
-Snippet: 6 days ago ... Whether it is post-storm damage, pest outbreaks ... Reach out to Cindy Moore our Forestry Expert. drone lidar drone lidar cost Forestry LiDAR lidar business lidar ...
-Link: https://candrone.com/blogs/news/drones-in-forestry-sustainable-forest-management-from-the-air
-----------------------------------------
-Date Scraped: 2026-09-28
-Title: How LiDAR technology is helping Norfolk Southern see the railroad ...
-Snippet: Sep 15, 2026 ... LiDAR uses laser pulses to create highly detailed three-dimensional representations of the surrounding environment. At NS, engineering teams use LiDAR data ...
-Link: https://www.norfolksouthern.com/en/newsroom/story-yard/how-lidar-technology-is-helping-norfolk-southern-see-the-railroad-differently
-----------------------------------------
-Date Scraped: 2026-09-28
-Title: 3D laser scanner solutions for your project
-Snippet: Sep 15, 2026 ... Our advanced 3D laser scanning technology provides high-resolution 3D data ... Agriculture · Technology. Company. About us · Support · Contact us · Careers ...
-Link: https://www.topconpositioning.com/us/en/solutions/technology/infrastructure-products/3d-laser-scanners
-----------------------------------------
-Date Scraped: 2026-09-28
-Title: Fire Foresight Wins $500,000 XPRIZE Wildfire Award - Dronelife
-Snippet: 4 days ago ... The Australian-British team met the competition's 10-minute detection gate during Finals Testing near Nenana, Alaska, linking fixed cameras, AI and drone swarms ...
-Link: https://dronelife.com/2026/09/24/fire-foresight-wins-500000-xprize-wildfire-award/
-----------------------------------------
-Date Scraped: 2026-09-28
-Title: Unmanned Aerial Vehicle Applications in Forest Remote Sensing
-Snippet: 4 days ago ... Uncover the latest and most impactful research in Unmanned Aerial Vehicle Applications in Forest Remote Sensing. Explore pioneering discoveries, insightful ...
-Link: https://www.nature.com/subjects/unmanned-aerial-vehicle-applications-in-forest-remote-sensing
-----------------------------------------
-Date Scraped: 2026-10-05
-Title: Integrating UAV multispectral and LiDAR data with field ...
-Snippet: Sep 17, 2026 ... Chestnut ink disease, caused by Phytophthora spp., has threatened C. sativa for centuries, with renewed aggressiveness in recent decades. Continuous monitoring ...
-Link: https://www.sciencedirect.com/science/article/pii/S2352938526003915
-----------------------------------------
-Date Scraped: 2026-10-05
-Title: US military spending $500M on 'war-ready' laser weapons - NY Post
-Snippet: Sep 24, 2026 ... ... outbreak in... US News. US military spending $500M on 'war-ready' laser weapons — and zapping drones in Iran, along US border: experts. By. Michael Kaplan.
-Link: https://nypost.com/2026/09/24/us-news/us-military-spending-500m-on-war-ready-laser-weapons-experts/
-----------------------------------------
-Date Scraped: 2026-10-05
-Title: Orchard worker detection using spatial-context attention on 2D ...
-Snippet: 5 days ago ... Although 2D light detection and ranging (LiDAR) is attractive for agricultural ... Smart Agricultural Technology. (2023). A. Pal et al. A novel end-to-end vision ...
-Link: https://www.sciencedirect.com/science/article/abs/pii/S1537511026002242
-----------------------------------------
-Date Scraped: 2026-10-05
-Title: What is LiDAR technology and how does it work? - Archaeology Now
-Snippet: 3 days ago ... LiDAR, or light detection and ranging, is a popular remote sensing method used for measuring the exact distance of an object on the earth's surface. Even though ...
-Link: https://www.archaeologynow.org/blog/ngvf4qtxv92z99xwzryz4r726h1cat
-----------------------------------------
-Date Scraped: 2026-10-05
-Title: Dryad Networks Wins XPRIZE Wildfire Award for Drones, Sensor ...
-Snippet: 3 days ago ... Dryad Networks won $800000 in XPRIZE Wildfire after its Silvanet sensors and Silvaguard drones detected and suppressed fires.
-Link: https://dronelife.com/2026/10/02/dryad-networks-wins-xprize-wildfire-award-for-drones-sensor-networks/
-----------------------------------------
-Date Scraped: 2026-10-05
-Title: The Future of Wildfire Response: AI, Drones, and Robots
-Snippet: 2 days ago ... The tech is “expected to enhance early detection, tracking, suppression efficiency, and firefighter safety.”
-Link: https://www.motherjones.com/environment/2026/10/new-wildfire-response-technology-ai-drones-robots-robotic-vehicles/
-----------------------------------------
-Date Scraped: 2026-10-05
-Title: Timber fires drone update Los Padres National Forest 2026
-Snippet: 5 days ago ... The drones are also used for fire detection and to assist in monitoring areas with wildlife activity, such as the Dollar Lake Fire. U.S. Forest Service - Six ...
-Link: https://www.facebook.com/lospadresnationalforest/posts/timber-fires-evening-update-september-30-2026timber-acres-25350-88-contained-per/1553586600129899/
-----------------------------------------
-Date Scraped: 2026-10-12
-Title: A Modern Approach for Forest Monitoring and Conservation - IJSAT
-Snippet: 6 days ago ... Multispectral imaging allows researchers to identify disease outbreaks and environmental stress before visible symptoms appear. LiDAR-equipped drones have ...
-Link: https://www.ijsat.org/papers/2026/4/11612.pdf
-----------------------------------------
-Date Scraped: 2026-10-12
-Title: Real-time vegetation detection with drones - LinkedIn
-Snippet: 3 days ago ... Today, LiDAR-equipped drones, AI and real-time data processing allow us to ... outbreaks or fire risks. What this means for the future of forests ...
-Link: https://www.linkedin.com/top-content/artificial-intelligence/remote-sensing-applications/real-time-vegetation-detection-with-drones/
-----------------------------------------
-Date Scraped: 2026-10-12
-Title: LiDAR Market Size and Share, Forecasts Report 2026-2035
-Snippet: Sep 15, 2026 ... [1]Nature Communications, Evolution of laser technology for automotive LiDAR, an industrial viewpoint. ... In agriculture and forestry, the value ...
-Link: https://www.gminsights.com/industry-analysis/lidar-light-detection-and-ranging-market
-----------------------------------------
-Date Scraped: 2026-10-12
-Title: AeroResQ: Edge-accelerated UAV framework for scalable, resilient ...
-Snippet: 4 days ago ... UAVs equipped with onboard AI models offer a transformative approach to wildfire response by enabling real-time fire detection, perimeter tracking, and ...
-Link: https://www.sciencedirect.com/science/article/abs/pii/S0167739X2600213X
-----------------------------------------
-Date Scraped: 2026-10-12
-Title: Taking Wildfire Detection to the Skies Today, aircraft are ... - Facebook
-Snippet: 3 days ago ... FRIDAY FLASHBACK | Taking Wildfire Detection to the Skies Today, aircraft are an important part of wildfire response—but aviation wasn't always part...
-Link: https://www.facebook.com/DouglasForestProtectiveAssociation/posts/-friday-flashback-taking-wildfire-detection-to-the-skiestoday-aircraft-are-an-im/1436025078631193/
-----------------------------------------
-Date Scraped: 2026-10-12
-Title: High-Resolution UAV Remote Sensing for Precision Agriculture
-Snippet: Sep 25, 2026 ... High-resolution remote sensing based on unmanned aerial vehicles (UAVs) is transforming precision agriculture, providing detailed spatial and temporal ...
-Link: https://www.mdpi.com/journal/agriengineering/special_issues/E406M97TA7
-----------------------------------------
-Date Scraped: 2026-10-12
-Title: INTEGRATED UAV-IOT SENSING AND MACHINE LEARNING FOR ...
-Snippet: 7 days ago ... Agriculture 4.0; UAV remote sensing; IoT sensor networks; crop water stress; precision Introduction. Abstract. Water scarcity and outdated agricultural ...
-Link: https://geneticsmr.com/index.php/gmr/article/view/6191
-----------------------------------------
-Date Scraped: 2026-10-19
-Title: Space Force to deploy laser technology to defend launch sites from ...
-Snippet: Sep 29, 2026 ... The U.S. Space Force is introducing new technology, including laser systems, to help protect Cape Canaveral launch facilities from unauthorized drones as ...
-Link: https://www.fox35orlando.com/news/space-force-deploy-laser-technology-defend-launch-sites-from-drones
-----------------------------------------
-Date Scraped: 2026-10-19
-Title: Drones Help Find Three Aboriginal Rock Shelters With Red Hand ...
-Snippet: 4 days ago ... To narrow the search, the researchers flew drones equipped with LiDAR, which uses laser pulses to measure distances. The resulting data allowed them to map ...
-Link: https://www.discovermagazine.com/drones-help-find-three-aboriginal-rock-shelters-with-red-hand-stencils-49820
-----------------------------------------
-Date Scraped: 2026-10-19
-Title: LiDAR in precision agriculture for orchards and perennial tree crops
-Snippet: Sep 21, 2026 ... ... technology for perennial crop sensing. This review synthesizes LiDAR research in orchards and perennial tree crops from three perspectives: bibliometric ...
-Link: https://ui.adsabs.harvard.edu/abs/2026CEAgr.25412049L/abstract
-----------------------------------------
-Date Scraped: 2026-10-19
-Title: Drones Are Already on the Front Lines of Wildfire Response. Robots ...
-Snippet: Sep 29, 2026 ... Federal agencies already use drones to map fires, detect hotspots and ignite ... wildfire detection and tracking, suppression efficiency and firefighter safety.
-Link: https://insideclimatenews.org/news/29092026/drones-wildfire-response-ai-future/
-----------------------------------------
-Date Scraped: 2026-10-19
-Title: Forest Inventory & Remote Sensing: AI & UAV Applications - LinkedIn
-Snippet: Oct 9, 2026 ... ... remote sensing in forest monitoring and assessment. #ForestInventory #RemoteSensing #DeepLearning #Forests #Biomass #UAV #TropicalForest.
-Link: https://www.linkedin.com/posts/forests-mdpi_2026-feature-papers-activity-7514293924547436544-oj98
-----------------------------------------
-Date Scraped: 2026-10-26
-Title: Technology - RGE (Royal Golden Eagle) Group - RGEI
-Snippet: 2 days ago ... The role of technology in precision forestry · Operating drones · LiDAR – Light Detection and Ranging · Satellite imagery and sustainability · AI modelling.
-Link: https://www.rgei.com/our-operations/precision-forestry/technology/
-----------------------------------------
-Date Scraped: 2026-10-26
-Title: Nigeria Is Latest Country with a Positive Ebola Identification in What ...
-Snippet: 4 days ago ... Prior to the current one, the next-worst outbreak occurred from 2018 to 2020 in Congo and Uganda, with 3,400 cases and 2,200 deaths. The International Rescue ...
-Link: https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2026/october/ebola-outbreak/
-----------------------------------------
-Date Scraped: 2026-10-26
-Title: Contract Drone Services — LiDAR, Thermal & Spraying | DRONES180
-Snippet: 5 days ago ... Access steep terrain and sensitive ecosystems; Rapid response to pest and disease outbreaks ... 1300 UAV PRO (1300 828 776); Australia-wide operations — contact ...
-Link: https://www.drones180.com.au/services
-----------------------------------------
-Date Scraped: 2026-10-26
-Title: Lidar - Wikipedia
-Snippet: 5 days ago ... NASA has identified lidar as a key technology for enabling autonomous precision safe landing of future robotic and crewed lunar-landing vehicles.
-Link: https://en.wikipedia.org/wiki/Lidar
-----------------------------------------
-Date Scraped: 2026-10-26
-Title: Comparative analysis of deep learning architecture for object-based ...
-Snippet: Sep 29, 2026 ... Unmanned Aerial Vehicles (UAVs) offer a complementary remote sensing ... remote sensing methodologies for precision agriculture applications. Section ...
-Link: https://www.sciencedirect.com/science/article/abs/pii/S2352938526004283
-----------------------------------------
-Date Scraped: 2026-10-26
-Title: Opportunities | NAU Radiant Center
-Snippet: Oct 14, 2026 ... The Radiant Center for Remote Sensing, in partnership with the Remote Sensing ... UAV lidar-based forest models to simulate UAV swarm flights. The ...
-Link: https://radiant.nau.edu/Jobs.html
-----------------------------------------
-Date Scraped: 2026-10-26
-Title: PhD Position in Forest Ecophysiology and Remote Sensing - EPFL
-Snippet: Oct 3, 2026 ... The project will combine plant ecophysiology, field experiments, thermal and spectral remote sensing, UAV observations, and satellite data. Initial work will ...
-Link: https://careers.epfl.ch/job/Lausanne-PhD-Position-in-Forest-Ecophysiology-and-Remote-Sensing/1165533355/
-----------------------------------------
-Date Scraped: 2026-10-26
-Title: Drought responses of a Norway spruce forest on drained peat soil - BG
-Snippet: Oct 9, 2026 ... The study confirms the expectation of stronger drought response in the denser stand and confirms the benefits of UAV remote sensing and sap flow measurement for ...
-Link: https://bg.copernicus.org/articles/23/7091/2026/
-----------------------------------------
-Date Scraped: 2026-11-02
-Title: Using LiDAR for forestry and tree volume measurement - Facebook
-Snippet: Oct 23, 2026 ... To get started, we'd love for you to introduce yourself: • What's your background in forestry or drones? • How are you using (or hoping to use) drone technology ...
-Link: https://www.facebook.com/groups/1508789132952429/posts/2524339708064028/
-----------------------------------------
-Date Scraped: 2026-11-02
-Title: AI Mapping Links Drones and LiDAR for Smarter Orchard Robots
-Snippet: 3 days ago ... For equipment manufacturers and agricultural technology developers, that type of digital map could have applications beyond simply keeping a robot on course.
-Link: https://www.environmentenergyleader.com/articles/45131-ai-mapping-links-drones-and-lidar-for-smarter-orchard-robots
-----------------------------------------
-Date Scraped: 2026-11-02
-Title: Oregon Department of Geology and Mineral Industries : Lidar
-Snippet: 6 days ago ... ... agriculture. Open the Oregon LiDAR Viewer map. Explore and Download ... See Oregon in a new light with incredible images created using lidar technology.
-Link: https://www.oregon.gov/dogami/lidar/pages/index.aspx
-----------------------------------------
-Date Scraped: 2026-11-02
-Title: Drones are responding to wildfires. Are AI and robots next?
-Snippet: Oct 12, 2026 ... “Drones are now a critical tool in federal wildfire response, providing real-time infrared imagery to map fire perimeters, detect hotspots, and monitor ...
-Link: https://thebulletin.org/2026/10/drones-are-responding-to-wildfires-are-ai-and-robots-next/
-----------------------------------------
-Date Scraped: 2026-11-02
-Title: Yaping Xu - UGA's Institute for Artificial Intelligence
-Snippet: Oct 14, 2026 ... His research during this period focused on applying UAV-based remote sensing and machine learning to agricultural and bioenergy systems. Before joining the ...
-Link: https://ai.uga.edu/directory/people/yaping-xu
-----------------------------------------
-Date Scraped: 2026-11-02
-Title: 2025 - Project : USDA ARS
-Snippet: Oct 15, 2026 ... Objective 2: Develop methods to guide precision agricultural water management using remote-sensing, climate and soil data. ... UAV multispectral remote sensing ...
-Link: https://www.ars.usda.gov/research/project/?accnNo=441925&fy=2025
-----------------------------------------
-Date Scraped: 2026-11-02
-Title: How Integrated Remote Sensing Is Transforming Plantation Forestry
-Snippet: Oct 22, 2026 ... Modern sensing systems—including satellites, unmanned aerial vehicles (UAVs), airborne, terrestrial, and mobile laser scanning, and high-precision positioning ...
-Link: https://www.preprints.org/manuscript/202610.2268
-----------------------------------------
-Date Scraped: 2026-11-09
-Title: Smarter Laser Weeding Technology: Precision Laser Systems
-Snippet: 5 days ago ... Weed control is an essential part of modern agriculture. Traditional methods, such as manual weeding, mechanical cultivation, and chemical herbicides, ...
-Link: https://sinogalvo.com/smarter-laser-weeding-technology/
-----------------------------------------
-Date Scraped: 2026-11-09
-Title: Arcanus Aerial Systems and NeuralDrones sign exclusive ...
-Snippet: Oct 22, 2026 ... Arcanus Aerial Systems and NeuralDrones sign exclusive partnership for AI wildfire detection and post-fire monitoring ... drone station in the Neubäuer Forest ...
-Link: https://skiesmag.com/press-releases/arcanus-aerial-systems-and-neuraldrones-sign-exclusive-partnership-for-ai-wildfire-detection-and-post-fire-monitoring/
-----------------------------------------
-Date Scraped: 2026-11-09
-Title: Application of UAV Remote Sensing in Crop Detection
-Snippet: 5 days ago ... Keywords: UAV remote sensing, crop detection, multi-source sensors, precision agriculture, inversion model. Abstract. Unmanned Aerial Vehicle ...
-Link: https://drpress.org/ojs/index.php/ajst/article/view/36156
-----------------------------------------
-Date Scraped: 2026-11-09
-Title: IDAAS - Purdue Agriculture
-Snippet: Oct 26, 2026 ... From automation and data management to UAVs for remote sensing, you'll explore cutting-edge technologies improving various agricultural sectors. Whether you ...
-Link: https://ag.purdue.edu/idaas/
-----------------------------------------
-Date Scraped: 2026-11-09
-Title: Multi-source satellite remote sensing-driven spatial extrapolation of ...
-Snippet: Oct 30, 2026 ... ... UAV-LiDAR forest structural parameters enhances forest growing stock volume estimation accuracy ... remote sensing is essential for assessing forest carbon sinks.
-Link: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1974932/full
-----------------------------------------
-Date Scraped: 2026-11-16
-Title: Lidar In-Space Technology Experiment (LITE) - NASA Earthdata
-Snippet: Nov 6, 2026 ... LITE was used to study clouds, tropospheric and stratospheric aerosols, characteristics of the planetary boundary layer, stratospheric density and ...
-Link: https://www.earthdata.nasa.gov/data/instruments/lite
-----------------------------------------
-Date Scraped: 2026-11-16
-Title: A multimodal framework for UAV-assisted wildfire detection and ...
-Snippet: Oct 27, 2026 ... This study presents an integrated multimodal framework for UAV-assisted wildfire monitoring that combines YOLOv12n-based wildfire and smoke detection, ...
-Link: https://www.nature.com/articles/s41598-026-76260-y.pdf
-----------------------------------------
-Date Scraped: 2026-11-16
-Title: Obscured Wildfire Flame Detection by Spatio-temporal Analysis of ...
-Snippet: 6 days ago ... The IR video feed is used to extract ground truth, while the model is trained only on RGB videos to maintain applicability to low-cost commercial drones (which ...
-Link: https://arxiv.org/html/2611.14074v1
-----------------------------------------
-Date Scraped: 2026-11-16
-Title: UAV and Remote Sensing Data Processing for Climate-Resilient ...
-Snippet: 2 days ago ... Eventbrite - University of Leeds presents UAV and Remote Sensing Data Processing for Climate-Resilient Agriculture - Sunday, November 15, 2026 at AlBalqa ...
-Link: https://www.eventbrite.com/e/uav-and-remote-sensing-data-processing-for-climate-resilient-agriculture-tickets-2004428572819
-----------------------------------------
-Date Scraped: 2026-11-16
-Title: UAV remote sensing and ensemble learning for predicting rice ...
-Snippet: 6 days ago ... ... UAV-based crop AGB monitoring. These findings have practical application value for crop growth dynamics monitoring and yield prediction in precision agriculture ...
-Link: https://www.eurekalert.org/news-releases/1151243
-----------------------------------------
-Date Scraped: 2026-11-16
-Title: Kettle Moraine State Forest Remote Sensing Forest Inventory
-Snippet: Nov 7, 2026 ... While this approach is time-tested, new methods of collecting inventory data are being developed using remote sensing data captured with unmanned aerial ...
-Link: https://dnr.wisconsin.gov/research/forestry/UAVRemoteSensing
-----------------------------------------
-Date Scraped: 2026-11-16
-Title: Please join us in congratulating Swati Singh on successfully ...
-Snippet: 5 days ago ... ... remote sensing tools for monitoring hurricane impacts and guiding forest resilience planning. ... Auburn University graduate student Dipika Badal's thesis on UAV- ...
-Link: https://www.facebook.com/aucfwe/posts/please-join-us-in-congratulating-swati-singh-on-successfully-defending-her-disse/1885182443615132/
-----------------------------------------
-Date Scraped: 2026-11-23
-Title: Hawaiian Electric Drone Inspections Target Wildfire Risks - Dronelife
-Snippet: Nov 13, 2026 ... Hawaiian Electric partners with Cyberhawk to use Skydio drones to inspect power lines, identify equipment defects, and reduce wildfire risks.
-Link: https://dronelife.com/2026/11/13/hawaiian-electric-uhawaiian-electric-drone-inspections-wildfire-prevention/
-----------------------------------------
-Date Scraped: 2026-11-23
-Title: ABZ Innovation Agricultural Spraying Drones: L10 V2, L30 V2 & L50 ...
-Snippet: 7 days ago ... The drones take off immediately after rain, capturing critical, narrow application windows during sudden pest outbreaks or fungal infections. ... LiDAR + FPV ...
-Link: https://abzinnovation.com/abz-innovation-agricultural-spraying-drones/
-----------------------------------------
-Date Scraped: 2026-11-23
-Title: University of Jordan Showcases AI-Powered Forest Fire Detection ...
-Snippet: Oct 27, 2026 ... ‍ "Sort of a fire alarm for the forest – that's ingenious and a big help to us," says California firefighter Ricky Staley. At the frontline of wildfire ...
-Link: https://www.facebook.com/universityofjordanofficial/posts/university-of-jordan-showcases-ai-powered-forest-fire-detection-system-at-sofex-/1561178879149475/
-----------------------------------------
-Date Scraped: 2026-11-23
-Title: Predicting physiological health states of tropical papaya using UAV ...
-Snippet: Nov 2, 2026 ... D.J. Mulla , Twenty five years of remote sensing in precision agriculture: key advances and remaining knowledge gaps, Biosyst. Eng.
-Link: https://journal.hep.com.cn/aes/EN/10.1016/j.ages.2026.100023
-----------------------------------------
-Date Scraped: 2026-11-23
-Title: Estimation of individual-tree DBH and allometry-derived biomass of ...
-Snippet: 8 days ago ... ... unmanned aerial vehicle (UAV) RGB imagery. Field measurements and UAV ... Unmanned Aerial Vehicle Applications in Forest Remote Sensing. Funding. This ...
-Link: https://www.nature.com/articles/s41598-026-80383-7.pdf
-----------------------------------------
-Date Scraped: 2026-11-23
-Title: UAV Applications in Forestry (Second Edition): Multi-Sensor Remote ...
-Snippet: 7 days ago ... Submit an abstract to the Special Issue “UAV Applications in Forestry (Second Edition): Multi-Sensor Remote Sensing, Ecophysiological Monitoring and ...
-Link: https://www.mdpi.com/journal/remotesensing/special_issues/M66GFS93ET/abstract
-----------------------------------------
-Date Scraped: 2026-11-23
-Title: Remote sensing technology-supported comprehensive forestry ...
-Snippet: 3 days ago ... Remote sensing technology-supported comprehensive forestry management: focus on monitoring methods, challenges, and prospects in forests.
-Link: https://acquire.cqu.edu.au/articles/journal_contribution/Remote_sensing_technology-supported_comprehensive_forestry_management_focus_on_monitoring_methods_challenges_and_prospects_in_forests/35069743
-----------------------------------------
-Date Scraped: 2026-11-30
-Title: Drone lidar forest mapping from canopy to terrain - Facebook
-Snippet: 6 days ago ... ... outbreaks of pests and infection. Such monitoring ... https: //thedronelifenj.com/drone-lidar-vegetation/ #lidar #landdevelopment #development #drones.
-Link: https://www.facebook.com/dronestechlab/posts/a-forest-may-appear-as-one-continuous-stretch-of-green-from-above-but-beneath-th/1204830688544002/
-----------------------------------------
-Date Scraped: 2026-11-30
-Title: Drone-based LiDAR for monitoring cherry tree canopies
-Snippet: Nov 19, 2026 ... “Plant area index estimation from UAV LiDAR time-series over cherry orchards. ... In Chile, Agroseguros offers 100% subsidized insurance against fruit fly ...
-Link: https://cherrytimes.it/en/news/lidar-pai-cherry-orchards-southeastern-france-canopy
-----------------------------------------
-Date Scraped: 2026-11-30
-Title: GEO-S LiDAR Forestry: 3D Forest to Single Tree Stem Analysis
-Snippet: Nov 22, 2026 ... #drones #lidar #survey #mapping #dronesurvey #dronemapping #forestry #esri #djienterprise.
-Link: https://www.facebook.com/geo.shpk/posts/from-300-hectares-to-a-single-tree-scanned-at-a-flight-altitude-of-250-metres-wi/1157621226616276/
-----------------------------------------
-Date Scraped: 2026-11-30
-Title: Drovid: How Wildfire Detection Drones Help Protect Forests Worldwide
-Snippet: Nov 2, 2026 ... From a Patagonian wildfire to a globally protected trademark · AI-powered wildfire risk detection · Field-testing wildfire-detection drone technology · Protecting ...
-Link: https://www.upov.int/en/web/ip-advantage/w/stories/drovid-from-a-patagonian-wildfire-to-a-globally-protected-trademark
-----------------------------------------
-Date Scraped: 2026-11-30
-Title: Haimanote Bayabil - UF/IFAS Agricultural and Biological Engineering
-Snippet: 7 days ago ... His group integrates field experimentation, sensor networks, UAV and satellite remote sensing, hydrologic and crop modeling, and machine learning to ...
-Link: https://abe.ufl.edu/people/faculty/haimanote-bayabil/
-----------------------------------------
-Date Scraped: 2026-11-30
-Title: Remote Sensing UAVs - Global Strategic Business Report 2026 ...
-Snippet: 6 days ago ... Precision agriculture remains a major source of demand. Farmers and agricultural enterprises use UAV-based remote sensing for crop monitoring, soil analysis ...
-Link: https://finance.yahoo.com/technology/articles/remote-sensing-uavs-global-strategic-150800030.html
-----------------------------------------
-Date Scraped: 2026-11-30
-Title: A High-Resolution UAV Benchmark Dataset and Baseline ... - arXiv
-Snippet: 8 days ago ... Tian, “Bamforests: Bamberg benchmark forest dataset of individual tree crowns in very-high-resolution uav images,” Remote Sensing, vol. 16, no. 11, p. 1935 ...
-Link: https://arxiv.org/html/2611.30888v1
-----------------------------------------
-Date Scraped: 2026-11-30
-Title: A Remote Sensing-Based Framework for Detecting and Monitoring ...
-Snippet: Nov 13, 2026 ... A Remote Sensing-Based Framework for Detecting and Monitoring Brown Spot Needle Blight Symptoms in Pine Forests ... UAV multispectral classification achieved ...
-Link: https://auetd.auburn.edu/handle/10415/10668
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: Agricultural Drone Market Size, Forecasts Report 2026-2035
-Snippet: 8 days ago ... Forestry made up 6.00% of 2025 revenue and has a 22.08% CAGR. Drones survey canopy health, map burn scars, track pest outbreaks and in some cases drop seeds or ...
-Link: https://www.gminsights.com/industry-analysis/agricultural-drones-market
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: China's AI-Guided Laser: Consumer Gadget or Counter-Swarm ...
-Snippet: Nov 16, 2026 ... INSS Senior Researcher Yehoshua Kalisky writes: Countering swarms of attacking drones or unmanned aerial vehicles (UAVs) presents a significant technological ...
-Link: https://www.facebook.com/INSS.IL/posts/chinas-ai-guided-laser-consumer-gadget-or-counter-swarm-weapon-in-disguise-inss/1612540284251146/
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: When the Forest Grew up: Korea's Transition from Reforestation to ...
-Snippet: Nov 23, 2026 ... In January 2026, the National Institute of Forest Science unveiled an autonomous drone equipped with LiDAR sensors capable of navigating inside dense forests ...
-Link: https://www.kdevelopedia.org/articles/when-the-forest-grew-up-koreas-transition-from-reforestation-to-risk-based-forest-governance
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: Murray Independent Schools partner with LBL for LiDAR project
-Snippet: Nov 16, 2026 ... Through this collaboration, teachers will incorporate LBL data into courses such as AP Environmental Science, Computer Science, Agriculture, Geography, Wildlife ...
-Link: https://www.landbetweenthelakes.us/murray-independent-schools-partner-with-lbl-for-lidar-project/
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: From stable to digital: LiDAR technology meets precision animal ...
-Snippet: Nov 9, 2026 ... Today we explored one of the most interesting applications of Precision Livestock Farming (PLF): the use of LiDAR (Light Detection and Ranging) technology for ...
-Link: https://www.instagram.com/p/DfiFzpnCqm-/
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: Autonomous Drones for Forest Fire Detection and Early Response ...
-Snippet: Nov 12, 2026 ... This paper presents a lightweight method for detecting forest fires using dual-modal remote sensing images captured by an unmanned aerial vehicle (UAV). The aim ...
-Link: https://www.researchgate.net/publication/393416204_Autonomous_Drones_for_Forest_Fire_Detection_and_Early_Response_Systems
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: Forest Fire Monitoring with Drones: From Early Detection ... - GNSS AE
-Snippet: Nov 9, 2026 ... Drones equipped with visible-light and thermal cameras can help identify smoke, flames and hotspots during patrols or in response to an alert. Detection ...
-Link: https://gnss.ae/forest-fire-monitoring-with-drones-from-early-detection-to-targeted-suppression/
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: Wildland Fire Detection and Monitoring Using a Drone-Collected ...
-Snippet: Nov 15, 2026 ... Using recent unmanned technologies such as drones helps researchers to leverage early models and techniques for agile fire detection as well as predicting the ...
-Link: https://www.researchgate.net/publication/365480586_Wildland_Fire_Detection_and_Monitoring_Using_a_Drone-Collected_RGBIR_Image_Dataset
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: (PDF) Unmanned Aerial Vehicle for Precision Agriculture: A Review
-Snippet: Nov 15, 2026 ... UAVs offer advantages such as versatility, quick and accurate remote sensing capabilities, and high-quality imaging at affordable prices. Furthermore, the ...
-Link: https://www.researchgate.net/publication/380627907_Unmanned_Aerial_Vehicle_for_Precision_Agriculture_A_Review
-----------------------------------------
-Date Scraped: 2026-12-07
-Title: Remote sensing of invasive alien plant species - ScienceDirect.com
-Snippet: 9 hours ago ... ... UAV-mounted sensors under UAV. Reported overall accuracy (OA) values were ... ) in forest ecosystems using Indian remote sensing satellite data. Int. J ...
-Link: https://www.sciencedirect.com/science/article/pii/S2352938526003678
-----------------------------------------
-Date Scraped: 2026-12-15
-Title: DJI Matrice 5T - Masterdrone
-Snippet: Nov 17, 2026 ... DJI Matrice 5T: professional drone with 1K thermal camera, LiDAR and night vision. Up to 59 minutes of flight time for inspections and search and rescue.
-Link: https://www.masterdrone.it/en/products/dji-matrice-5t
-----------------------------------------
-Date Scraped: 2026-12-15
-Title: Dense foliage hides what a forest survey needs to measure ...
-Snippet: 5 days ago ... #drones #survey #mapping #lidar #pointcloud #forestry #djienterprise.
-Link: https://www.facebook.com/DJIEnterpriseOfficial/posts/dense-foliage-hides-what-a-forest-survey-needs-to-measure-mellanskog-used-the-dj/1659813255944713/
-----------------------------------------
-Date Scraped: 2026-12-15
-Title: LiDAR in precision agriculture for orchards and perennial tree crops
-Snippet: Nov 15, 2026 ... Among the available sensing technologies, Light Detection and Ranging (LiDAR) has emerged as a particularly valuable tool for perennial tree cropping systems.
-Link: https://www.sciencedirect.com/science/article/abs/pii/S0168169926006447
-----------------------------------------
-Date Scraped: 2026-12-15
-Title: AI Firefighting Drones Are Taking Off in the Wildfire-Prone West
-Snippet: 8 days ago ... Several communities in California and Colorado are deploying autonomous aircraft to stop destructive fires. ... As a fire ignites on farmland north of San ...
-Link: https://www.bloomberg.com/news/features/2026-12-07/how-ai-firefighting-drones-are-fighting-wildfires-out-west
-----------------------------------------
-Date Scraped: 2026-12-15
-Title: A Forest Fire and Smoke Detection Algorithm Based on Improved ...
-Snippet: 2 days ago ... To address the issue of low accuracy such as false detections and missed detections in forest fire and smoke detection from a drone perspective, ...
-Link: https://ieeexplore.ieee.org/document/11559810/
-----------------------------------------
-Date Scraped: 2026-12-15
-Title: Remote Sensing UAVs - Global Strategic Business Report
-Snippet: Nov 24, 2026 ... Precision agriculture remains a major source of demand. Farmers and agricultural enterprises use UAV-based remote sensing for crop monitoring, soil analysis ...
-Link: https://www.globenewswire.com/news-release/2026/11/24/3409481/28124/en/remote-sensing-uavs-global-strategic-business-report-2026-2032-featuring-aerovironment-boeing-elbit-systems-and-general-atomics.html
-----------------------------------------
-Date Scraped: 2026-12-21
-Title: Kingsmen Completes Drone Airborne Magnetic and LiDAR Surveys ...
-Snippet: 4 days ago ... MWH's UAV LiDAR system utilized a heavy-lift drone platform paired with a ... outbreaks of viruses and infectious diseases; risks related to negative ...
-Link: https://www.otcmarkets.com/stock/KNGRF/news/Kingsmen-Completes-Drone-Airborne-Magnetic-and-LiDAR-Surveys-Las-Coloradas-Project-Chihuahua-Mexico?id=545782
-----------------------------------------
-Date Scraped: 2026-12-21
-Title: Kingsmen Completes Drone Airborne Magnetic and LiDAR Surveys ...
-Snippet: 4 days ago ... MWH's UAV LiDAR system utilized a heavy-lift drone platform paired with a ... outbreaks of viruses and infectious diseases; risks related to negative ...
-Link: https://markets.businessinsider.com/release/329214/kingsmen-completes-drone-airborne-magnetic-and-lidar-surveys-las-coloradas-project-chihuahua-mexico-shmc7e
-----------------------------------------
-Date Scraped: 2026-12-21
-Title: Innoviz LiDAR Successfully Integrated with Octave Coda Spatial
-Snippet: Dec 8, 2026 ... Agriculture · Chemical · Construction & Building · General Manufacturing ... LiDAR technology across critical infrastructure and other security-focused markets.".
-Link: https://www.prnewswire.com/news-releases/innoviz-lidar-successfully-integrated-with-octave-coda-spatial-302960380.html
-----------------------------------------
-Date Scraped: 2026-12-21
-Title: Topography Analysis for Precision Agriculture | GeoPard Tutorials ...
-Snippet: Nov 22, 2026 ... ... LIDAR. This allows GeoPard to provide the best possible topography analytics. See the interactive topography analytics page on geopard.tech: Topography ...
-Link: https://docs.geopard.tech/geopard-tutorials/product-tour-web-app/topography-analysis-for-precision-agriculture
-----------------------------------------
-Date Scraped: 2026-12-21
-Title: Fire Detection Automation in Search Drones Using a Modified ...
-Snippet: 22 hours ago ... Drones have become a key component in current search and rescue applications such as wildfire detection. The accurate detection of fire in forests plays a ...
-Link: https://ieeexplore.ieee.org/document/11004293/
-----------------------------------------
-Date Scraped: 2026-12-21
-Title: Drones in Wildfire Response (COLLARIS2 Webinar)
-Snippet: Dec 4, 2026 ... ... forest fires fighting in the Netherlands ... Topics included regulatory requirements and BVLOS permissions, the detection and handling of private drones ...
-Link: https://civil-protection-knowledge-network.europa.eu/news/lessons-field-drones-wildfire-response-collaris2-webinar
-----------------------------------------
-Date Scraped: 2026-12-21
-Title: UAV-Based Remote Sensing for Forest Health Monitoring - MDPI
-Snippet: 8 hours ago ... Novel applications in remote sensing of forest health using UAVs;; The modeling and estimation of forest disturbances using UAVs;; Enhanced forest inventories ...
-Link: https://www.mdpi.com/journal/remotesensing/special_issues/8J58RWLYXT
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: Remote Sensing
+Title: A Preliminary Evaluation of Optical Polarimetric Remote Sensing: Experimental Evidence, Feature Analysis, and Insights from Synthetic Aperture Radar
+Snippet: Optical polarimetric remote sensing (OPRS) measures the polarization state of reflected sunlight, providing extra information content about surface properties. Although research on polarimetry has grown in recent years, the role of OPRS images in separating land-cover boundaries for land-cover type classification still requires further experiment evidence. In this study, UAV flight around Poyang Lake was conducted to evaluate the practical performance...
+Link: https://doi.org/10.3390/rs18244432
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: Sensors
+Title: Alternative Positioning and Navigation for UAVs in GNSS-Denied Environments—Existing and Developing Systems
+Snippet: Reliable navigation of unmanned aerial vehicles (UAVs) is increasingly challenged by interference, jamming, and spoofing, affecting Global Navigation Satellite Systems (GNSS). This structured narrative review, based on a documented search of the scientific and grey literature, examines alternative positioning and navigation (APN) approaches for GNSS-denied operations, including inertial, radio-frequency (including signals of opportunity), magnetic,...
+Link: https://doi.org/10.3390/s26248086
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: arXiv Preprint
+Title: TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation
+Snippet: Indoor aerial Vision-and-Language Navigation (Aerial VLN) is a fundamental capability for autonomous drones operating in complex 3D environments. It encompasses three distinct tasks: Category ObjectNav (CatON), Instance ObjectNav (InsON), and Route-following VLN (RfVLN). The same object may play different roles across these tasks, leading to different navigation decisions.
+Link: https://arxiv.org/abs/2612.32189v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: arXiv Preprint
+Title: IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026"
+Snippet: The competition "Beyond Visible Spectrum: AI for Agriculture 2026" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independent solution frameworks, two for Task 1 and one for Task 2. Task 1, "Automated Multimodal Crop Disease Diagnosis from Multimodal Remote Sensing Imagery," involved crop disease recognition from co-registered RGB,...
+Link: https://arxiv.org/abs/2612.28273v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: arXiv Preprint
+Title: WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials
+Snippet: Wheat stripe rust causes significant yield losses worldwide, yet resistance assessment in breeding trials relies on labor-intensive manual scoring. We developed WheatCruiser, an autonomous field phenotyping platform integrating a high-clearance chassis, real-time kinematic (RTK) navigation, and an independent scanning mechanism for plot-level hyperspectral imaging under controlled illumination at night. Across 14 dates, WheatCruiser surveyed 312 plots...
+Link: https://arxiv.org/abs/2612.26173v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: Remote Sensing Applications: Society and Environment
+Title: Advances and validation gaps in artificial intelligence and Earth observation for coffee crops: a scoping review
+Snippet: Coffee maps and forecasts from artificial intelligence (AI) and Earth observation (EO) are commonly judged by accuracy on random dataset splits. Such splits can reward models that learn local shade, terrain or flowering patterns. Failures to transfer to another region, season or sensor then surface in use, at the cost of growers, cooperatives and regulators.
+Link: https://doi.org/10.1016/j.rsase.2026.102385
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: arXiv Preprint
+Title: SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization
+Snippet: UAV-to-satellite cross-view geo-localization provides an alternative for autonomous UAV positioning in Global Navigation Satellite System (GNSS)-denied environments. However, disparities in imaging scale and field of view induce shifts in local spatial structures and frequency statistics, while UAV heading variations alter the spatial organization of visual features, degrading cross-view matching accuracy. Moreover, conventional task-specific models...
+Link: https://arxiv.org/abs/2612.24413v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: arXiv Preprint
+Title: Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework
+Snippet: Autonomous aerial vehicles, such as drones, show great promise for search-and-rescue missions in flooded regions, but they must balance payload against flight time. Depth sensors such as Light Detection and Ranging (LiDAR) and RGB-D cameras provide depth information about subjects of interest relative to flood levels, which is crucial for rescue planning, prioritizing victims, and reconstructing the affected zone. However, these heavy sensors drain...
+Link: https://arxiv.org/abs/2612.18392v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR
+Snippet: Leaf area index (LAI) is a key input for modeling radiative transfer through forest canopies and ecosystem processes such as photosynthesis and transpiration. However, LAI and its vertical profile cannot be measured directly in the field at stand scale. With advances in procedural growth modeling, synthetic mesh models of trees are becoming more realistic and provide the opportunity to quantify the geometry of tree organs programmatically, including...
+Link: https://arxiv.org/abs/2612.35271v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: arXiv Preprint
+Title: Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception for Risk-Constrained UAV Navigation in Dense Forests
+Snippet: Flying a UAV autonomously under a forest canopy is hard: GNSS is unreliable, branches are thin and often hidden behind others, and localization error builds up over time. We present THICKET, a belief-space framework that reasons about hidden vegetation in terms of what matters for the next decision, instead of trying to reconstruct every obstacle exactly. It combines stochastic 3D branch-graph completion, counterfactual active perception,...
+Link: https://arxiv.org/abs/2612.14752v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: arXiv Preprint
+Title: GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal
+Snippet: Cast shadows in low-altitude remote sensing (LARS) imagery obscure surface appearance and hinder downstream visual understanding. Existing LARS shadow-removal methods face three major challenges: (1) scarcity of real paired datasets; (2) ambiguity between dark non-shadow and cast-shadow regions across diverse urban land-cover types; (3) high-resolution inference constrained by model input size, with detail loss from downsampling or illumination...
+Link: https://arxiv.org/abs/2612.14367v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: arXiv Preprint
+Title: MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments
+Snippet: UAVs flying under forest canopy cannot rely on GNSS and must estimate their motion from onboard sensors. Cameras suit small platforms in weight, power, and cost, but forests challenge visual odometry (VO) with repetitive textures and abrupt illumination changes. State of the Art learned feature matchers handle such ambiguity well, yet their attention layers scale quadratically with the number of keypoints, and most learned monocular VO methods recover...
+Link: https://arxiv.org/abs/2612.20047v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: lidar-photogrammetry
+Source: LiDAR News
+Title: Global Canopy Atlas Unifies 3,458 Airborne Lidar Surveys
+Snippet: A Bristol-led team developed the Global Canopy Atlas by reprocessing airborne laser scanning data from 56 countries into standardized 1-meter canopy height and terrain models, most of which are openly available. Merging airborne lidar datasets from multiple acquisitions often presents a significant challenge, even under ordinary circumstances. Sensors differ, pulse densities differ, ground classification methods […]
+Link: https://lidarnews.com/global-canopy-atlas-airborne-lidar-surveys/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: autonomous-uav-ai
+Source: DroneLife
+Title: Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology
+Snippet: The MiYa project demonstrates a critical flight transition that could enable faster, longer-range unmanned cargo transport without conventional runways. Researchers at the Czech aerospace research organization VZLU AEROSPACE have successfully tested autonomous tilt-wing technology. The achievement addresses one of the most difficult engineering challenges in vertical takeoff and landing (VTOL) aircraft development: the transition from […] The post...
+Link: https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: autonomous-uav-ai
+Source: DroneLife
+Title: How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar Technologies on the Drone Radio Show
+Snippet: In this episode of the Drone Radio Show, Paul Warley and host Randy Goers discuss Ascent Solar’s innovative solar technology, how it differs from conventional solar panels, the opportunities and limitations of integrating solar power into unmanned aircraft, and how lightweight energy solutions could help shape the future of autonomous systems. Paul Warley is CEO […] The post How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar...
+Link: https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: autonomous-uav-ai
+Source: DroneLife
+Title: U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program
+Snippet: Federal funding will help government agencies adopt drone technology, creating new opportunities for commercial drone manufacturers, software developers and service providers. Department of Transportation (USDOT) announced the launch of its Drone Infrastructure Inspection Grant (DIIG) Program on December 22, 2026. The initiative will provide $9 million in competitive grants to government agencies to […] The post U.S.
+Link: https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: lidar-photogrammetry
+Source: GIM International
+Title: Lidar drones help to protect Aboriginal heritage in the Blue Mountains
+Snippet: Three previously unregistered Aboriginal rock shelters have been identified in Australia's Blue Mountains using drone-based Lidar. Researchers from the Vere Gordon Childe Centre at the University of S...
+Link: https://www.gim-international.com/news/lidar-drones-help-to-protect-aboriginal-heritage-in-the-blue-mountains
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: autonomous-uav-ai
+Source: IEEE Spectrum Robotics
+Title: Why Skydio Built a Lopsided Drone
+Snippet: Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool stuff. Sadly, Skydio no longer makes cool stuff for consumers , instead focusing on drone platforms for public safety, inspection, and other things that, on a good day, don’t affect me personally.
+Link: https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone
 ----------------------------------------

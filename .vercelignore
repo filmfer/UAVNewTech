@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+__pycache__
+*.pyc
+*.log
+.env
+.env*.local
+newsletter_preview.html

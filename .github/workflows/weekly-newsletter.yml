@@ -1,63 +1,39 @@
-name: Weekly Newsletter Agent
+name: Weekly Scientific Newsletter
 
 on:
   schedule:
-    # 10:00 AM Azores (UTC-1) = 11:00 UTC
-    # Every Monday
+    # 11:00 UTC (10:00 Azores Time) every Monday
     - cron: '0 11 * * 1'
-  workflow_dispatch: # Allows manual testing
+  workflow_dispatch:
 
-# Grant permission to write to GitHub Pages
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 jobs:
-  email_agent:
+  send_briefing:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.11'
 
-      - name: Send Newsletter
+      - name: Generate & Send Individual Briefings
         env:
           EMAIL_USER: ${{ secrets.EMAIL_USER }}
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          WEBAPP_URL: ${{ secrets.WEBAPP_URL }}
+          NEWSLETTER_API_SECRET: ${{ secrets.NEWSLETTER_API_SECRET }}
         run: python newsletter.py
-  build-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
 
-      - name: Set up Python
-        uses: actions/setup-python@v4
+      - name: Upload Newsletter HTML Preview (No Subscriber Data)
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
-          python-version: '3.10'
-
-      - name: Run Generator
-        env:
-          EMAIL_USER: ${{ secrets.EMAIL_USER }}
-          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
-        run: python newsletter.py
-      
-      # This step takes the "index.html" created by python and prepares it for the web
-      - name: Upload Pages Artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.' # Uploads the root folder containing index.html
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          name: newsletter-preview
+          path: newsletter_preview.html
+          retention-days: 14

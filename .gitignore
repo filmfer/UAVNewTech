@@ -14,8 +14,9 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+/lib/
+/lib64/
+!src/lib/
 parts/
 sdist/
 var/
@@ -205,3 +206,18 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Next.js & Vercel
+node_modules/
+.next/
+out/
+.vercel/
+.env*.local
+.env.production
+next-env.d.ts
+
+# Generated local previews & logs
+newsletter_preview.html
+scraper.log
+.vercel
+.env*

@@ -1,51 +1,44 @@
-name: Daily Drone Scrape
+name: Daily Scientific & Editorial Scrape
 
 on:
   schedule:
-    # 8 AM Azores (UTC-1) is 09:00 UTC
-    - cron: '0 9 * * 1'
-  workflow_dispatch: # Allows manual run for testing
+    # 09:00 UTC (08:00 Azores Time) daily
+    - cron: '0 9 * * *'
+  workflow_dispatch:
 
 jobs:
   scrape:
     runs-on: ubuntu-latest
 
     permissions:
-      contents: write  # Critical: Allows the script to commit changes back to repo
+      contents: write
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.11'
 
-      - name: Install dependencies
-        run: |
-          pip install requests
-
-      - name: Run Scraper
+      - name: Run Innovation Collector & AI Synthesizer
         env:
-          # These pull the secrets you saved in GitHub Settings
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           CUSTOM_SEARCH_ENGINE_ID: ${{ secrets.CUSTOM_SEARCH_ENGINE_ID }}
         run: python scraper.py
 
-      - name: Commit and Push Results
+      - name: Commit and Push Curated Archive
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          
-          # Only add the results file, NOT the log
-          git add top_drone_remote_sensing_links.txt
-          
-          git commit -m "Update drone search results [skip ci]" || exit 0
+          git add data/articles.json top_drone_remote_sensing_links.txt
+          git commit -m "Update curated scientific & editorial archive [skip ci]" || exit 0
           git push
 
-      - name: Upload Log Artifact
-        if: always()  # Run this even if the script crashes
+      - name: Upload Scraper Log Artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: scraper-log
