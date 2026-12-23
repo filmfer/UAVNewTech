@@ -1,126 +1,588 @@
 Date Scraped: 2026-12-23
-Tier: scientific | Category: satellite-sar
-Source: Remote Sensing
-Title: A Preliminary Evaluation of Optical Polarimetric Remote Sensing: Experimental Evidence, Feature Analysis, and Insights from Synthetic Aperture Radar
-Snippet: Optical polarimetric remote sensing (OPRS) measures the polarization state of reflected sunlight, providing extra information content about surface properties. Although research on polarimetry has grown in recent years, the role of OPRS images in separating land-cover boundaries for land-cover type classification still requires further experiment evidence. In this study, UAV flight around Poyang Lake was conducted to evaluate the practical performance...
-Link: https://doi.org/10.3390/rs18244432
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: autonomous-uav-ai
-Source: Sensors
-Title: Alternative Positioning and Navigation for UAVs in GNSS-Denied Environments—Existing and Developing Systems
-Snippet: Reliable navigation of unmanned aerial vehicles (UAVs) is increasingly challenged by interference, jamming, and spoofing, affecting Global Navigation Satellite Systems (GNSS). This structured narrative review, based on a documented search of the scientific and grey literature, examines alternative positioning and navigation (APN) approaches for GNSS-denied operations, including inertial, radio-frequency (including signals of opportunity), magnetic,...
-Link: https://doi.org/10.3390/s26248086
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: autonomous-uav-ai
-Source: arXiv Preprint
-Title: TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation
-Snippet: Indoor aerial Vision-and-Language Navigation (Aerial VLN) is a fundamental capability for autonomous drones operating in complex 3D environments. It encompasses three distinct tasks: Category ObjectNav (CatON), Instance ObjectNav (InsON), and Route-following VLN (RfVLN). The same object may play different roles across these tasks, leading to different navigation decisions.
-Link: https://arxiv.org/abs/2612.32189v1
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: precision-agriculture
-Source: arXiv Preprint
-Title: IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026"
-Snippet: The competition "Beyond Visible Spectrum: AI for Agriculture 2026" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independent solution frameworks, two for Task 1 and one for Task 2. Task 1, "Automated Multimodal Crop Disease Diagnosis from Multimodal Remote Sensing Imagery," involved crop disease recognition from co-registered RGB,...
-Link: https://arxiv.org/abs/2612.28273v1
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: precision-agriculture
-Source: arXiv Preprint
-Title: WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials
-Snippet: Wheat stripe rust causes significant yield losses worldwide, yet resistance assessment in breeding trials relies on labor-intensive manual scoring. We developed WheatCruiser, an autonomous field phenotyping platform integrating a high-clearance chassis, real-time kinematic (RTK) navigation, and an independent scanning mechanism for plot-level hyperspectral imaging under controlled illumination at night. Across 14 dates, WheatCruiser surveyed 312 plots...
-Link: https://arxiv.org/abs/2612.26173v1
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: satellite-sar
-Source: Remote Sensing Applications: Society and Environment
-Title: Advances and validation gaps in artificial intelligence and Earth observation for coffee crops: a scoping review
-Snippet: Coffee maps and forecasts from artificial intelligence (AI) and Earth observation (EO) are commonly judged by accuracy on random dataset splits. Such splits can reward models that learn local shade, terrain or flowering patterns. Failures to transfer to another region, season or sensor then surface in use, at the cost of growers, cooperatives and regulators.
-Link: https://doi.org/10.1016/j.rsase.2026.102385
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: satellite-sar
-Source: arXiv Preprint
-Title: SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization
-Snippet: UAV-to-satellite cross-view geo-localization provides an alternative for autonomous UAV positioning in Global Navigation Satellite System (GNSS)-denied environments. However, disparities in imaging scale and field of view induce shifts in local spatial structures and frequency statistics, while UAV heading variations alter the spatial organization of visual features, degrading cross-view matching accuracy. Moreover, conventional task-specific models...
-Link: https://arxiv.org/abs/2612.24413v1
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: autonomous-uav-ai
-Source: arXiv Preprint
-Title: Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework
-Snippet: Autonomous aerial vehicles, such as drones, show great promise for search-and-rescue missions in flooded regions, but they must balance payload against flight time. Depth sensors such as Light Detection and Ranging (LiDAR) and RGB-D cameras provide depth information about subjects of interest relative to flood levels, which is crucial for rescue planning, prioritizing victims, and reconstructing the affected zone. However, these heavy sensors drain...
-Link: https://arxiv.org/abs/2612.18392v1
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: lidar-photogrammetry
-Source: arXiv Preprint
-Title: Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR
-Snippet: Leaf area index (LAI) is a key input for modeling radiative transfer through forest canopies and ecosystem processes such as photosynthesis and transpiration. However, LAI and its vertical profile cannot be measured directly in the field at stand scale. With advances in procedural growth modeling, synthetic mesh models of trees are becoming more realistic and provide the opportunity to quantify the geometry of tree organs programmatically, including...
-Link: https://arxiv.org/abs/2612.35271v1
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: autonomous-uav-ai
-Source: arXiv Preprint
-Title: Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception for Risk-Constrained UAV Navigation in Dense Forests
-Snippet: Flying a UAV autonomously under a forest canopy is hard: GNSS is unreliable, branches are thin and often hidden behind others, and localization error builds up over time. We present THICKET, a belief-space framework that reasons about hidden vegetation in terms of what matters for the next decision, instead of trying to reconstruct every obstacle exactly. It combines stochastic 3D branch-graph completion, counterfactual active perception,...
-Link: https://arxiv.org/abs/2612.14752v1
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: satellite-sar
-Source: arXiv Preprint
-Title: GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal
-Snippet: Cast shadows in low-altitude remote sensing (LARS) imagery obscure surface appearance and hinder downstream visual understanding. Existing LARS shadow-removal methods face three major challenges: (1) scarcity of real paired datasets; (2) ambiguity between dark non-shadow and cast-shadow regions across diverse urban land-cover types; (3) high-resolution inference constrained by model input size, with detail loss from downsampling or illumination...
-Link: https://arxiv.org/abs/2612.14367v1
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: scientific | Category: autonomous-uav-ai
-Source: arXiv Preprint
-Title: MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments
-Snippet: UAVs flying under forest canopy cannot rely on GNSS and must estimate their motion from onboard sensors. Cameras suit small platforms in weight, power, and cost, but forests challenge visual odometry (VO) with repetitive textures and abrupt illumination changes. State of the Art learned feature matchers handle such ambiguity well, yet their attention layers scale quadratically with the number of keypoints, and most learned monocular VO methods recover...
-Link: https://arxiv.org/abs/2612.20047v1
-----------------------------------------
-Date Scraped: 2026-12-23
 Tier: editorial | Category: lidar-photogrammetry
 Source: LiDAR News
 Title: Global Canopy Atlas Unifies 3,458 Airborne Lidar Surveys
-Snippet: A Bristol-led team developed the Global Canopy Atlas by reprocessing airborne laser scanning data from 56 countries into standardized 1-meter canopy height and terrain models, most of which are openly available. Merging airborne lidar datasets from multiple acquisitions often presents a significant challenge, even under ordinary circumstances. Sensors differ, pulse densities differ, ground classification methods […]
+Snippet: Harmonizing multi-agency airborne laser scanning archives has long been hindered by inconsistent pulse densities, sensor footprints, and ground-classification pipelines. A University of Bristol-led effort reprocessed 3,458 discrete-return surveys spanning 56 nations into standardized 1-meter canopy height and digital terrain models. Making the unified dataset openly accessible establishes a rigorous continental-scale reference for calibrating spaceborne biomass missions and regional UAV forest inventories.
 Link: https://lidarnews.com/global-canopy-atlas-airborne-lidar-surveys/
 ----------------------------------------
 Date Scraped: 2026-12-23
 Tier: editorial | Category: autonomous-uav-ai
 Source: DroneLife
 Title: Czech Researchers Successfully Test Autonomous Tilt-Wing Drone Technology
-Snippet: The MiYa project demonstrates a critical flight transition that could enable faster, longer-range unmanned cargo transport without conventional runways. Researchers at the Czech aerospace research organization VZLU AEROSPACE have successfully tested autonomous tilt-wing technology. The achievement addresses one of the most difficult engineering challenges in vertical takeoff and landing (VTOL) aircraft development: the transition from […] The post...
+Snippet: Transitioning smoothly between rotary hover and fixed-wing forward flight remains one of the most aerodynamically sensitive control problems in long-range VTOL aircraft. Czech aerospace institute VZLU Aerospace completed autonomous transition flight tests under the MiYa program, validating closed-loop flight-control laws across nonlinear wing-tilt regimes. Reliable tilt-wing autonomy bridges multirotor deployment flexibility with the endurance required for wide-area remote sensing and logistics.
 Link: https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/
 ----------------------------------------
 Date Scraped: 2026-12-23
 Tier: editorial | Category: autonomous-uav-ai
 Source: DroneLife
-Title: How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar Technologies on the Drone Radio Show
-Snippet: In this episode of the Drone Radio Show, Paul Warley and host Randy Goers discuss Ascent Solar’s innovative solar technology, how it differs from conventional solar panels, the opportunities and limitations of integrating solar power into unmanned aircraft, and how lightweight energy solutions could help shape the future of autonomous systems. Paul Warley is CEO […] The post How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar...
-Link: https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance/
-----------------------------------------
-Date Scraped: 2026-12-23
-Tier: editorial | Category: autonomous-uav-ai
-Source: DroneLife
 Title: U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program
-Snippet: Federal funding will help government agencies adopt drone technology, creating new opportunities for commercial drone manufacturers, software developers and service providers. Department of Transportation (USDOT) announced the launch of its Drone Infrastructure Inspection Grant (DIIG) Program on December 22, 2026. The initiative will provide $9 million in competitive grants to government agencies to […] The post U.S.
+Snippet: Public transportation agencies face growing backlogs in structural inspection of bridges, embankments, and highway corridors where lane closures and rope access create safety hazards. The U.S. Department of Transportation's newly launched Drone Infrastructure Inspection Grant (DIIG) program commits $9 million to fund agency adoption of UAV inspection platforms, photogrammetric workflows, and automated defect-detection software across state and municipal infrastructure.
 Link: https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/
 ----------------------------------------
 Date Scraped: 2026-12-23
 Tier: editorial | Category: lidar-photogrammetry
 Source: GIM International
 Title: Lidar drones help to protect Aboriginal heritage in the Blue Mountains
-Snippet: Three previously unregistered Aboriginal rock shelters have been identified in Australia's Blue Mountains using drone-based Lidar. Researchers from the Vere Gordon Childe Centre at the University of S...
+Snippet: Rugged sandstone gorges and thick sclerophyll canopy in Australia's Blue Mountains have historically obscured archaeological sites from optical aerial surveys and ground reconnaissance. Researchers from the University of Sydney's Vere Gordon Childe Centre deployed UAV-borne LiDAR to strip away dense vegetation returns and resolve micro-topographic overhangs. The survey documented three unregistered Aboriginal rock shelters, demonstrating non-invasive sub-canopy mapping for cultural heritage conservation.
 Link: https://www.gim-international.com/news/lidar-drones-help-to-protect-aboriginal-heritage-in-the-blue-mountains
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: sensors-payloads
+Source: DroneLife
+Title: How Solar Technology Is Extending Drone Flight Endurance: Ascent Solar Technologies on the Drone Radio Show
+Snippet: Battery energy density remains the primary ceiling on multi-hour UAV remote sensing, environmental monitoring, and wide-area telemetry missions. This technical interview with Ascent Solar Technologies examines how flexible, radiation- and vibration-tolerant thin-film solar cells conform to curved UAV airframes where rigid silicon panels add prohibitive weight. The discussion details real-world irradiance constraints, aerodynamic integration, and hybrid power-management trade-offs.
+Link: https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: satellite-sar
+Source: Phys.org Earth Sciences
+Title: Simulations identify how drones could help during typhoons
+Snippet: During a typhoon, unmanned aerial vehicles (UAVs) can potentially be used to conduct necessary services, like delivering emergency supplies and medication or surveying damage, without putting humans in the path of danger.
+Link: https://phys.org/news/2026-12-simulations-drones-typhoons.html
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR
+Snippet: Direct field measurement of forest Leaf Area Index (LAI) at stand scale remains practically impossible, forcing reliance on simplified gap-fraction approximations. Researchers paired procedural 3D tree meshes with the HELIOS++ ray-tracing laser simulator to train transfer-ready machine learning retrievers. Validated against real DJI Zenmuse L2 discrete-return UAV LiDAR in mixed temperate forest, synthetic-only models reached R² = 0.77 (vs. 0.59 baseline) and climbed to R² = 0.85 (RMSE 0.97) after local calibration.
+Link: https://arxiv.org/abs/2612.35271v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: Remote Sensing
+Title: A Preliminary Evaluation of Optical Polarimetric Remote Sensing: Experimental Evidence, Feature Analysis, and Insights from Synthetic Aperture Radar
+Snippet: Optical polarimetric remote sensing (OPRS) captures the polarization state of reflected sunlight to expose surface geometry and dielectric contrasts invisible to standard RGB sensors. Using UAV polarimetric flights over Poyang Lake alongside co-registered Synthetic Aperture Radar (SAR) reference data, this study evaluates feature statistics across vegetation, water, and built-up zones. Selected three-channel polarimetric combinations achieved 0.8736 overall accuracy and 0.8555 weighted F1—matching full-feature sets while streamlining onboard sensor bandwidth.
+Link: https://doi.org/10.3390/rs18244432
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: Sensors
+Title: Alternative Positioning and Navigation for UAVs in GNSS-Denied Environments—Existing and Developing Systems
+Snippet: Escalating GNSS jamming and spoofing have exposed single-modality UAV navigation failures across civil and critical-infrastructure operations. This structured review synthesizes inertial, signals-of-opportunity RF, magnetic anomaly, celestial, and vision-based alternative positioning systems across Technology Readiness Levels and SWaP-C envelopes. It introduces a weighted multi-modal selection procedure and conceptual AI sensor-fusion architecture showing how complementary error profiles mitigate drift and environmental sensitivity.
+Link: https://doi.org/10.3390/s26248086
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: autonomous-uav-ai
+Source: DroneLife
+Title: Cyberhawk Secures FAA Waiver to Fly Four Inspection Drones per Pilot
+Snippet: New nationwide authorization expands beyond visual line of sight operations, improving the economics of drone-based infrastructure inspections. Cyberhawk, an Ondas company, has secured a nationwide waiver from the Federal Aviation Administration (FAA) allowing a single pilot to operate up to four autonomous inspection drones simultaneously beyond visual line of sight (BVLOS).
+Link: https://dronelife.com/2026/12/21/cyberhawk-faa-waiver-multiple-drone-operations/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: lidar-photogrammetry
+Source: LiDAR News
+Title: USDOT Releases a Free 140-Billion-Point Lidar Map of Denver and Salt Lake City
+Snippet: A new USDOT lidar map gives anyone a free, highly detailed 3D look at two American cities. Department of Transportation released more than 140 billion airborne lidar points covering metro Denver, Salt Lake City and 407 miles of interstate, open for anyone to download.
+Link: https://lidarnews.com/https-lidarnews-com-usdot-lidar-map-of-denver-salt-lake-city-insights/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: arXiv Preprint
+Title: TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation
+Snippet: Existing aerial Vision-and-Language Navigation benchmarks test object search and route-following in separate scenes, conflating semantic reasoning with geometry changes. TriNav-UAV unifies Category ObjectNav, Instance ObjectNav, and Route-following VLN over paired indoor 3D trajectories combining front RGB-D and omnidirectional LiDAR. The authors also introduce HOVER, a task-conditioned spatial evidence prior that consistently improves unseen-scene navigation across baseline policies.
+Link: https://arxiv.org/abs/2612.32189v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: arXiv Preprint
+Title: IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026"
+Snippet: Automated crop disease diagnosis often falters when spectral bands and spatial resolutions differ across UAV and satellite platforms. Winning 1st and 3rd place in the ICPR 2026 Beyond Visible Spectrum competition, these frameworks pair temperature-calibrated multimodal ensemble fusion with optimal transport on co-registered UAV imagery, alongside a hierarchical Swin Transformer for Sentinel satellite classification. The results demonstrate quantifiable gains from physically grounded spectral alignment over naive feature concatenation.
+Link: https://arxiv.org/abs/2612.28273v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: arXiv Preprint
+Title: WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials
+Snippet: Manual visual scoring of wheat stripe rust bottlenecks breeding trials, while daytime UAV flights suffer from fluctuating solar geometry. Across 14 dates and 4,318 plot scans, the autonomous RTK-guided WheatCruiser platform benchmarked nocturnal full-range hyperspectral sensing against 5-band UAV multispectral imagery under genotype-blocked cross-validation. Ridge regression over just 30 mRMR-selected VNIR wavelengths matched full-spectrum accuracy, pointing to lean next-generation multispectral UAV band designs.
+Link: https://arxiv.org/abs/2612.26173v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: forestry-wildfire
+Source: LiDAR News
+Title: NASA Builds Statewide California Fuel Maps From 3DEP Lidar
+Snippet: NASA has merged a decade of public airborne lidar over California into one set of terrain and vegetation structure maps. The release, announced November 18 through the agency’s Wildfire, Ecosystem Resilience, .
+Link: https://lidarnews.com/nasa-werk-lidar-fuel-maps-california-3dep-canopy/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: autonomous-uav-ai
+Source: GPS World
+Title: FlytBase and Lighthouse Avionics Partner to Unlock FAA-Compliant BVLOS Drone Flights Above 200 Feet
+Snippet: FlytBase, an enterprise Physical AI platform for drone autonomy, and Lighthouse Avionics, a U.S.-based provider of camera-based Detect-and-Avoid (DAA) airspace awareness systems, have announced a strategic partnership to help commercial drone operators secure FAA approval for beyond-visual-line-of-sight (BVLOS) flight above 200 feet. The post FlytBase and Lighthouse Avionics Partner to Unlock FAA-Compliant BVLOS Drone Flights Above 200 Feet first appeared on GPS World .
+Link: https://www.gpsworld.com/flytbase-and-lighthouse-avionics-partner-to-unlock-faa-compliant-bvlos-drone-flights-above-200-feet/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: arXiv Preprint
+Title: SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization
+Snippet: Cross-view matching between low-altitude UAV imagery and orbital satellite tiles typically degrades under heading rotations, scale disparities, and scarce labeled flights. SSP-DINO-Net freezes most of a remote-sensing-pretrained DINOv3 backbone, introducing a Zero-Init Spatial-Spectral Adapter and a Polar-Frequency Aggregator that extracts angular Fourier magnitudes in radial-angular coordinates. Evaluated on UAV-VisLoc and SUES-200, it outperforms state-of-the-art matchers under severe heading shifts with markedly reduced training budgets.
+Link: https://arxiv.org/abs/2612.24413v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: arXiv Preprint
+Title: MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments
+Snippet: Monocular visual odometry in forests struggles with repetitive foliage textures, severe lighting shifts, and quadratic attention overhead in learned keypoint matchers. MonoS6VO introduces SelectiveGlue—substituting intra-image self-attention with linear-complexity Mamba-3 state-space modeling—paired with a Fourier Pose Decoder that regresses direct metric translation. On TartanAir forest benchmarks and real UAV forest flights, it reduces absolute trajectory error from 11.86 m to 7.32 m with 36% lower memory usage.
+Link: https://arxiv.org/abs/2612.20047v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: arXiv Preprint
+Title: Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework
+Snippet: Flood search-and-rescue drones face a sharp payload-endurance trade-off: heavy LiDAR and RGB-D rigs shorten flight coverage, while standard 2D cameras cannot gauge water depth around stranded victims. This unified framework extracts relative 3D height statistics across floodwater, humans, vehicles, and structures purely from monocular RGB video. Offline RF-DETR-Seg achieves 67.2% mask mAP@50–95 for rescue mapping, while onboard YOLO11l-seg enables real-time autonomous prioritization.
+Link: https://arxiv.org/abs/2612.18392v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: arXiv Preprint
+Title: Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception for Risk-Constrained UAV Navigation in Dense Forests
+Snippet: Autonomous flight beneath dense forest canopies fails when occluded thin branches and GNSS drift compound localization error. The THICKET framework replaces exhaustive geometric mapping with stochastic 3D branch-graph completion, counterfactual active perception, trunk-anchored localization, and chance-constrained neural MPC. Across real NIBIO and WildScenes forest datasets, it lifts mission success from 85.0% to 93.0% while cutting critical false negatives by 32.9% at 94.8 ms p95 latency.
+Link: https://arxiv.org/abs/2612.14752v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal
+Snippet: Deep cast shadows in low-altitude remote sensing (LARS) degrade photogrammetric matching and land-cover segmentation, yet existing removers distort genuinely dark rooftops and asphalt or break at 4K resolution. Researchers release CCSR—over 11,000 aligned real-world urban shadow pairs covering 4.44 km²—and introduce GeoSurprise, a diffusion model guided by locally geometry-consistent illumination anomalies. Hierarchical Lab-space fusion restores full-resolution 4K imagery with consistent radiometry across UAV-SC and CCSR.
+Link: https://arxiv.org/abs/2612.14367v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: Hybrid Advances
+Title: Advancing precision agriculture through hybrid intelligence: A comprehensive review of machine learning applications, limitations, and future prospects
+Snippet: This review synthesizes machine learning (ML) applications in precision agriculture (PA) published between 2022 and 2026, focusing on model performance, real-world limitations, and application potential. Unlike earlier reviews covering literature up to 2020 or single tasks, it uses a PRISMA-reported systematic search with an explicit coding scheme and proposes a five-level taxonomy of hybrid intelligence (data, model, knowledge, system, and human–AI).
+Link: https://doi.org/10.1016/j.hybadv.2026.100789
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: Remote Sensing Applications: Society and Environment
+Title: Advances and validation gaps in artificial intelligence and Earth observation for coffee crops: a scoping review
+Snippet: Random train-test splits in agricultural Earth observation routinely inflate accuracy by leaking local shade, terrain, and phenological cues. In a PRISMA-ScR scoping review of 97 primary predictive AI-EO studies (2015–2026), researchers found fewer than one in ten tested cross-region, cross-season, or cross-sensor transfer. They propose the six-stage Coffee Intelligence framework and CoffeeBench checklist mandating pre-fixed spatiotemporal splits and calibrated uncertainty before operational deployment.
+Link: https://doi.org/10.1016/j.rsase.2026.102385
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: Smart Agricultural Technology
+Title: Multimodal artificial intelligence for precision agriculture: A comprehensive review of cross-modal data fusion, foundation models and intelligent decision support
+Snippet: Precision agriculture has accumulated an unprecedented diversity of observational streams, satellite and uncrewed aerial imagery, radar backscatter, hyperspectral cubes, LiDAR point clouds, in-situ sensor networks, weather reanalyses, soil surveys, management records and genomic panels, yet most deployed models still reason over a single modality at a time. This review synthesises the field through a systematic, PRISMA-guided screening of 5,635 Scopus records.
+Link: https://doi.org/10.1016/j.atech.2026.102763
 ----------------------------------------
 Date Scraped: 2026-12-23
 Tier: editorial | Category: autonomous-uav-ai
 Source: IEEE Spectrum Robotics
 Title: Why Skydio Built a Lopsided Drone
-Snippet: Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool stuff. Sadly, Skydio no longer makes cool stuff for consumers , instead focusing on drone platforms for public safety, inspection, and other things that, on a good day, don’t affect me personally.
+Snippet: Fixed-wing surveying and inspection UAVs frequently compromise sensor field-of-view or propulsion efficiency to maintain classical bilateral symmetry. Drawing on historical asymmetrical airframes such as Burt Rutan's Boomerang, Skydio's F10 Lightrunner offsets fuselage and payload pods to isolate optical gimbals from aerodynamic wake and simplify automated launch. IEEE Spectrum examines the stability trade-offs and flight-control compensation enabling high-speed autonomous operation.
 Link: https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: forestry-wildfire
+Source: GIM International
+Title: Airborne Lidar puts 8.5 billion Finnish trees on the map one crown at a time
+Snippet: What began as a research experiment has become one of the most detailed forest inventories in the world. Finland’s forest database now holds data on 8.5 billion individual trees across 29 million hect...
+Link: https://www.gim-international.com/news/airborne-lidar-puts-85-billion-finnish-trees-on-the-map-one-crown-at-a-time
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: lidar-photogrammetry
+Source: xyHt Magazine
+Title: Charting the Caribbean’s Future: How Lidar Data Is Transforming Climate Resilience Across the Region
+Snippet: Floodwaters push inland into neighborhoods and tourist meccas once considered safe. Climate change poses significant problems in the region. Damaging floods and storms have more than tripled since the early 2000s, .
+Link: https://www.xyht.com/magazine/magazine-magazine/charting-the-caribbeans-future-how-lidar-data-is-transforming-climate-resilience-across-the-region/
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: International Journal of Research in Agronomy
+Title: Drone-based disease detection in agriculture using artificial intelligence and geospatial analysis for sustainable crop management: A comprehensive review
+Snippet: Conventional disease diagnosis primarily relies on field scouting and visual assessment, which are labor-intensive, subjective, dependent on expert knowledge and often ineffective for detecting disease at early stages or across large agricultural landscapes. Recent advances in unmanned aerial vehicle (UAV) technology have provided a powerful platform for high-resolution, rapid and non-destructive crop monitoring.
+Link: https://doi.org/10.33545/2618060x.2026.v9.i11sd.90949
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: editorial | Category: autonomous-uav-ai
+Source: GIM International
+Title: AI and drones join forces to inspect UK electricity grid
+Snippet: UK drone inspection specialist Team UAV has completed a drone inspection programme for National Grid Electricity Distribution (NGED), which operates the local electricity network across the Midlands,...
+Link: https://www.gim-international.com/news/ai-and-drones-join-forces-to-inspect-uk-electricity-grid
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: Journal of Sustainable Technology in Agriculture
+Title: From Detection to Action: Smart Technologies for Precision Weed Management
+Snippet: This review examines recent advances in smart spraying technologies, focusing on target information acquisition, feature extraction, data mining, deep learning, prescription mapping, autonomous vehicle control, and precise spray delivery. Optical, thermal, multispectral, hyperspectral and acoustic sensing enable detection and characterization of weeds and other crop-protection targets, while machine learning and deep learning support automated recognition and spatial decision-making.
+Link: https://doi.org/10.65287/josta.202609.fa00
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: IEEE Geoscience and Remote Sensing Magazine
+Title: Transparentize A Shallow Cryosphere: High-Resolution Subsurface Imaging Using UAV-Borne Ground-Penetrating Radar: A review and prospective
+Snippet: Accurate characterization of shallow cryosphere subsurface structures is critical for understanding snow and ice dynamics, evaluating environmental hazards, and informing climate-related decision making. Recent advances in unmanned aerial vehicles (UAVs) and compact radar instrumentation have enabled UAV-borne ground penetrating radar (GPR) as a non-contact alternative for subsurface sensing in these environments.
+Link: https://doi.org/10.1109/mgrs.2026.3712358
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: arXiv Preprint
+Title: A PyTorch Library for Hyperspectral Image Models: Technical Report
+Snippet: Hyperspectral remote sensing has advanced across diverse deep learning paradigms, including spectral spatial CNNs, Vision Transformers, Mamba, graph neural networks, Kolmogorov Arnold networks, and self supervised masked autoencoding. Yet progress remains hindered by fragmented repositories, incompatible tensor conventions, and non standardized evaluation. No paradigm universally dominates, while sub 1 M parameter models can match architectures two orders of magnitude larger.
+Link: https://arxiv.org/abs/2609.39871v3
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: Remote Sensing
+Title: Dynamic Reconstruction of Vegetation Earth Observation Time Series: Beyond Gap-Filling in Level-3 Products
+Snippet: Level-3 (L3) Earth observation (EO) products are commonly generated through temporal compositing, smoothing, and gap-filling of Level-2 retrievals. While these procedures provide spatially and temporally continuous datasets, they rely on interpolation assumptions that cannot adequately capture high-frequency, non-linear physiological dynamics of vegetation.
+Link: https://doi.org/10.3390/rs18183178
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: Remote Sensing
+Title: An Intelligent Method for Ice Thickness Identification Using Drone-Borne Ground-Penetrating Radar
+Snippet: Unmanned Aerial Vehicle-borne Ground-Penetrating Radar (UAV-GPR) has been used for ice thickness monitoring in lakes and rivers due to its non-contact measurement, high resolution, and operational flexibility. Existing algorithms can extract ice layer boundaries by tracking continuous bottom reflections in GPR images.
+Link: https://doi.org/10.3390/rs18183087
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: Forestry: An International Journal of Forest Research
+Title: UAV-LiDAR based tree species identification under leaf-on, leaf-off, and combined canopy conditions in a mixed temperate forest
+Snippet: Accurate identification of individual trees’ species is essential for assessing forest biodiversity and supporting sustainable ecosystem management. This study investigates the capability of Uncrewed Aerial Vehicle Light Detection and Ranging (UAV-LiDAR) features to identify six tree species in a mixed temperate forest in Germany. A Random Forest (RF) algorithm was then applied to identify the tree species and evaluate the importance of features.
+Link: https://doi.org/10.1093/forestry/cpag069
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: arXiv Preprint
+Title: 3D Radar Imaging from the UAV Nadir
+Snippet: Radars improve the sensing robustness of UAVs by operating under poor lighting and weather conditions and seeing through occlusions such as vegetation. However, they suffer from poor angular resolution, which can be addressed using synthetic aperture radar (SAR) algorithms. State-of-the-art UAV SAR methods operate at a depression angle and are not suitable for sensor fusion applications where the data are collected from areas directly below the UAV (i.e., the UAV nadir).
+Link: https://arxiv.org/abs/2609.04848v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: Drones
+Title: GSSeq: Rendered-Reference Sequential Loop Verification for UAV 3D Gaussian Splatting SLAM
+Snippet: UAVs increasingly rely on accurate SLAM for aerial mapping and inspection in GPS-denied environments. 3D Gaussian Splatting (3DGS) has opened a new direction for UAV mapping by allowing SLAM systems to build dense, photorealistic, and renderable maps. Yet in 3DGS SLAM the map is optimized from the pose graph, so a false loop closure can deform both the UAV trajectory and the Gaussian map consumed by downstream UAV autonomy.
+Link: https://doi.org/10.3390/drones10090643
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: Design+
+Title: Designing a JPEG-compatible receiver-side residual refinement pipeline for unmanned aerial vehicle image transmission and object detection
+Snippet: Unmanned aerial vehicle (UAV) image transmission commonly relies on JPEG because of its interoperability and low deployment cost, yet compression can weaken structures used by downstream object detectors. JCRR comprises bounded residual reconstruction (BRR) and structure-prior residual refinement (SPRR), which adds a normalized Sobel edge prior. Both variants refine JPEG-decoded images before a fixed YOLO26s detector.
+Link: https://doi.org/10.36922/dp026260029
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: Applied Sciences
+Title: LV-GS SLAM: A Decoupled LiDAR–Visual 3D Gaussian Splatting SLAM in a Large-Scale Environment
+Snippet: 3D Gaussian Splatting (3DGS) has gained prominence in autonomous driving and robotics for its rendering efficiency and high-fidelity reconstruction capabilities. However, incremental 3DGS map construction at large scales remains challenging due to sensor sparsity and computational constraints. This system provides fast and robust pose estimation while also enabling photorealistic rendering.
+Link: https://doi.org/10.3390/app16168028
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: The Photogrammetric Record
+Title: Scalable Urban Forest Monitoring: High‐Precision Individual Tree Inventory Using Low‐Cost Oblique UAV Photogrammetry
+Snippet: Accurate measurement of individual‐tree structural parameters is critical for forest inventory, carbon stock assessment, and urban ecosystem monitoring; however, low‐cost image‐based approaches often fail to capture under‐canopy structures due to canopy occlusion and limited trunk visibility. SfM–MVS processing of 918 images produced a high‐density point cloud (162.5 million points) with 1.54 cm/pixel ground sampling distance.
+Link: https://doi.org/10.1111/phor.70061
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: Remote Sensing
+Title: Physics-Aware Deep Learning for SAR and InSAR Remote Sensing: Models, Methods, and Open Challenges
+Snippet: SAR and InSAR are fundamental sensing modalities for all-weather, day-and-night Earth observation because they operate independently of solar illumination and retain sensitivity to scene structure under conditions that often limit optical imaging. We further discuss representative applications, dataset and evaluation issues, domain-shift challenges, and trustworthy deployment.
+Link: https://doi.org/10.3390/rs18152567
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: arXiv Preprint
+Title: ReLATE: Reliability-Guided Evidence Fusion for Robust UAV--Satellite cross-view Geo-Localization
+Snippet: In real-world flights, however, UAV observations are frequently affected by adverse weather, illumination changes, platform motion, sensor noise, and compression, while the robustness of existing methods under such degradations remains largely unexamined. In this paper, we present UAVSat-Deg, a large-scale robustness benchmark for degraded UAV-satellite geo-localization, comprising University-1652-Deg and SUES-200-Deg.
+Link: https://arxiv.org/abs/2607.25524v2
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: arXiv Preprint
+Title: OffNadirLoc: Benchmark and Framework for Challenging UAV-to-Satellite Geo-Localization under Large Off-Nadir Views
+Snippet: Cross-view geo-localization between UAV and satellite imagery remains a fundamental yet highly challenging task, especially under large off-nadir views where drastic perspective distortions, occlusions, and appearance gaps occur. Existing benchmarks and methods primarily focus on near-nadir scenarios and often overlook the importance of structural scene understanding and intra-domain relational constraints, limiting their performance in real-world deployments.
+Link: https://arxiv.org/abs/2607.19951v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: Sustainability
+Title: YOLO-MR: An Efficient Forest Fire Detection Framework with Lightweight Design for UAV-Based Sustainable Intelligent Forestry Monitoring
+Snippet: Forest fires pose a serious threat to forest ecosystems, biodiversity, carbon sequestration, and sustainable socioeconomic development. Timely and accurate detection is essential for effective early warning and emergency response. However, existing deep learning-based methods often face challenges in balancing detection accuracy and computational efficiency under UAV-assisted forestry monitoring scenarios.
+Link: https://doi.org/10.3390/su18147331
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: Science of Remote Sensing
+Title: Geospatial foundation models enable data-efficient tree species mapping in temperate mountain forests
+Snippet: Accurate mapping of tree species from satellite data remains challenging in heterogeneous mountain forests due to environmental gradients, mixed stands, and limited training labels. Geospatial foundation models (GFMs) learn rich representations from large multi-sensor archives, but their utility for species-level mapping remains unclear. GFM embeddings consistently outperform conventional baselines (weighted F1 = 0.83 vs.
+Link: https://doi.org/10.1016/j.srs.2026.100466
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: IEEE Geoscience and Remote Sensing Magazine
+Title: Deep-Penetrating Uncrewed Aerial Vehicle-Based Ground-Penetrating Radar for Landslide Surveys: A framework for high-resolution migration imaging and bedrock interface extraction
+Snippet: Landslides pose significant risks to lives and infrastructure, and their evolution depends critically on the morphology of the bedrock interface. Unmanned aerial vehicle (UAV)-based ground-penetrating radar (GPR) offers a promising noncontact geophysical solution for mapping these complex structures. To mitigate structural ambiguities induced by rugged topography, we first propose reverse-time migration (RTM) formulated in a curvilinear coordinate system.
+Link: https://doi.org/10.1109/mgrs.2026.3702334
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: arXiv Preprint
+Title: AUSLUN: A Fixed-Hover UAV--USV System for GNSS-Denied Maritime Search and Navigation
+Snippet: Global navigation satellite system (GNSS) denial can prevent an unmanned surface vehicle (USV) from both finding a distant vessel and maintaining a globally referenced approach. This paper presents AUSLUN (Automatic UAV Search, Localization, and USV Navigation), a fixed-hover aerial-surface system that uses a coastal unmanned aerial vehicle (UAV), which estimates its own pose through visual-inertial odometry (VIO), as a long-range sensing and navigation anchor.
+Link: https://arxiv.org/abs/2606.29875v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: Journal of Military Science and Technology
+Title: Robust and lightweight UAV visual localization in GNSS-denied environments using a variational autoencoder
+Snippet: This paper proposes a robust and lightweight visual localization framework for UAVs in GNSS-denied environments. Utilizing a Variational Autoencoder (VAE) trained on full RGB imagery, the system extracts rich features compressed into an optimized 256-dimensional latent space to accommodate onboard constraints. These features are matched using an unnormalized Euclidean distance, while a Linear Kalman Filter (LKF) smooths the trajectory.
+Link: https://doi.org/10.54939/1859-1043.j.mst.112.2026.56-63
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: arXiv Preprint
+Title: FlameVQA: A Physically-Grounded UAV Wildfire VQA Benchmark with Radiometric Thermal Supervision
+Snippet: Wildfire monitoring from UAVs requires reliable reasoning over complex aerial scenes, where smoke, scale variation, and occlusions often limit RGB-only interpretation. We introduce FlameVQA, a multiple-choice visual question answering benchmark for UAV-based wildfire intelligence built on FLAME 3, leveraging paired RGB imagery and radiometric thermal TIFFs for temperature-grounded, safety-critical reasoning.
+Link: https://arxiv.org/abs/2606.27128v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: Sensors
+Title: Estimation of Seaweed Biomass in Shallow Coastal Waters Using UAV Bathymetric LiDAR and Automated 3D Point Cloud Segmentation
+Snippet: Accurate and wide-area estimation of seaweed biomass is essential for evaluating blue carbon. Conventional diver surveys and two-dimensional (2D) aerial imagery analysis face challenges such as intensive labor and biomass underestimation. While Unmanned Aerial Vehicle-based Light Detection and Ranging (UAV-LiDAR) provides dense 3D spatial data, classifying point clouds in extremely shallow coastal waters with dense kelp and artificial structures remains difficult.
+Link: https://doi.org/10.3390/s26123945
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: arXiv Preprint
+Title: UAV-CAS: A Calibrated Digital-Twin Dataset for Intrusion Detection in UAV Swarm Networks
+Snippet: Intrusion detection systems (IDS) trained on wired-network benchmarks degrade sharply in real-world unmanned aerial vehicle (UAV) swarms, where mobility, fluctuating link quality, and decentralized routing reshape traffic distributions. Existing UAV-specific datasets also do not systematically vary these conditions, leaving no way to train or test an IDS against the very shift that defeats it.
+Link: https://arxiv.org/abs/2606.17845v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: Remote Sensing
+Title: Scale-Aware Interpretation of Vegetation Traits and SIF-Based Dynamics in Earth Observation
+Snippet: Satellite-based vegetation monitoring has evolved from mapping vegetation canopy properties at single points in time toward analysing time-resolved dynamics of vegetation traits and process-related variables. Retrieved traits and solar-induced chlorophyll fluorescence (SIF) are inherently defined by sensor-specific spatial resolution, temporal integration, and spectral response.
+Link: https://doi.org/10.3390/rs18121951
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: Sensors
+Title: GeoFusion-3D: Multi-Scale Geomorphic Feature Fusion for Landslide Scar Detection Using UAV-Mounted LiDAR
+Snippet: Landslide detection has largely relied on supervised learning or DEM-based representations, which can limit rapid deployment and generalization across heterogeneous terrain. In this work, we present a zero-shot, fully unsupervised framework that identifies landslide-like geomorphic instability candidates from raw UAV-mounted LiDAR, removing the need for labeled data, pre-event baselines, or rasterized terrain abstractions.
+Link: https://doi.org/10.3390/s26113557
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: International Journal of Drug Delivery Technology
+Title: Smart Farming with Deep Learning: CNN-Based Crop Disease Detection Using Drone Imaging and IoT
+Snippet: Plant diseases represent a major challenge to global food security, often resulting in severe yield reductions if not detected and controlled promptly. This work introduces an AI-based framework that integrates deep learning, drone-assisted imaging, and IoT-enabled real-time monitoring for effective disease detection and management. A convolutional neural network (CNN) is trained on crop leaf image datasets to accurately classify different disease types.
+Link: https://doi.org/10.25258/ijddt.16.34s.64
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: Jurnal Penelitian Pendidikan IPA
+Title: Modeling Aboveground Biomass and Stand Density Using Forest Canopy Density in a Tropical Natural Forest Concession
+Snippet: Natural forests within the concession area of PT Bharinto Ekatama are critical for carbon storage and ecosystem service provision, yet efficient methods to quantify stand biophysical parameters at scale remain limited. Field data were collected from 30 plots (50 × 50 m) between January and June 2025, complemented by Landsat 8 OLI/TIRS imagery. FCD was derived from the integration of Advanced Vegetation, Bare Soil, Shadow, and Thermal indices.
+Link: https://doi.org/10.29303/jppipa.v12i5.14793
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: Drones
+Title: Real-Time Autonomous UAV Navigation with SLAM-Based Mapping and Direction-Oriented Exploration in Forest-like GNSS-Denied Scenarios
+Snippet: In environments where GNSS signals are unavailable—such as indoor spaces, underground facilities, and forested areas—autonomous UAV navigation faces challenges related to localization uncertainty and limited onboard sensing capability. This study proposes a lightweight navigation framework using a single Intel RealSense D435i depth camera, integrating RTAB-Map SLAM, DWA-based local planning, and a direction-oriented frontier exploration strategy.
+Link: https://doi.org/10.3390/drones10060399
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: International Journal of Science, Strategic Management and Technology
+Title: Multimodal Edge Intelligence for Crop Disease Detection and Irrigation Advisory in Precision Agriculture
+Snippet: Crop losses caused by disease, water stress, and delayed field intervention remain a major challenge for small and medium farmers. Conventional advisory systems often depend on manual inspection or cloud-only diagnosis, which can be slow in rural environments where connectivity is limited. The system uses a compact convolutional neural network for visual symptoms and a sensor-fusion module for environmental risk estimation.
+Link: https://doi.org/10.55041/ijsmt.v2i5.232
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: arXiv Preprint
+Title: Omnidirectional Transponder for Narrow-band Radar Calibration
+Snippet: Conventional reference targets for Synthetic Aperture Radar (SAR) calibration, such as corner reflectors and standard transponders, are often inherently large and suffer from limited viewing angles. While the operational bandwidth is consequently narrowed, restricting its use primarily to azimuth-direction calibrations, the design excels at providing highly accurate pulse-to-pulse phase measurements across the synthetic aperture.
+Link: https://arxiv.org/abs/2605.07205v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: Forests
+Title: Estimating Forest Aboveground Biomass at the Stand Scale Using Voxel-Based 3D Canopy Structures from Airborne LiDAR
+Snippet: Accurate estimation of forest aboveground biomass (AGB) is pivotal for assessing forest carbon sequestration and informing global change studies. Conventional LiDAR-based AGB estimation approaches primarily rely on height and density metrics, which inadequately characterize the complex three-dimensional (3D) structure of forest canopies. First, voxel-based metrics (Voxel Canopy Height Model (VCHM), canopy volume, and canopy surface area) were extracted from voxelized point clouds.
+Link: https://doi.org/10.3390/f17050537
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: Sensors
+Title: AI-Enhanced Thermal–Visual–Inertial Odometry and Autonomous Planning for GPS-Denied Search-and- Rescue Robotics
+Snippet: Search and rescue (SAR) missions in collapsed or underground environments remain challenging due to GPS unavailability, which hinders localization and autonomous navigation. Systems that rely on single-sensor inputs or structured settings often degrade under smoke, dust, or dynamic clutter. This paper presents an autonomous ground robot for GPS-denied SAR that integrates low-cost thermal, visual, inertial, and acoustic cues within a unified, computation-efficient architecture.
+Link: https://doi.org/10.3390/s26082462
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: arXiv Preprint
+Title: GreenScatter: Through-Canopy Soil Moisture Sensing with UAV-Mounted Radar
+Snippet: Soil moisture is a critical variable for managing irrigation, improving crop yield, and understanding field-scale hydrology. Radars mounted on unmanned aerial vehicles (UAVs) offer a promising means to monitor soil moisture over large fields with flexible, high-resolution coverage. However, during the growing season, canopy scattering and soil reflections become strongly coupled in the radar measurement.
+Link: https://arxiv.org/abs/2604.09363v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: arXiv Preprint
+Title: Satellite-Free Training for Drone-View Geo-Localization
+Snippet: Drone-view geo-localization (DVGL) typically assumes access to satellite imagery during task-specific development. We study a late-arriving-gallery setting, where model development relies only on grouped source UAV observations and the target satellite gallery remains unavailable until the model is frozen. OCL reconstructs each source scene using structure-from-motion and 3D Gaussian Splatting, and renders canonical complementary views to complete its observation orbit.
+Link: https://arxiv.org/abs/2604.01581v4
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: Remote Sensing
+Title: A Novel Lightweight and Compact Multi-Rotor UAV Ka-Band Pulse-Doppler Synthetic Aperture Radar System
+Snippet: Lightweight multi-rotor unmanned aerial vehicles (UAVs) have shown great potential in flexible Earth observation, but they impose strict restrictions on payload, volume, and power consumption. Traditional pulse-Doppler synthetic aperture radar (SAR) systems offer high imaging performance but suffer from high peak power and large volume, making them unsuitable for lightweight UAV platforms.
+Link: https://doi.org/10.3390/rs18071047
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: arXiv Preprint
+Title: Cyber-Physical System Design Space Exploration for Affordable Precision Agriculture
+Snippet: Precision agriculture promises higher yields and sustainability, but adoption is slowed by the high cost of cyber-physical systems (CPS) and the lack of systematic design methods. Using integer linear programming (ILP) with SAT-based verification, our approach trades off among cost, coverage, and payload while ensuring constraint compliance and a multitude of alternatives.
+Link: https://arxiv.org/abs/2603.24785v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: Fire
+Title: Evaluation of Ground-Based Smoke Sensors for Wildfire Detection and Monitoring in Canada
+Snippet: In Canada, early fire detection is an important component of wildfire management, and it utilizes a combined effort approach including public reports, aviation patrols, and satellite observations. The role of ground-based continuous smoke sensors has not been formally assessed in Canadian wildfire management detection systems. Smoke sensor detection of fires was compared to polar orbiting and geostationary fire detection.
+Link: https://doi.org/10.3390/fire9040141
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: International Journal of Theoretical & Applied Computational Intelligence
+Title: AI-Based Aerial Image Object Detection and Classification for Autonomous UAV Navigation and Control
+Snippet: Unmanned aerial vehicles (UAVs) have become key platforms for surveillance, reconnaissance, and autonomous navigation. This paper presents a detailed AI-based framework for aerial image object detection and classification, intended for autonomous UAV navigation and control systems. The proposed approach combines recent deep learning models, namely YOLO-based detectors and attention-enhanced convolutional neural networks, to achieve real-time aerial object detection in complex scenarios.
+Link: https://doi.org/10.65278/ijtaci.2026.61
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: arXiv Preprint
+Title: Architecture for Multi-Unmanned Aerial Vehicles based Autonomous Precision Agriculture Systems
+Snippet: The use of unmanned aerial vehicles (UAVs) in precision agriculture has seen a huge increase recently. This paper defines the various tasks of the UAVs in precision agriculture and model them into an architectural framework. The presented architecture is built on the context that there will be minimal physical intervention to do the tasks defined with multiple coordinated and cooperative UAVs.
+Link: https://arxiv.org/abs/2603.21183v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: Electronics
+Title: APF-Driven Lightweight UAV Swarm Trajectory Optimization in GNSS-Denied Air–Terrestrial Navigation
+Snippet: To enable autonomous route planning for UAV swarms in dynamic air–terrestrial cooperative navigation scenarios within GNSS-denied environments, this paper proposes a lightweight framework based on the Artificial Potential Field (APF) method. In the considered architecture, UAVs act as mobile transit navigation nodes that relay positioning information from sparse ground anchors to terrestrial users. To this end, an APF-based autonomous joint route planning approach is developed.
+Link: https://doi.org/10.3390/electronics15061207
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: arXiv Preprint
+Title: BAWSeg: A UAV Multispectral Benchmark for Barley Weed Segmentation
+Snippet: Accurate weed mapping in cereal fields requires pixel-level segmentation from UAV imagery that remains reliable across fields, seasons, and illumination. The radiance stream learns from calibrated five-band reflectance using local residual convolutions, channel recalibration, spatial gating, and skip-connected decoding, which preserve fine textures, row boundaries, and small weed structures that are often weakened after ratio-based index compression.
+Link: https://arxiv.org/abs/2603.01932v2
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: Large-scale Photorealistic Outdoor 3D Scene Reconstruction from UAV Imagery Using Gaussian Splatting Techniques
+Snippet: Unmanned aerial vehicles (UAVs) are extensively used in aerial real-time perception applications. Moreover, recent advances in 3D Gaussian Splatting (3DGS) have demonstrated significant potential for real-time neural rendering. However, their integration into end-to-end UAV-based reconstruction and visualization systems remains underexplored.
+Link: https://arxiv.org/abs/2602.20342v1
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: Remote Sensing
+Title: A Systematic Review of Available Multispectral UAV Image Datasets for Precision Agriculture Applications
+Snippet: These platforms provide high-resolution, temporally dense data crucial for monitoring crop health, optimizing resource management, and predicting yield. However, the development and validation of robust data-driven algorithms, from vegetation index analysis to complex deep learning models, are contingent upon the availability of high-quality, standardized, and publicly accessible datasets.
+Link: https://doi.org/10.3390/rs18040659
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: Fire
+Title: Early Wildfire Smoke Detection with a Multi-Resolution Framework and Two-Stage Classification Pipeline
+Snippet: Early wildfire smoke detection is critical for preventing small ignitions from escalating into large-scale fires, yet early-stage smoke plumes are often faint, low-contrast, and spatially small. When full-resolution frames are resized to satisfy fixed-input detector architectures and enable efficient batched GPU inference, these subtle cues are further diminished, leading to missed detections and unreliable scores near deployment thresholds.
+Link: https://doi.org/10.3390/fire9020092
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: Journal of Asian Scientific Research
+Title: Wildlife protection through UAV surveillance with thermal infrared imaging and deep learning
+Snippet: The study addresses the limitations of RGB and night-vision cameras, which perform poorly in low-light and vegetation-dense environments, by introducing a unified deep learning approach tailored for TIR data. The methodology uses the BIRDSAI aerial thermal dataset and adapts the YOLOR architecture through multi-channel TIR augmentation and adaptive thresholding. Experiments were performed on both synthetic and real TIR sequences with extensive augmentation to enhance robustness.
+Link: https://doi.org/10.55493/5003.v16i2.5892
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: Zero-Shot UAV Navigation in Forests via Relightable 3D Gaussian Splatting
+Snippet: UAV navigation in unstructured outdoor environments using passive monocular vision is hindered by the substantial visual domain gap between simulation and reality. While 3D Gaussian Splatting enables photorealistic scene reconstruction from real-world data, existing methods inherently couple static lighting with geometry, severely limiting policy generalization to dynamic real-world illumination.
+Link: https://arxiv.org/abs/2602.07101v2
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: BIO Web of Conferences
+Title: BathySAR-Net: An Artificial Neural Network-Based Model For Predicting Intertidal Zone Depth Using Sentinel-1 Synthetic Aperture Radar (SAR) Imagery
+Snippet: Coastal depth monitoring plays a crucial role in navigation and environmental management but is often constrained by the high operational costs and accessibility issues of conventional surveys. To address these challenges, this study implements "BathySAR-Net," an Artificial Neural Network (ANN) model designed to predict sea depth using Sentinel-1 Synthetic Aperture Radar (SAR) imagery combined with BATNAS bathymetric data.
+Link: https://doi.org/10.1051/bioconf/202621601001
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: BIO Web of Conferences
+Title: Automatic Extraction 3D Building Models from UAV LiDAR Point Cloud Data: A Case Study of Tunjungan Street, Surabaya
+Snippet: High resolution 3D City Models are essential for the Smart City paradigm, yet acquiring accurate spatial data in dense tropical urban environments remains challenging due to the limitations of passive optical sensors. This study addresses these issues by validating a semi-automated workflow for generating Level of Detail 2 (LOD2) building models using UAV LiDAR data, specifically focusing on mitigating systematic strip misalignment errors.
+Link: https://doi.org/10.1051/bioconf/202621606007
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: SOAR: Regression-based LiDAR Relocalization for UAVs
+Snippet: Regression-based LiDAR relocalization has recently emerged as a promising solution for high-precision positioning in GNSS-denied environments. However, these methods are primarily tailored to autonomous driving, exhibiting significantly degraded accuracy in unmanned aerial vehicle (UAV) scenarios due to arbitrary pose variations and irregular flight paths. A coordinate-independent feature initialization module is further designed to eliminate sensitivity to global transformations.
+Link: https://arxiv.org/abs/2602.13267v3
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: satellite-sar
+Source: Physics of Wave Processes and Radio Systems
+Title: Acumulation of data in a synthetic aperture radar mounted on a UAV
+Snippet: The deployment of remote control systems on board aircraft UAVs opens up wide opportunities for inexpensive and effective surveillance of small areas. At the same time, the features of this method of shooting open up new opportunities for improving the basic tactical and technical characteristics of the synthetic aperture radar systems due to repeated shooting and subsequent data accumulation.
+Link: https://doi.org/10.18469/1810-3189.2025.28.4.19-26
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: Precision Agriculture
+Title: Cross-calibration of UAV multispectral sensors for green area index estimation
+Snippet: Purpose Multispectral remote sensing plays an increasingly vital role in precision agriculture, with the green area index (GAI) being a key parameter due to its relevance for yield formation. However, sensor-specific GAI calibration is labor-intensive and time-consuming, contrasting with the rapid advancement of UAV-based spectral sensors and their short market life spans. Each approach was tested using crop-specific and universal models.
+Link: https://doi.org/10.1007/s11119-026-10321-0
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: sensors-payloads
+Source: Journal of Near Infrared Spectroscopy
+Title: Spatial and temporal assessment of soil microbial respiration at microscale using proximal hyperspectral imaging
+Snippet: The study aimed to test the usefulness of the hyperspectral imaging (HSI) in the visible and near infrared (VNIR) to address temporal and spatial variations in surface soil microbial respiration during an incubation. Two mesocosms (≈1500 cm 2 ) were incubated 28 days under controlled conditions. Prior to incubation, one mesocosm was heat-stressed (stress), while the other was not (control).
+Link: https://doi.org/10.1177/09670335251408843
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: precision-agriculture
+Source: Precision Agriculture
+Title: Assessing neglected and underutilised taro crop water status using physiological indicators and UAV multi-modal thermal-multispectral data
+Snippet: Purpose Taro (Colocasia esculenta (L)) , a neglected and underutilized crop species (NUS), holds great potential as a future smart crop that can thrive under climate variability and change, hence sustaining food security. While taro exhibits tolerance to drought conditions, variations in physiological attributes such as leaf temperature that rises under water stress and the associated stomatal closure that is initiated to conserve water, compromise crop productivity and overall yield.
+Link: https://doi.org/10.1007/s11119-025-10289-3
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: lidar-photogrammetry
+Source: Sensors
+Title: Evaluating UAV and Handheld LiDAR Point Clouds for Radiative Transfer Modeling Using a Voxel-Based Point Density Proxy
+Snippet: The potential of UAV-based LiDAR (UAV-LiDAR) and handheld LiDAR scanners (HLSs) for forest radiative transfer models (RTMs) was evaluated using a Voxel-Based Point Density Proxy (VPDP) as a diagnostic tool in a Larix kaempferi forest. Structural analysis-computed coverage gap ratio (CGR) revealed distinct behaviors. Integrating datasets reduced the CGR to below 10%, demonstrating strong complementarity.
+Link: https://doi.org/10.3390/s26020590
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: autonomous-uav-ai
+Source: International Journal of Advanced Computer Science and Applications
+Title: Development of an Edge-AI Autonomous UAV Control System for Navigation and Perception in GPS-Denied Environments
+Snippet: In aerospace research on the cross-cutting growth of unmanned aerial vehicles (UAVs) in inspection, monitoring, and emergency response use cases, reliable operation in environments that are constrained by navigation and communication infrastructure is an issue of vital importance. The proposed methodology works on GPS-free navigation by merging the information from the visual and inertial sensors for the accurate estimation of position in real time.
+Link: https://doi.org/10.14569/ijacsa.2026.0171074
+----------------------------------------
+Date Scraped: 2026-12-23
+Tier: scientific | Category: forestry-wildfire
+Source: arXiv Preprint
+Title: FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin
+Snippet: Wildfire monitoring demands autonomous systems capable of reasoning under extreme visual degradation, rapidly evolving physical dynamics, and scarce real-world training data. Existing UAV navigation approaches rely on simplified simulators and supervised perception pipelines, and lack embodied agents interacting with physically realistic fire environments. Within this environment, a PPO agent with dual-view UAV sensing is guided by a CLIP-style VLM.
+Link: https://arxiv.org/abs/2601.03449v1
 ----------------------------------------

@@ -11,7 +11,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 ARTICLES_JSON = BASE_DIR / "data" / "articles.json"
 LEGACY_TXT = BASE_DIR / "top_drone_remote_sensing_links.txt"
-DAYS_TO_KEEP = 90
+DAYS_TO_KEEP = 365
 
 
 def run_cleanup() -> None:

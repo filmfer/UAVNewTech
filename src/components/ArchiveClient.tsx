@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import type { Article } from "@/lib/articles";
 import { CATEGORIES, CATEGORY_LIST, type CategoryId } from "@/lib/categories";
 import { CategoryIcon, EditorialTierIcon, ScientificTierIcon } from "./CategoryIcon";
@@ -8,6 +8,11 @@ import { CategoryIcon, EditorialTierIcon, ScientificTierIcon } from "./CategoryI
 interface ArchiveClientProps {
   articles: Article[];
 }
+
+type QuarterFilter = "all" | "Q4" | "Q3" | "Q2" | "Q1";
+type SortMode = "newest" | "innovation" | "scientific";
+
+const PAGE_SIZE = 16;
 
 function formatDate(iso: string): string {
   if (!iso) return "";
@@ -21,10 +26,27 @@ function formatDate(iso: string): string {
   });
 }
 
+function getQuarter(iso: string): QuarterFilter {
+  if (!iso || iso.length < 7) return "Q4";
+  const month = Number(iso.slice(5, 7));
+  if (month >= 1 && month <= 3) return "Q1";
+  if (month >= 4 && month <= 6) return "Q2";
+  if (month >= 7 && month <= 9) return "Q3";
+  return "Q4";
+}
+
 export function ArchiveClient({ articles }: ArchiveClientProps) {
   const [selectedCategory, setSelectedCategory] = useState<CategoryId | "all">("all");
   const [selectedTier, setSelectedTier] = useState<"all" | "scientific" | "editorial">("all");
+  const [selectedQuarter, setSelectedQuarter] = useState<QuarterFilter>("all");
+  const [sortMode, setSortMode] = useState<SortMode>("newest");
   const [query, setQuery] = useState("");
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+
+  // Reset pagination whenever filters change
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [selectedCategory, selectedTier, selectedQuarter, sortMode, query]);
 
   const categoryCounts = useMemo(() => {
     const counts: Record<string, number> = { all: articles.length };
@@ -36,80 +58,113 @@ export function ArchiveClient({ articles }: ArchiveClientProps) {
   }, [articles]);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return articles.filter((a) => {
+    const tokens = query
+      .trim()
+      .toLowerCase()
+      .split(/\s+/)
+      .filter(Boolean);
+
+    const matched = articles.filter((a) => {
       if (selectedCategory !== "all" && a.category !== selectedCategory) return false;
       if (selectedTier !== "all" && a.source_tier !== selectedTier) return false;
-      if (q) {
-        const hay = `${a.title} ${a.source_name} ${a.key_takeaway} ${a.ai_summary} ${(a.authors || []).join(" ")}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+      if (selectedQuarter !== "all" && getQuarter(a.published_date) !== selectedQuarter) {
+        return false;
+      }
+      if (tokens.length > 0) {
+        const catMeta = CATEGORIES[a.category];
+        const hay = [
+          a.title,
+          a.source_name,
+          a.publication_type,
+          a.key_takeaway,
+          a.ai_summary,
+          a.raw_abstract,
+          a.doi,
+          a.published_date,
+          formatDate(a.published_date),
+          catMeta?.name || "",
+          (a.authors || []).join(" "),
+        ]
+          .join(" ")
+          .toLowerCase();
+
+        // Multi-word AND matching for precise scientific lookup
+        for (const tok of tokens) {
+          if (!hay.includes(tok)) return false;
+        }
       }
       return true;
     });
-  }, [articles, selectedCategory, selectedTier, query]);
 
-  const leadArticle =
-    selectedCategory === "all" && selectedTier !== "editorial" && !query.trim()
-      ? filtered.find((a) => a.source_tier === "scientific") || filtered[0]
-      : null;
+    return [...matched].sort((a, b) => {
+      if (sortMode === "innovation") {
+        if (b.innovation_score !== a.innovation_score) {
+          return b.innovation_score - a.innovation_score;
+        }
+        return (b.published_date || "").localeCompare(a.published_date || "");
+      }
+      if (sortMode === "scientific") {
+        const tierDiff =
+          (b.source_tier === "scientific" ? 1 : 0) -
+          (a.source_tier === "scientific" ? 1 : 0);
+        if (tierDiff !== 0) return tierDiff;
+        if (b.innovation_score !== a.innovation_score) {
+          return b.innovation_score - a.innovation_score;
+        }
+        return (b.published_date || "").localeCompare(a.published_date || "");
+      }
+      // newest first
+      const dateCmp = (b.published_date || "").localeCompare(a.published_date || "");
+      if (dateCmp !== 0) return dateCmp;
+      return b.innovation_score - a.innovation_score;
+    });
+  }, [articles, selectedCategory, selectedTier, selectedQuarter, sortMode, query]);
 
-  const remainingArticles = leadArticle
+  const isDefaultView =
+    selectedCategory === "all" &&
+    selectedTier === "all" &&
+    selectedQuarter === "all" &&
+    sortMode === "newest" &&
+    !query.trim();
+
+  const leadArticle = isDefaultView
+    ? filtered.find((a) => a.source_tier === "scientific") || filtered[0]
+    : null;
+
+  const listArticles = leadArticle
     ? filtered.filter((a) => a.id !== leadArticle.id)
     : filtered;
 
+  const displayedArticles = listArticles.slice(0, visibleCount);
+  const hasMore = displayedArticles.length < listArticles.length;
+
   return (
     <div className="mx-auto max-w-6xl px-6 py-10 lg:px-8">
-      {/* Category Navigation Bar */}
+      {/* Category Navigation & Search Controls */}
       <div className="border-b border-hairline pb-6">
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-slateink">
-              Research Domains
+              2026 Research Index
             </p>
             <h2 className="mt-1 font-serif text-2xl font-semibold text-ink">
-              Browse by Technical Category
+              Browse &amp; Search by Technical Domain
             </h2>
           </div>
 
-          {/* Tier Toggle & Search */}
-          <div className="flex flex-wrap items-center gap-2.5">
-            <div
-              className="inline-flex border border-hairline bg-sheet p-0.5 text-xs"
-              role="group"
-              aria-label="Filter by source tier"
-            >
-              {(
-                [
-                  { id: "all", label: "All Sources" },
-                  { id: "scientific", label: "Scientific" },
-                  { id: "editorial", label: "Editorial" },
-                ] as const
-              ).map((t) => (
-                <button
-                  key={t.id}
-                  type="button"
-                  onClick={() => setSelectedTier(t.id)}
-                  className={`px-3 py-1.5 font-medium transition-colors ${
-                    selectedTier === t.id
-                      ? "bg-ink text-white"
-                      : "text-slateink hover:text-ink"
-                  }`}
-                >
-                  {t.label}
-                </button>
-              ))}
-            </div>
-
-            <div className="relative">
-              <input
-                type="search"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Filter titles, sensors, authors..."
-                aria-label="Filter articles"
-                className="w-56 border border-hairline bg-sheet py-1.5 pl-3 pr-3 text-xs text-ink placeholder:text-slateink/60 focus:border-pine focus:outline-none sm:w-64"
-              />
-            </div>
+          {/* Search Bar */}
+          <div className="w-full md:w-80">
+            <label htmlFor="archive-search" className="sr-only">
+              Search papers, abstracts, authors, DOIs, or sensors
+            </label>
+            <input
+              id="archive-search"
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search titles, abstracts, authors, DOI, sensors..."
+              className="w-full border border-hairline bg-sheet px-3.5 py-2 text-xs text-ink placeholder:text-slateink/60 focus:border-pine focus:outline-none focus:ring-1 focus:ring-pine"
+            />
           </div>
         </div>
 
@@ -169,6 +224,90 @@ export function ArchiveClient({ articles }: ArchiveClientProps) {
           })}
         </div>
 
+        {/* Secondary Filter Ribbon: Tier, Quarter (2026), Sort, Count */}
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 pt-2">
+          <div className="flex flex-wrap items-center gap-2.5">
+            {/* Source Tier */}
+            <div
+              className="inline-flex border border-hairline bg-sheet p-0.5 text-xs"
+              role="group"
+              aria-label="Filter by source tier"
+            >
+              {(
+                [
+                  { id: "all", label: "All Sources" },
+                  { id: "scientific", label: "Scientific" },
+                  { id: "editorial", label: "Editorial" },
+                ] as const
+              ).map((t) => (
+                <button
+                  key={t.id}
+                  type="button"
+                  onClick={() => setSelectedTier(t.id)}
+                  className={`px-2.5 py-1 font-medium transition-colors ${
+                    selectedTier === t.id
+                      ? "bg-ink text-white"
+                      : "text-slateink hover:text-ink"
+                  }`}
+                >
+                  {t.label}
+                </button>
+              ))}
+            </div>
+
+            {/* 2026 Quarter Filter */}
+            <div
+              className="inline-flex border border-hairline bg-sheet p-0.5 font-mono text-[11px]"
+              role="group"
+              aria-label="Filter by 2026 quarter"
+            >
+              {(
+                [
+                  { id: "all", label: "All 2026" },
+                  { id: "Q4", label: "Q4" },
+                  { id: "Q3", label: "Q3" },
+                  { id: "Q2", label: "Q2" },
+                  { id: "Q1", label: "Q1" },
+                ] as const
+              ).map((q) => (
+                <button
+                  key={q.id}
+                  type="button"
+                  onClick={() => setSelectedQuarter(q.id)}
+                  className={`px-2.5 py-1 transition-colors ${
+                    selectedQuarter === q.id
+                      ? "bg-pine text-white"
+                      : "text-slateink hover:text-ink"
+                  }`}
+                >
+                  {q.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="flex items-center gap-3 text-xs text-slateink">
+            <label className="inline-flex items-center gap-1.5">
+              <span className="font-mono text-[10.5px] uppercase tracking-[0.08em]">
+                Sort
+              </span>
+              <select
+                value={sortMode}
+                onChange={(e) => setSortMode(e.target.value as SortMode)}
+                className="border border-hairline bg-sheet px-2 py-1 text-xs text-ink focus:border-pine focus:outline-none"
+              >
+                <option value="newest">Newest First</option>
+                <option value="innovation">Highest Innovation</option>
+                <option value="scientific">Scientific First</option>
+              </select>
+            </label>
+
+            <span className="font-mono text-[11px] text-slateink">
+              {filtered.length} / {articles.length} works
+            </span>
+          </div>
+        </div>
+
         {selectedCategory !== "all" && (
           <p className="mt-3 text-xs text-slateink">
             <strong className="font-semibold text-ink">
@@ -184,18 +323,20 @@ export function ArchiveClient({ articles }: ArchiveClientProps) {
         <div className="my-14 border border-hairline bg-sheet p-10 text-center">
           <p className="font-serif text-xl text-ink">No matching articles in this filter.</p>
           <p className="mt-1 text-sm text-slateink">
-            Try clearing your search query or switching back to All Domains.
+            Try broadening your keywords or clearing the category and quarter filters.
           </p>
           <button
             type="button"
             onClick={() => {
               setSelectedCategory("all");
               setSelectedTier("all");
+              setSelectedQuarter("all");
+              setSortMode("newest");
               setQuery("");
             }}
             className="mt-4 border border-ink px-4 py-1.5 text-xs font-medium text-ink hover:bg-ink hover:text-white"
           >
-            Reset filters
+            Reset all filters
           </button>
         </div>
       )}
@@ -302,9 +443,9 @@ export function ArchiveClient({ articles }: ArchiveClientProps) {
       )}
 
       {/* Categorized Article Index */}
-      {remainingArticles.length > 0 && (
+      {displayedArticles.length > 0 && (
         <div className="mt-8 grid gap-6 md:grid-cols-2">
-          {remainingArticles.map((article) => (
+          {displayedArticles.map((article) => (
             <article
               key={article.id}
               className="flex flex-col justify-between border border-hairline bg-sheet p-6 transition-colors hover:border-ink/35"
@@ -371,6 +512,19 @@ export function ArchiveClient({ articles }: ArchiveClientProps) {
               </div>
             </article>
           ))}
+        </div>
+      )}
+
+      {/* Clean Load More Pagination */}
+      {hasMore && (
+        <div className="mt-10 flex justify-center">
+          <button
+            type="button"
+            onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
+            className="border border-ink bg-sheet px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.08em] text-ink transition-colors hover:bg-ink hover:text-white"
+          >
+            Load more ({listArticles.length - displayedArticles.length} remaining)
+          </button>
         </div>
       )}
     </div>
