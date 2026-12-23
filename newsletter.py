@@ -496,8 +496,20 @@ def send_via_brevo_https(
         try:
             with urllib.request.urlopen(req, timeout=20, context=SSL_CONTEXT):
                 sent += 1
-        except Exception:
+        except urllib.error.HTTPError as exc:
             failed += 1
+            try:
+                err_body = exc.read().decode("utf-8", errors="ignore")
+                err_json = json.loads(err_body)
+                print(
+                    f"Brevo API rejected request: HTTP {exc.code} "
+                    f"(code={err_json.get('code')}, message={err_json.get('message')})"
+                )
+            except Exception:
+                print(f"Brevo API rejected request: HTTP {exc.code}")
+        except Exception as exc:
+            failed += 1
+            print(f"Brevo network error: {type(exc).__name__}: {exc}")
 
     print(f"Brevo HTTPS delivery complete: {sent} sent, {failed} failed.")
     return True
@@ -551,8 +563,20 @@ def send_via_resend_https(
         try:
             with urllib.request.urlopen(req, timeout=20, context=SSL_CONTEXT):
                 sent += 1
-        except Exception:
+        except urllib.error.HTTPError as exc:
             failed += 1
+            try:
+                err_body = exc.read().decode("utf-8", errors="ignore")
+                err_json = json.loads(err_body)
+                print(
+                    f"Brevo API rejected request: HTTP {exc.code} "
+                    f"(code={err_json.get('code')}, message={err_json.get('message')})"
+                )
+            except Exception:
+                print(f"Brevo API rejected request: HTTP {exc.code}")
+        except Exception as exc:
+            failed += 1
+            print(f"Brevo network error: {type(exc).__name__}: {exc}")
 
     print(f"Resend HTTPS delivery complete: {sent} sent, {failed} failed.")
     return True
