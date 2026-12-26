@@ -1,3 +1,17 @@
+Date Scraped: 2026-12-26
+Tier: scientific | Category: precision-agriculture
+Source: Plant Innovation Journal
+Title: Autonomous Ground Vehicles and Aerial Robots for Plant Phenotyping and Precision Agriculture: A Review of Perception, Localization, and Intelligent Control
+Snippet: Robotics, artificial intelligence, and precision agriculture are converging to make plant-level crop management feasible at larger scales. Existing reviews mostly catalog systems by crop or task and rarely contrast studies on common axes or derive research gaps from the comparison. This critical narrative review covers autonomous ground vehicles, unmanned aerial vehicles (UAVs), and hybrid platforms for plant phenotyping, precision crop management, and...
+Link: https://doi.org/10.62762/pij.2026.984328
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: satellite-sar
+Source: Frontiers in Remote Sensing
+Title: Beyond accuracy: trustworthiness and assurance for multimodal foundation models in Earth observation
+Snippet: Earth observation (EO) is shifting from task-specific models toward foundation models that integrate spectral channels, distinct sensing modalities, temporal and multiresolution observations, geospatial context, and language. Despite strong performance on selected benchmarks, the reliability of these models under geographic, temporal, sensor, resolution, corruption, and missing-modality shifts remains insufficiently understood. Generative and...
+Link: https://doi.org/10.3389/frsen.2026.1986933
+----------------------------------------
 Date Scraped: 2026-12-25
 Tier: scientific | Category: lidar-photogrammetry
 Source: Frontiers in Plant Science
@@ -257,6 +271,83 @@ Title: Advances and validation gaps in artificial intelligence and Earth observa
 Snippet: Random train-test splits in agricultural Earth observation routinely inflate accuracy by leaking local shade, terrain, and phenological cues. In a PRISMA-ScR scoping review of 97 primary predictive AI-EO studies (2015–2026), researchers found fewer than one in ten tested cross-region, cross-season, or cross-sensor transfer. They propose the six-stage Coffee Intelligence framework and CoffeeBench checklist mandating pre-fixed spatiotemporal splits and calibrated uncertainty before operational deployment.
 Link: https://doi.org/10.1016/j.rsase.2026.102385
 ----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: satellite-sar
+Source: MDPI Journals
+Title: Hybrid Modeling of Rice Structural Parameters Using a 3D Radiative ...
+Snippet: UAV Remote Sensing Data Simulation Using a Three-Dimensional Radiative Transfer Model ... UAV LiDAR sensors can typically acquire RGB imagery simultaneously.
+Link: https://www.mdpi.com/2072-4292/18/24/4283
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: sensors-payloads
+Source: MDPI Journals
+Title: Artificial Intelligence for UAV Remote Sensing - MDPI
+Snippet: Lightweight sensors are now widely available, including RGB, multispectral, hyperspectral, thermal, LiDAR, and SAR. As a result, UAVs support a wide range of ...
+Link: https://www.mdpi.com/journal/remotesensing/special_issues/uzg6g0c681
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: forestry-wildfire
+Source: arXiv Preprint
+Title: Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution
+Snippet: Wildfire monitoring for public protection and disaster relief (PPDR) combines aerial sensing, wireless transport, artificial intelligence (AI), event geolocation, and operator interaction in a single operational workflow. Advances in unmanned aerial vehicles (UAVs), computer vision, and cellular communications have enabled wide-area services that complement fixed cameras and ground teams. This paper presents TwinLogic's operational, cloud-centric UAV...
+Link: https://arxiv.org/abs/2612.22019v1
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback
+Snippet: This report accompanies an article on time-tag errors in GNSS-assisted, self-calibrating UAV photogrammetry, providing the derivations, identifiability and coverage studies, timing procedures, and supporting analyses summarised there. For an ideal block (airframe-fixed nadir camera, constant air-relative velocity and wind, level terrain, no distortion), a common time-tag error admits an exact equivalence: the principal point absorbs the airframe-fixed...
+Link: https://arxiv.org/abs/2612.17566v1
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: lidar-photogrammetry
+Source: MDPI Journals
+Title: Terrestrial Laser Scanning | MDPI
+Snippet: Reliable individual-tree measurements from unmanned aerial vehicle structure-from-motion (UAV–SfM) photogrammetry depend on detection, matching, and height ...
+Link: https://www.mdpi.com/subjects/environmental-science/74529-terrestrial-laser-scanning
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: lidar-photogrammetry
+Source: MDPI Journals
+Title: Editorial Board (Page 15) | Remote Sensing - MDPI
+Snippet: Interests: remote sensing; forestry; LiDAR; UAV; ecological modelling. Special Issues, Collections and Topics in MDPI journals.
+Link: https://www.mdpi.com/journal/remotesensing/editors?p=&page_no=29&page=15
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: precision-agriculture
+Source: MDPI Journals
+Title: Estimation of Potato Yield Using UAV RGB Remote Sensing Data
+Snippet: Keywords: Solanum tuberosum L.; UAV RGB remote sensing; yield estimation; phenotypic parameters; precision agriculture.
+Link: https://www.mdpi.com/2073-4395/16/23/2459/pdf
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: satellite-sar
+Source: Discover Earth Observation
+Title: Cosmic rays as an interdisciplinary tool for Earth observation from particle physics to urban science
+Snippet: The exploration of cosmic rays, which are high-energy particles originating from space and the atmosphere, has historically been associated with particle physics and astrophysics. In the last 20 years, these particles have evolved into valuable tools for observing Earth's systems. This review compiles the use of cosmic rays in three primary areas: (1) particle physics and atmospheric processes, which include cosmic-ray-induced cascades, ionization, and...
+Link: https://doi.org/10.1007/s44572-026-00007-8
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: lidar-photogrammetry
+Source: Journal of Forest Research
+Title: CedarCypress3D: an annotated UAV-LiDAR dataset of individual trees in planted cedar and cypress forests
+Snippet: Individual tree measurements derived from Light Detection and Ranging (LiDAR) mounted on Unmanned Aerial Vehicles (UAV) provide valuable information for forest inventory, ecosystem monitoring, and sustainable forest management. Recent advancements in machine learning have increased the demand for annotated datasets to develop and evaluate point cloud-based approaches, especially for individual tree segmentation. However, publicly available annotated...
+Link: https://doi.org/10.1080/13416979.2026.2770873
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: precision-agriculture
+Source: Information
+Title: Practical Considerations and Challenges for Adaptation and Transferability of UAV and AI-Based Precision Viticulture
+Snippet: In recent years, automation and optimization in the domain of Precision Viticulture (PV) have motivated extensive research on AI-based UAV-supported methods for tasks such as yield estimation, disease detection, field monitoring, and spraying. The literature includes evidence from simulation and real-world deployments that demonstrate the benefits of PV solutions. However, the transferability across sites and generalization of the proposed solutions...
+Link: https://doi.org/10.3390/info17121213
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: forestry-wildfire
+Source: Preprints.org
+Title: Multi-Indicator Assessment of Post-Fire Forest Recovery Using Satellite Remote Sensing: The 2017 Pedrógão Grande Fire, Portugal
+Snippet: Restoration planning requires knowing how long forests take to recover after severe wildfires and which aspects of recovery open satellite data can capture. This study assesses ten years of recovery after the wildfire that started in Pedrógão Grande, central Portugal, on 17 June 2017. Burn severity was mapped with the Sentinel-2 differenced Normalized Burn Ratio (dNBR), and recovery was tracked annually from 2016 to 2026 in Google Earth Engine against...
+Link: https://doi.org/10.20944/preprints202612.2008.v1
+----------------------------------------
 Date Scraped: 2026-12-23
 Tier: editorial | Category: lidar-photogrammetry
 Source: LiDAR News
@@ -312,6 +403,13 @@ Source: LiDAR News
 Title: NASA Builds Statewide California Fuel Maps From 3DEP Lidar
 Snippet: NASA has merged a decade of public airborne lidar over California into one set of terrain and vegetation structure maps. The release, announced November 18 through the agency’s Wildfire, Ecosystem Resilience, .
 Link: https://lidarnews.com/nasa-werk-lidar-fuel-maps-california-3dep-canopy/
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: editorial | Category: autonomous-uav-ai
+Source: Commercial UAV News
+Title: Happy Holidays from Commercial UAV News
+Snippet: The whole team at Commercial UAV News would like to wish everyone a safe and happy holiday season. As a note, we will be off through the New Year, ...
+Link: https://www.commercialuavnews.com/happy-holidays-from-commercial-uav-news
 ----------------------------------------
 Date Scraped: 2026-12-24
 Tier: editorial | Category: satellite-sar
@@ -424,6 +522,13 @@ Source: International Journal of Research in Agronomy
 Title: Drone-based disease detection in agriculture using artificial intelligence and geospatial analysis for sustainable crop management: A comprehensive review
 Snippet: Conventional disease diagnosis primarily relies on field scouting and visual assessment, which are labor-intensive, subjective, dependent on expert knowledge and often ineffective for detecting disease at early stages or across large agricultural landscapes. Recent advances in unmanned aerial vehicle (UAV) technology have provided a powerful platform for high-resolution, rapid and non-destructive crop monitoring.
 Link: https://doi.org/10.33545/2618060x.2026.v9.i11sd.90949
+----------------------------------------
+Date Scraped: 2026-12-26
+Tier: scientific | Category: autonomous-uav-ai
+Source: Electronics
+Title: Conservative Acceptance of Skyline Place Recognition for Global Corrections in GPS-Denied UAV Navigation
+Snippet: When satellite positioning is unavailable, a UAV can estimate motion visually, but its geographic position drifts. Skylines offer a complementary cue: their contours reflect surrounding terrain and structures rather than surface texture and can remain recognizable under changing illumination. Compact profiles recorded during previous passes provide geographic references without a terrain model.
+Link: https://doi.org/10.3390/electronics15235615
 ----------------------------------------
 Date Scraped: 2026-12-23
 Tier: editorial | Category: autonomous-uav-ai
