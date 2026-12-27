@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T15:25:49Z",
-  "total_count": 135,
-  "scientific_count": 114,
+  "updated_at": "2026-12-27T15:48:21Z",
+  "total_count": 138,
+  "scientific_count": 117,
   "editorial_count": 21,
   "articles": [
     {
@@ -286,6 +286,42 @@
       "key_takeaway": "Belief-space active perception over occluded branches cuts under-canopy UAV collision exposure by 66.7% without GNSS.",
       "ai_summary": "Autonomous flight beneath dense forest canopies fails when occluded thin branches and GNSS drift compound localization error. The THICKET framework replaces exhaustive geometric mapping with stochastic 3D branch-graph completion, counterfactual active perception, trunk-anchored localization, and chance-constrained neural MPC. Across real NIBIO and WildScenes forest datasets, it lifts mission success from 85.0% to 93.0% while cutting critical false negatives by 32.9% at 94.8 ms p95 latency.",
       "innovation_score": 95
+    },
+    {
+      "title": "A drone LiDAR hydrogeomorphological workflow for estimating ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2667393226000517",
+      "source_name": "ScienceDirect / Elsevier",
+      "source_domain": "sciencedirect.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-27",
+      "doi": "",
+      "raw_abstract": "Dec 4, 2026 ... Despite substantial advances in wetland mapping and remote sensing, however, accurate three-dimensional characterization of small vegetated closed depressions ...",
+      "id": "8c266e5fe373",
+      "date_scraped": "2026-12-27",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "Despite substantial advances in wetland mapping and remote sensing, however, accurate three-dimensional characterization of small vegetated closed...",
+      "ai_summary": "Despite substantial advances in wetland mapping and remote sensing, however, accurate three-dimensional characterization of small vegetated closed depressions ...",
+      "innovation_score": 94
+    },
+    {
+      "title": "Artificial-intelligence-driven remote sensing applications for ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/B9780443330766000118",
+      "source_name": "ScienceDirect / Elsevier",
+      "source_domain": "sciencedirect.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-27",
+      "doi": "",
+      "raw_abstract": "6 days ago ... By integrating various Machine Learning models with satellite imagery, these tools provide timely insights for sustainable agricultural practices and resource ...",
+      "id": "26f62a1e0940",
+      "date_scraped": "2026-12-27",
+      "category": "precision-agriculture",
+      "key_takeaway": "By integrating various Machine Learning models with satellite imagery, these tools provide timely insights for sustainable agricultural practices and...",
+      "ai_summary": "By integrating various Machine Learning models with satellite imagery, these tools provide timely insights for sustainable agricultural practices and resource ...",
+      "innovation_score": 94
     },
     {
       "title": "Insights from the unseen - Occlusion in forest laser scanning",
@@ -923,6 +959,24 @@
       "key_takeaway": "This report accompanies an article on time-tag errors in GNSS-assisted, self-calibrating UAV photogrammetry, providing the derivations, identifiability and...",
       "ai_summary": "This report accompanies an article on time-tag errors in GNSS-assisted, self-calibrating UAV photogrammetry, providing the derivations, identifiability and coverage studies, timing procedures, and supporting analyses summarised there. For an ideal block (airframe-fixed nadir camera, constant air-relative velocity and wind, level terrain, no distortion), a common time-tag error admits an exact equivalence: the principal point absorbs the airframe-fixed...",
       "innovation_score": 88
+    },
+    {
+      "title": "LiDAR | MDPI",
+      "url": "https://www.mdpi.com/subjects/environmental-science/74522-lidar",
+      "source_name": "MDPI Journals",
+      "source_domain": "mdpi.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-27",
+      "doi": "",
+      "raw_abstract": "2 days ago ... Active remote sensing technique that emits pulsed laser light and measures the time delay of reflected signals to generate three-dimensional models of ...",
+      "id": "90f4f09a9b61",
+      "date_scraped": "2026-12-27",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "Active remote sensing technique that emits pulsed laser light and measures the time delay of reflected signals to generate three-dimensional models of ...",
+      "ai_summary": "Active remote sensing technique that emits pulsed laser light and measures the time delay of reflected signals to generate three-dimensional models of ...",
+      "innovation_score": 86
     },
     {
       "title": "Terrestrial Laser Scanning | MDPI",

@@ -89,6 +89,20 @@ Title: Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception
 Snippet: Autonomous flight beneath dense forest canopies fails when occluded thin branches and GNSS drift compound localization error. The THICKET framework replaces exhaustive geometric mapping with stochastic 3D branch-graph completion, counterfactual active perception, trunk-anchored localization, and chance-constrained neural MPC. Across real NIBIO and WildScenes forest datasets, it lifts mission success from 85.0% to 93.0% while cutting critical false negatives by 32.9% at 94.8 ms p95 latency.
 Link: https://arxiv.org/abs/2612.14752v1
 ----------------------------------------
+Date Scraped: 2026-12-27
+Tier: scientific | Category: lidar-photogrammetry
+Source: ScienceDirect / Elsevier
+Title: A drone LiDAR hydrogeomorphological workflow for estimating ...
+Snippet: Despite substantial advances in wetland mapping and remote sensing, however, accurate three-dimensional characterization of small vegetated closed depressions ...
+Link: https://www.sciencedirect.com/science/article/pii/S2667393226000517
+----------------------------------------
+Date Scraped: 2026-12-27
+Tier: scientific | Category: precision-agriculture
+Source: ScienceDirect / Elsevier
+Title: Artificial-intelligence-driven remote sensing applications for ...
+Snippet: By integrating various Machine Learning models with satellite imagery, these tools provide timely insights for sustainable agricultural practices and resource ...
+Link: https://www.sciencedirect.com/science/article/pii/B9780443330766000118
+----------------------------------------
 Date Scraped: 2026-12-25
 Tier: scientific | Category: lidar-photogrammetry
 Source: ScienceDirect / Elsevier
@@ -298,6 +312,13 @@ Source: arXiv Preprint
 Title: Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback
 Snippet: This report accompanies an article on time-tag errors in GNSS-assisted, self-calibrating UAV photogrammetry, providing the derivations, identifiability and coverage studies, timing procedures, and supporting analyses summarised there. For an ideal block (airframe-fixed nadir camera, constant air-relative velocity and wind, level terrain, no distortion), a common time-tag error admits an exact equivalence: the principal point absorbs the airframe-fixed...
 Link: https://arxiv.org/abs/2612.17566v1
+----------------------------------------
+Date Scraped: 2026-12-27
+Tier: scientific | Category: lidar-photogrammetry
+Source: MDPI Journals
+Title: LiDAR | MDPI
+Snippet: Active remote sensing technique that emits pulsed laser light and measures the time delay of reflected signals to generate three-dimensional models of ...
+Link: https://www.mdpi.com/subjects/environmental-science/74522-lidar
 ----------------------------------------
 Date Scraped: 2026-12-26
 Tier: scientific | Category: lidar-photogrammetry
