@@ -61,6 +61,20 @@ Title: Harnessing unmanned aerial vehicle and artificial intelligence for ground
 Snippet: Groundnut is a vital oilseed crop cultivated globally, yet its productivity is significantly hindered by foliar diseases such as rust, rosette, leaf spot, and Alternaria. While deep learning has advanced plant disease classification, most existing approaches rely on ground-level images captured under controlled conditions, limiting their applicability to real-world, large-scale field monitoring. This study addresses that gap by proposing an unmanned...
 Link: https://doi.org/10.11591/ijra.v15i4.pp1094-1108
 ----------------------------------------
+Date Scraped: 2026-12-28
+Tier: scientific | Category: lidar-photogrammetry
+Source: ScienceDirect / Elsevier
+Title: Modality-specific encoding and asymmetric fusion of UAV-borne ...
+Snippet: Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation across ...
+Link: https://www.sciencedirect.com/science/article/abs/pii/S092427162600612X
+----------------------------------------
+Date Scraped: 2026-12-28
+Tier: scientific | Category: autonomous-uav-ai
+Source: ScienceDirect / Elsevier
+Title: Kinematic-constrained vision performance characterisation for drone ...
+Snippet: Existing research addresses detection accuracy and flight control separately, leaving an operational gap: how do altitude, translational speed, and sensor tilt ...
+Link: https://www.sciencedirect.com/science/article/pii/S2590123026031993
+----------------------------------------
 Date Scraped: 2026-12-24
 Tier: scientific | Category: satellite-sar
 Source: ScienceDirect / Elsevier
@@ -536,6 +550,13 @@ Source: arXiv Preprint
 Title: MQCODet: Modality Quality-Guided Collaborative Optimization for UAV-Based RGB-T Tiny Pedestrian Detection
 Snippet: Unmanned aerial vehicle (UAV)-based RGB-thermal (RGB-T) remote sensing provides complementary visual and thermal information for pedestrian perception under complex aerial observation conditions. However, detecting tiny pedestrians in UAV-based RGB-T imagery remains challenging due to cross-modal spatial heterogeneity, manifested as modality quality imbalance and spatial position misalignment. Existing RGB-T detectors primarily address these challenges...
 Link: https://arxiv.org/abs/2611.28850v2
+----------------------------------------
+Date Scraped: 2026-12-28
+Tier: scientific | Category: autonomous-uav-ai
+Source: International Journal of Computer Information Systems and Industrial Management Applications
+Title: Automated Detection of Vegetation-Occluded Utility Poles Using Drone Imagery and Deep Learning: A Production Deployment Study for Wildfire Risk Mitigation
+Snippet: Vegetation encroachment on electrical infrastructure is a documented ignition source for catastrophic wildfires in California, and utility regulators now treat inspection coverage as a compliance obligation rather than a discretionary safety practice. Human visual review of drone-captured inspection imagery, the conventional approach, is slow, expensive, and inconsistent, particularly for partial or early-stage occlusion. This paper describes a deep...
+Link: https://doi.org/10.70917/ijcisim-2026-6187
 ----------------------------------------
 Date Scraped: 2026-12-23
 Tier: scientific | Category: precision-agriculture

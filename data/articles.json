@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T15:48:21Z",
-  "total_count": 138,
-  "scientific_count": 117,
+  "updated_at": "2026-12-28T19:37:07Z",
+  "total_count": 141,
+  "scientific_count": 120,
   "editorial_count": 21,
   "articles": [
     {
@@ -202,6 +202,42 @@
       "key_takeaway": "Groundnut is a vital oilseed crop cultivated globally, yet its productivity is significantly hindered by foliar diseases such as rust, rosette, leaf spot,...",
       "ai_summary": "Groundnut is a vital oilseed crop cultivated globally, yet its productivity is significantly hindered by foliar diseases such as rust, rosette, leaf spot, and Alternaria. While deep learning has advanced plant disease classification, most existing approaches rely on ground-level images captured under controlled conditions, limiting their applicability to real-world, large-scale field monitoring. This study addresses that gap by proposing an unmanned...",
       "innovation_score": 97
+    },
+    {
+      "title": "Modality-specific encoding and asymmetric fusion of UAV-borne ...",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S092427162600612X",
+      "source_name": "ScienceDirect / Elsevier",
+      "source_domain": "sciencedirect.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-28",
+      "doi": "",
+      "raw_abstract": "6 hours ago ... Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation across ...",
+      "id": "98d4e91e33ba",
+      "date_scraped": "2026-12-28",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation...",
+      "ai_summary": "Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation across ...",
+      "innovation_score": 96
+    },
+    {
+      "title": "Kinematic-constrained vision performance characterisation for drone ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2590123026031993",
+      "source_name": "ScienceDirect / Elsevier",
+      "source_domain": "sciencedirect.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-28",
+      "doi": "",
+      "raw_abstract": "8 days ago ... Existing research addresses detection accuracy and flight control separately, leaving an operational gap: how do altitude, translational speed, and sensor tilt ...",
+      "id": "97456144ac84",
+      "date_scraped": "2026-12-28",
+      "category": "autonomous-uav-ai",
+      "key_takeaway": "Existing research addresses detection accuracy and flight control separately, leaving an operational gap: how do altitude, translational speed, and sensor...",
+      "ai_summary": "Existing research addresses detection accuracy and flight control separately, leaving an operational gap: how do altitude, translational speed, and sensor tilt ...",
+      "innovation_score": 96
     },
     {
       "title": "Optical Remote Sensing for Flaming and Smouldering Combustion ...",
@@ -1580,6 +1616,26 @@
       "key_takeaway": "Unmanned aerial vehicle (UAV)-based RGB-thermal (RGB-T) remote sensing provides complementary visual and thermal information for pedestrian perception under...",
       "ai_summary": "Unmanned aerial vehicle (UAV)-based RGB-thermal (RGB-T) remote sensing provides complementary visual and thermal information for pedestrian perception under complex aerial observation conditions. However, detecting tiny pedestrians in UAV-based RGB-T imagery remains challenging due to cross-modal spatial heterogeneity, manifested as modality quality imbalance and spatial position misalignment. Existing RGB-T detectors primarily address these challenges...",
       "innovation_score": 93
+    },
+    {
+      "title": "Automated Detection of Vegetation-Occluded Utility Poles Using Drone Imagery and Deep Learning: A Production Deployment Study for Wildfire Risk Mitigation",
+      "url": "https://doi.org/10.70917/ijcisim-2026-6187",
+      "source_name": "International Journal of Computer Information Systems and Industrial Management Applications",
+      "source_domain": "doi.org",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [
+        "Abhishek Ghosh"
+      ],
+      "published_date": "2026-11-30",
+      "doi": "10.70917/ijcisim-2026-6187",
+      "raw_abstract": "Vegetation encroachment on electrical infrastructure is a documented ignition source for catastrophic wildfires in California, and utility regulators now treat inspection coverage as a compliance obligation rather than a discretionary safety practice. Human visual review of drone-captured inspection imagery, the conventional approach, is slow, expensive, and inconsistent, particularly for partial or early-stage occlusion. This paper describes a deep learning image classification system built between 2021 and 2022 for Southern California Edison (SCE), deployed to classify drone-captured images of utility poles as occluded or unoccluded by vegetation. The engineering focus throughout was detecting lightly occluded poles: cases where branches have only begun approaching or touching pole hardware, which are the failure mode most consequential for fire risk and the one most likely to be missed by human reviewers and by models optimized for aggregate accuracy alike. Model predictions fed directly into the utility's work order and inspection queue system, so classification decisions carried immediate field consequences rather than remaining an offline evaluation exercise. The central technical obstacle was separating genuine pole-vegetation contact from background canopy that appears in the frame without touching the pole, a spatial discrimination problem that depended more on training data construction than on architecture selection. This paper documents the problem framing, dataset construction, modeling interventions, deployment architecture, and operational outcomes of a production computer vision system running on safety-critical infrastructure. The dataset and code remain proprietary to SCE; the contribution offered here is the documented methodology and failure-mode ana",
+      "id": "5ca74f879199",
+      "date_scraped": "2026-12-28",
+      "category": "autonomous-uav-ai",
+      "key_takeaway": "Vegetation encroachment on electrical infrastructure is a documented ignition source for catastrophic wildfires in California, and utility regulators now...",
+      "ai_summary": "Vegetation encroachment on electrical infrastructure is a documented ignition source for catastrophic wildfires in California, and utility regulators now treat inspection coverage as a compliance obligation rather than a discretionary safety practice. Human visual review of drone-captured inspection imagery, the conventional approach, is slow, expensive, and inconsistent, particularly for partial or early-stage occlusion. This paper describes a deep...",
+      "innovation_score": 91
     },
     {
       "title": "Drone-based disease detection in agriculture using artificial intelligence and geospatial analysis for sustainable crop management: A comprehensive review",
