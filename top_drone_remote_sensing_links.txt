@@ -54,6 +54,13 @@ Title: Hybrid vision transformers for hyperspectral image classification in prec
 Snippet: Precision agriculture uses crop and land-cover maps to guide decisions on ir rigation, fertilization, and crop protection, but these maps are useful only if they remain reliable across fields and sensors. Hyperspectral imaging (HSI) can supply the detail they need, since its hundreds of narrow spectral bands reveal subtle differences in vegetation health, soil condition, and field variability that RGB images miss. However, this richness also makes HSI...
 Link: https://doi.org/10.11591/ijeecs.v44.i3.pp896-909
 ----------------------------------------
+Date Scraped: 2026-12-29
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding
+Snippet: Open-vocabulary 3D scene understanding allows users to locate objects in reconstructed scenes through natural-language queries. In unmanned aerial vehicle (UAV) imagery, differences in viewpoint, scale, and occlusion often yield inconsistent segmentations of the same object. Directly fusing these observations can spread query responses to neighboring objects and cause false positives in views where the target is absent.
+Link: https://arxiv.org/abs/2612.43200v1
+----------------------------------------
 Date Scraped: 2026-12-24
 Tier: scientific | Category: precision-agriculture
 Source: IAES International Journal of Robotics and Automation (IJRA)
@@ -298,6 +305,13 @@ Source: Remote Sensing Applications: Society and Environment
 Title: Advances and validation gaps in artificial intelligence and Earth observation for coffee crops: a scoping review
 Snippet: Random train-test splits in agricultural Earth observation routinely inflate accuracy by leaking local shade, terrain, and phenological cues. In a PRISMA-ScR scoping review of 97 primary predictive AI-EO studies (2015–2026), researchers found fewer than one in ten tested cross-region, cross-season, or cross-sensor transfer. They propose the six-stage Coffee Intelligence framework and CoffeeBench checklist mandating pre-fixed spatiotemporal splits and calibrated uncertainty before operational deployment.
 Link: https://doi.org/10.1016/j.rsase.2026.102385
+----------------------------------------
+Date Scraped: 2026-12-29
+Tier: scientific | Category: lidar-photogrammetry
+Source: MDPI Journals
+Title: Evaluating Handheld Mobile Laser Scanning for Vegetation ... - MDPI
+Snippet: HMLS and UAV photogrammetry are complementary: HMLS suits plot-scale structural sampling and calibration, while UAV and airborne data provide spatial coverage.
+Link: https://www.mdpi.com/2072-4292/19/1/88
 ----------------------------------------
 Date Scraped: 2026-12-26
 Tier: scientific | Category: satellite-sar
