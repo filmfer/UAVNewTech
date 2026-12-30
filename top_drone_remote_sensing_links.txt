@@ -110,6 +110,20 @@ Title: Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception
 Snippet: Autonomous flight beneath dense forest canopies fails when occluded thin branches and GNSS drift compound localization error. The THICKET framework replaces exhaustive geometric mapping with stochastic 3D branch-graph completion, counterfactual active perception, trunk-anchored localization, and chance-constrained neural MPC. Across real NIBIO and WildScenes forest datasets, it lifts mission success from 85.0% to 93.0% while cutting critical false negatives by 32.9% at 94.8 ms p95 latency.
 Link: https://arxiv.org/abs/2612.14752v1
 ----------------------------------------
+Date Scraped: 2026-12-30
+Tier: scientific | Category: forestry-wildfire
+Source: ScienceDirect / Elsevier
+Title: Measuring microhabitat use for the endangered Woodland Brown ...
+Snippet: Do abiotic and biotic microhabitat conditions influence the occurrence of this butterfly species? What is the added value of using UAV remote sensing in this ...
+Link: https://www.sciencedirect.com/science/article/abs/pii/S1617138126003201
+----------------------------------------
+Date Scraped: 2026-12-30
+Tier: scientific | Category: satellite-sar
+Source: ScienceDirect / Elsevier
+Title: Effective coverage reconstruction for space–air–ground multi-source ...
+Snippet: remote sensing monitoring results. The main parameters of the multi ... The highest-coverage two-sensor combination was UAV-LiDAR and GB-SAR (89.85%).
+Link: https://www.sciencedirect.com/science/article/pii/S0273117726017771
+----------------------------------------
 Date Scraped: 2026-12-27
 Tier: scientific | Category: lidar-photogrammetry
 Source: ScienceDirect / Elsevier
@@ -186,6 +200,13 @@ Source: arXiv Preprint
 Title: MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments
 Snippet: Monocular visual odometry in forests struggles with repetitive foliage textures, severe lighting shifts, and quadratic attention overhead in learned keypoint matchers. MonoS6VO introduces SelectiveGlue—substituting intra-image self-attention with linear-complexity Mamba-3 state-space modeling—paired with a Fourier Pose Decoder that regresses direct metric translation. On TartanAir forest benchmarks and real UAV forest flights, it reduces absolute trajectory error from 11.86 m to 7.32 m with 36% lower memory usage.
 Link: https://arxiv.org/abs/2612.20047v1
+----------------------------------------
+Date Scraped: 2026-12-30
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: 3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery
+Snippet: Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alternative, it adds cost, power demand, and payload mass. Therefore, we resort to using stereoscopic images to detect obstacles and retrieve distance measurements from the images to determine hazards and 3D space available for indoor flight.
+Link: https://arxiv.org/abs/2612.45884v1
 ----------------------------------------
 Date Scraped: 2026-12-25
 Tier: scientific | Category: lidar-photogrammetry
@@ -341,6 +362,20 @@ Title: Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogram
 Snippet: This report accompanies an article on time-tag errors in GNSS-assisted, self-calibrating UAV photogrammetry, providing the derivations, identifiability and coverage studies, timing procedures, and supporting analyses summarised there. For an ideal block (airframe-fixed nadir camera, constant air-relative velocity and wind, level terrain, no distortion), a common time-tag error admits an exact equivalence: the principal point absorbs the airframe-fixed...
 Link: https://arxiv.org/abs/2612.17566v1
 ----------------------------------------
+Date Scraped: 2026-12-30
+Tier: scientific | Category: lidar-photogrammetry
+Source: MDPI Journals
+Title: Remote Sensing with LiDAR Point Clouds: From Semantic ... - MDPI
+Snippet: Accurate instance segmentation of banana plants from UAV LiDAR point clouds supports plantation monitoring, but complex leaf geometry and canopy structures ...
+Link: https://www.mdpi.com/journal/remotesensing/special_issues/q99lu9g27u
+----------------------------------------
+Date Scraped: 2026-12-30
+Tier: scientific | Category: satellite-sar
+Source: Cadernos de Ciência & Tecnologia
+Title: The role of Brazilian institutions in monitoring agricultural crops using synthetic aperture radar
+Snippet: Brazil has established itself as a major global agricultural producer, and has significantly increased its productivity through the adoption of advanced technologies and sustainable farming practices. In tropical regions such as Brazil, synthetic aperture radar (SAR) has emerged as a valuable solution for overcoming persistent cloud cover during critical agricultural periods, especially due to its capability of acquiring images under diverse weather...
+Link: https://doi.org/10.35977/0104-1096.cct2026.v43.28285
+----------------------------------------
 Date Scraped: 2026-12-27
 Tier: scientific | Category: lidar-photogrammetry
 Source: MDPI Journals
@@ -432,6 +467,13 @@ Title: U.S. Department of Transportation Launches $9 Million Drone Infrastructur
 Snippet: Public transportation agencies face growing backlogs in structural inspection of bridges, embankments, and highway corridors where lane closures and rope access create safety hazards. The U.S. Department of Transportation's newly launched Drone Infrastructure Inspection Grant (DIIG) program commits $9 million to fund agency adoption of UAV inspection platforms, photogrammetric workflows, and automated defect-detection software across state and municipal infrastructure.
 Link: https://dronelife.com/2026/12/23/drone-infrastructure-inspection-grants/
 ----------------------------------------
+Date Scraped: 2026-12-30
+Tier: editorial | Category: autonomous-uav-ai
+Source: DroneLife
+Title: Drone Industry Predictions for 2027: What Industry Leaders Are Watching
+Snippet: From intelligent aircraft and autonomous fleets to industry consolidation, eleven industry experts share their expectations for the year ahead. Will 2027 be the year the drone industry delivers on its promise? In the first two installments of DRONELIFE’s year-end series, industry leaders reflected on the surprises and developments that shaped 2026.
+Link: https://dronelife.com/2026/12/30/drone-industry-predictions-2027/
+----------------------------------------
 Date Scraped: 2026-12-24
 Tier: editorial | Category: autonomous-uav-ai
 Source: DroneLife
@@ -452,6 +494,13 @@ Source: LiDAR News
 Title: NASA Builds Statewide California Fuel Maps From 3DEP Lidar
 Snippet: NASA has merged a decade of public airborne lidar over California into one set of terrain and vegetation structure maps. The release, announced November 18 through the agency’s Wildfire, Ecosystem Resilience, .
 Link: https://lidarnews.com/nasa-werk-lidar-fuel-maps-california-3dep-canopy/
+----------------------------------------
+Date Scraped: 2026-12-30
+Tier: editorial | Category: satellite-sar
+Source: DroneLife
+Title: The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters
+Snippet: In an exclusive DRONELIFE interview, Firestorm Labs CEO Dan Magy explains how 3D printing, distributed manufacturing and the push for domestic defense production are reshaping the global military drone market. by DRONELIFE Features Editor Jim Magill Most drone manufacturers take months designing a new UAV before ever producing a physical prototype, but in a recent […] The post The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters...
+Link: https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/
 ----------------------------------------
 Date Scraped: 2026-12-26
 Tier: editorial | Category: autonomous-uav-ai

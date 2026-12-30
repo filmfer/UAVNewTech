@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T16:53:26Z",
-  "total_count": 143,
-  "scientific_count": 122,
-  "editorial_count": 21,
+  "updated_at": "2026-12-30T16:42:22Z",
+  "total_count": 150,
+  "scientific_count": 127,
+  "editorial_count": 23,
   "articles": [
     {
       "title": "Autonomous Ground Vehicles and Aerial Robots for Plant Phenotyping and Precision Agriculture: A Review of Perception, Localization, and Intelligent Control",
@@ -347,6 +347,42 @@
       "innovation_score": 95
     },
     {
+      "title": "Measuring microhabitat use for the endangered Woodland Brown ...",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1617138126003201",
+      "source_name": "ScienceDirect / Elsevier",
+      "source_domain": "sciencedirect.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-30",
+      "doi": "",
+      "raw_abstract": "3 days ago ... Do abiotic and biotic microhabitat conditions influence the occurrence of this butterfly species? 4. What is the added value of using UAV remote sensing in this ...",
+      "id": "6fd96f9b3bca",
+      "date_scraped": "2026-12-30",
+      "category": "forestry-wildfire",
+      "key_takeaway": "Do abiotic and biotic microhabitat conditions influence the occurrence of this butterfly species?",
+      "ai_summary": "Do abiotic and biotic microhabitat conditions influence the occurrence of this butterfly species? What is the added value of using UAV remote sensing in this ...",
+      "innovation_score": 94
+    },
+    {
+      "title": "Effective coverage reconstruction for space–air–ground multi-source ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0273117726017771",
+      "source_name": "ScienceDirect / Elsevier",
+      "source_domain": "sciencedirect.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-30",
+      "doi": "",
+      "raw_abstract": "14 hours ago ... ... remote sensing monitoring results. The main parameters of the multi ... The highest-coverage two-sensor combination was UAV-LiDAR and GB-SAR (89.85%).",
+      "id": "e901e69351f7",
+      "date_scraped": "2026-12-30",
+      "category": "satellite-sar",
+      "key_takeaway": "remote sensing monitoring results.",
+      "ai_summary": "remote sensing monitoring results. The main parameters of the multi ... The highest-coverage two-sensor combination was UAV-LiDAR and GB-SAR (89.85%).",
+      "innovation_score": 94
+    },
+    {
       "title": "A drone LiDAR hydrogeomorphological workflow for estimating ...",
       "url": "https://www.sciencedirect.com/science/article/pii/S2667393226000517",
       "source_name": "ScienceDirect / Elsevier",
@@ -558,6 +594,29 @@
       "key_takeaway": "A Mamba-3 state-space visual odometry pipeline slashes under-canopy trajectory error by 38% while running 1.38× faster.",
       "ai_summary": "Monocular visual odometry in forests struggles with repetitive foliage textures, severe lighting shifts, and quadratic attention overhead in learned keypoint matchers. MonoS6VO introduces SelectiveGlue—substituting intra-image self-attention with linear-complexity Mamba-3 state-space modeling—paired with a Fourier Pose Decoder that regresses direct metric translation. On TartanAir forest benchmarks and real UAV forest flights, it reduces absolute trajectory error from 11.86 m to 7.32 m with 36% lower memory usage.",
       "innovation_score": 94
+    },
+    {
+      "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+      "url": "https://arxiv.org/abs/2612.45884v1",
+      "source_name": "arXiv Preprint",
+      "source_domain": "arxiv.org",
+      "source_tier": "scientific",
+      "publication_type": "Preprint",
+      "authors": [
+        "Tendai Chimuka",
+        "Yihan Xu",
+        "Ziqian Dong",
+        "Roberto Rojas-Cessa"
+      ],
+      "published_date": "2026-12-29",
+      "doi": "10.48550/arXiv.2612.45884",
+      "raw_abstract": "Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alternative, it adds cost, power demand, and payload mass. Therefore, we resort to using stereoscopic images to detect obstacles and retrieve distance measurements from the images to determine hazards and 3D space available for indoor flight. The experimental work is based on two Logitech C615 webcams, separated by 0.25 m, that capture 1280 X 720 image pairs. After calibration and rectification, dense disparity is converted into metric depth and a three-dimensional point cloud. The reconstruction estimates visible dimensions, obstacle locations, opening widths, and flight clearances. Experiments compare these estimates with physical measurements and examine the effects of range, lighting, surface texture, and stereo-matching quality. The study assesses whether consumer cameras can provide useful local spatial information for indoor UAV path planning.",
+      "id": "782e754716ae",
+      "date_scraped": "2026-12-30",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable.",
+      "ai_summary": "Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alternative, it adds cost, power demand, and payload mass. Therefore, we resort to using stereoscopic images to detect obstacles and retrieve distance measurements from the images to determine hazards and 3D space available for indoor flight.",
+      "innovation_score": 93
     },
     {
       "title": "WebSfM: photogrammetry in a browser tab",
@@ -1038,6 +1097,45 @@
       "innovation_score": 88
     },
     {
+      "title": "Remote Sensing with LiDAR Point Clouds: From Semantic ... - MDPI",
+      "url": "https://www.mdpi.com/journal/remotesensing/special_issues/q99lu9g27u",
+      "source_name": "MDPI Journals",
+      "source_domain": "mdpi.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-30",
+      "doi": "",
+      "raw_abstract": "7 days ago ... Accurate instance segmentation of banana plants from UAV LiDAR point clouds supports plantation monitoring, but complex leaf geometry and canopy structures ...",
+      "id": "a99393f44820",
+      "date_scraped": "2026-12-30",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "Accurate instance segmentation of banana plants from UAV LiDAR point clouds supports plantation monitoring, but complex leaf geometry and canopy structures ...",
+      "ai_summary": "Accurate instance segmentation of banana plants from UAV LiDAR point clouds supports plantation monitoring, but complex leaf geometry and canopy structures ...",
+      "innovation_score": 86
+    },
+    {
+      "title": "The role of Brazilian institutions in monitoring agricultural crops using synthetic aperture radar",
+      "url": "https://doi.org/10.35977/0104-1096.cct2026.v43.28285",
+      "source_name": "Cadernos de Ciência & Tecnologia",
+      "source_domain": "doi.org",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [
+        "Ana Larissa Ribeiro de Freitas",
+        "Fábio Furlan Gama"
+      ],
+      "published_date": "2026-12-21",
+      "doi": "10.35977/0104-1096.cct2026.v43.28285",
+      "raw_abstract": "Brazil has established itself as a major global agricultural producer, and has significantly increased its productivity through the adoption of advanced technologies and sustainable farming practices. In tropical regions such as Brazil, synthetic aperture radar (SAR) has emerged as a valuable solution for overcoming persistent cloud cover during critical agricultural periods, especially due to its capability of acquiring images under diverse weather conditions and independently of solar illumination. This review synthesizes the contributions of Brazilian institutions to SAR-based crop monitoring over the past decades. The review begins with a bibliometric characterization of the scientific literature and subsequently categorizes the studies into key thematic areas, including crop characterization and discrimination, machine learning approaches, optical data gap-filling, multi-sensor integration, unmanned aerial vehicle (UAV)-based SAR applications, and crop biophysical parameter estimation. Although substantial progress has been achieved since the launch of the open-access Sentinel-1 SAR mission, important research gaps remain. The review also discusses the recent advances, current limitations, and future opportunities for SAR-based crop monitoring, highlighting its potential to support the development of a more sustainable agriculture in Brazil.",
+      "id": "3d0793cd95df",
+      "date_scraped": "2026-12-30",
+      "category": "satellite-sar",
+      "key_takeaway": "Brazil has established itself as a major global agricultural producer, and has significantly increased its productivity through the adoption of advanced...",
+      "ai_summary": "Brazil has established itself as a major global agricultural producer, and has significantly increased its productivity through the adoption of advanced technologies and sustainable farming practices. In tropical regions such as Brazil, synthetic aperture radar (SAR) has emerged as a valuable solution for overcoming persistent cloud cover during critical agricultural periods, especially due to its capability of acquiring images under diverse weather...",
+      "innovation_score": 86
+    },
+    {
       "title": "LiDAR | MDPI",
       "url": "https://www.mdpi.com/subjects/environmental-science/74522-lidar",
       "source_name": "MDPI Journals",
@@ -1290,6 +1388,24 @@
       "innovation_score": 70
     },
     {
+      "title": "Drone Industry Predictions for 2027: What Industry Leaders Are Watching",
+      "url": "https://dronelife.com/2026/12/30/drone-industry-predictions-2027/",
+      "source_name": "DroneLife",
+      "source_domain": "dronelife.com",
+      "source_tier": "editorial",
+      "publication_type": "Technical Editorial",
+      "authors": [],
+      "published_date": "2026-12-30",
+      "doi": "",
+      "raw_abstract": "From intelligent aircraft and autonomous fleets to industry consolidation, eleven industry experts share their expectations for the year ahead. Will 2027 be the year the drone industry delivers on its promise? In the first two installments of DRONELIFE’s year-end series, industry leaders reflected on the surprises and developments that shaped 2026. Their responses highlighted a […] The post Drone Industry Predictions for 2027: What Industry Leaders Are Watching appeared first on DRONELIFE .",
+      "id": "bfda8696ded0",
+      "date_scraped": "2026-12-30",
+      "category": "autonomous-uav-ai",
+      "key_takeaway": "From intelligent aircraft and autonomous fleets to industry consolidation, eleven industry experts share their expectations for the year ahead.",
+      "ai_summary": "From intelligent aircraft and autonomous fleets to industry consolidation, eleven industry experts share their expectations for the year ahead. Will 2027 be the year the drone industry delivers on its promise? In the first two installments of DRONELIFE’s year-end series, industry leaders reflected on the surprises and developments that shaped 2026.",
+      "innovation_score": 66
+    },
+    {
       "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review",
       "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
       "source_name": "DroneLife",
@@ -1342,6 +1458,24 @@
       "key_takeaway": "A new WERK dataset turns 118 USGS 3DEP airborne lidar surveys into consistent 1 m terrain and canopy structure layers for wildfire fuel mapping.",
       "ai_summary": "NASA has merged a decade of public airborne lidar over California into one set of terrain and vegetation structure maps. The release, announced November 18 through the agency’s Wildfire, Ecosystem Resilience, .",
       "innovation_score": 66
+    },
+    {
+      "title": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
+      "url": "https://dronelife.com/2026/12/29/distributed-drone-manufacturing-firestorm-labs/",
+      "source_name": "DroneLife",
+      "source_domain": "dronelife.com",
+      "source_tier": "editorial",
+      "publication_type": "Technical Editorial",
+      "authors": [],
+      "published_date": "2026-12-29",
+      "doi": "",
+      "raw_abstract": "In an exclusive DRONELIFE interview, Firestorm Labs CEO Dan Magy explains how 3D printing, distributed manufacturing and the push for domestic defense production are reshaping the global military drone market. by DRONELIFE Features Editor Jim Magill Most drone manufacturers take months designing a new UAV before ever producing a physical prototype, but in a recent […] The post The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters appeared first on DRONELIFE .",
+      "id": "e051ddaa032d",
+      "date_scraped": "2026-12-30",
+      "category": "satellite-sar",
+      "key_takeaway": "In an exclusive DRONELIFE interview, Firestorm Labs CEO Dan Magy explains how 3D printing, distributed manufacturing and the push for domestic defense...",
+      "ai_summary": "In an exclusive DRONELIFE interview, Firestorm Labs CEO Dan Magy explains how 3D printing, distributed manufacturing and the push for domestic defense production are reshaping the global military drone market. by DRONELIFE Features Editor Jim Magill Most drone manufacturers take months designing a new UAV before ever producing a physical prototype, but in a recent […] The post The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters...",
+      "innovation_score": 64
     },
     {
       "title": "Happy Holidays from Commercial UAV News",
