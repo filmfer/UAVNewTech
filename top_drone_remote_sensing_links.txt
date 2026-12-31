@@ -54,6 +54,13 @@ Title: Hybrid vision transformers for hyperspectral image classification in prec
 Snippet: Precision agriculture uses crop and land-cover maps to guide decisions on ir rigation, fertilization, and crop protection, but these maps are useful only if they remain reliable across fields and sensors. Hyperspectral imaging (HSI) can supply the detail they need, since its hundreds of narrow spectral bands reveal subtle differences in vegetation health, soil condition, and field variability that RGB images miss. However, this richness also makes HSI...
 Link: https://doi.org/10.11591/ijeecs.v44.i3.pp896-909
 ----------------------------------------
+Date Scraped: 2026-12-31
+Tier: scientific | Category: autonomous-uav-ai
+Source: ScienceDirect / Elsevier
+Title: A unified framework for autonomous indoor UAV exploration and ...
+Snippet: This holds even for the UAV system that is otherwise closest to ours in sensing: Bultmann et al. (2023) fuse LiDAR, RGB and thermal data on-board a DJI Matrice ...
+Link: https://www.sciencedirect.com/science/article/pii/S2667393226000542
+----------------------------------------
 Date Scraped: 2026-12-29
 Tier: scientific | Category: lidar-photogrammetry
 Source: arXiv Preprint
@@ -201,6 +208,13 @@ Title: MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Envi
 Snippet: Monocular visual odometry in forests struggles with repetitive foliage textures, severe lighting shifts, and quadratic attention overhead in learned keypoint matchers. MonoS6VO introduces SelectiveGlue—substituting intra-image self-attention with linear-complexity Mamba-3 state-space modeling—paired with a Fourier Pose Decoder that regresses direct metric translation. On TartanAir forest benchmarks and real UAV forest flights, it reduces absolute trajectory error from 11.86 m to 7.32 m with 36% lower memory usage.
 Link: https://arxiv.org/abs/2612.20047v1
 ----------------------------------------
+Date Scraped: 2026-12-31
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: Bounding Observation Reuse in Feedback-Free Air-to-Ground Cooperative Perception
+Snippet: An unmanned aerial vehicle (UAV) may repeatedly detect a car hidden from a ground vehicle. Without feedback, the UAV cannot tell which detections reached the vehicle and survived fusion. Our scheduler limits how much observation weight each unconfirmed detection can offset when the UAV skips later reports.
+Link: https://arxiv.org/abs/2612.48843v1
+----------------------------------------
 Date Scraped: 2026-12-30
 Tier: scientific | Category: lidar-photogrammetry
 Source: arXiv Preprint
@@ -256,6 +270,13 @@ Source: arXiv Preprint
 Title: GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal
 Snippet: Deep cast shadows in low-altitude remote sensing (LARS) degrade photogrammetric matching and land-cover segmentation, yet existing removers distort genuinely dark rooftops and asphalt or break at 4K resolution. Researchers release CCSR—over 11,000 aligned real-world urban shadow pairs covering 4.44 km²—and introduce GeoSurprise, a diffusion model guided by locally geometry-consistent illumination anomalies. Hierarchical Lab-space fusion restores full-resolution 4K imagery with consistent radiometry across UAV-SC and CCSR.
 Link: https://arxiv.org/abs/2612.14367v1
+----------------------------------------
+Date Scraped: 2026-12-31
+Tier: scientific | Category: forestry-wildfire
+Source: 대한원격탐사학회지
+Title: Near-Real-Time Automated Mapping of Wildfire Perimeters from Drone Thermal Imagery
+Snippet: Mapping large wildfires from drone thermal imagery often requires several flights, and waiting for all flights to end delays access to observations from the first flights. We developed an automated method that processes each new flight, accumulates the fire cells identified over the night, and regenerates the perimeter together with segment information, including the last observation time of each segment. The perimeter encloses the fire cells...
+Link: https://doi.org/10.7780/kjrs.2026.42.6.18
 ----------------------------------------
 Date Scraped: 2026-12-23
 Tier: scientific | Category: autonomous-uav-ai
@@ -326,6 +347,13 @@ Source: Remote Sensing Applications: Society and Environment
 Title: Advances and validation gaps in artificial intelligence and Earth observation for coffee crops: a scoping review
 Snippet: Random train-test splits in agricultural Earth observation routinely inflate accuracy by leaking local shade, terrain, and phenological cues. In a PRISMA-ScR scoping review of 97 primary predictive AI-EO studies (2015–2026), researchers found fewer than one in ten tested cross-region, cross-season, or cross-sensor transfer. They propose the six-stage Coffee Intelligence framework and CoffeeBench checklist mandating pre-fixed spatiotemporal splits and calibrated uncertainty before operational deployment.
 Link: https://doi.org/10.1016/j.rsase.2026.102385
+----------------------------------------
+Date Scraped: 2026-12-31
+Tier: scientific | Category: precision-agriculture
+Source: MDPI Journals
+Title: Transformer-Based Sentiment Analysis and Topic Modeling - MDPI
+Snippet: In the neutral category, concepts related to sustainable agriculture, product tracking, remote sensing, and agricultural drones are more prominent.
+Link: https://www.mdpi.com/2076-3417/16/24/12148
 ----------------------------------------
 Date Scraped: 2026-12-29
 Tier: scientific | Category: lidar-photogrammetry
@@ -494,6 +522,13 @@ Source: LiDAR News
 Title: NASA Builds Statewide California Fuel Maps From 3DEP Lidar
 Snippet: NASA has merged a decade of public airborne lidar over California into one set of terrain and vegetation structure maps. The release, announced November 18 through the agency’s Wildfire, Ecosystem Resilience, .
 Link: https://lidarnews.com/nasa-werk-lidar-fuel-maps-california-3dep-canopy/
+----------------------------------------
+Date Scraped: 2026-12-31
+Tier: editorial | Category: forestry-wildfire
+Source: Phys.org Earth Sciences
+Title: Study identifies invasive plants that can intensify wildfires in Chile
+Snippet: Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.
+Link: https://phys.org/news/2026-12-invasive-wildfires-chile.html
 ----------------------------------------
 Date Scraped: 2026-12-30
 Tier: editorial | Category: satellite-sar

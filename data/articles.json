@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T16:42:22Z",
-  "total_count": 150,
-  "scientific_count": 127,
-  "editorial_count": 23,
+  "updated_at": "2026-12-31T16:54:21Z",
+  "total_count": 155,
+  "scientific_count": 131,
+  "editorial_count": 24,
   "articles": [
     {
       "title": "Autonomous Ground Vehicles and Aerial Robots for Plant Phenotyping and Precision Agriculture: A Review of Perception, Localization, and Intelligent Control",
@@ -179,6 +179,24 @@
       "key_takeaway": "Precision agriculture uses crop and land-cover maps to guide decisions on ir rigation, fertilization, and crop protection, but these maps are useful only if...",
       "ai_summary": "Precision agriculture uses crop and land-cover maps to guide decisions on ir rigation, fertilization, and crop protection, but these maps are useful only if they remain reliable across fields and sensors. Hyperspectral imaging (HSI) can supply the detail they need, since its hundreds of narrow spectral bands reveal subtle differences in vegetation health, soil condition, and field variability that RGB images miss. However, this richness also makes HSI...",
       "innovation_score": 99
+    },
+    {
+      "title": "A unified framework for autonomous indoor UAV exploration and ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2667393226000542",
+      "source_name": "ScienceDirect / Elsevier",
+      "source_domain": "sciencedirect.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-31",
+      "doi": "",
+      "raw_abstract": "Dec 17, 2026 ... This holds even for the UAV system that is otherwise closest to ours in sensing: Bultmann et al. (2023) fuse LiDAR, RGB and thermal data on-board a DJI Matrice ...",
+      "id": "f2af239172df",
+      "date_scraped": "2026-12-31",
+      "category": "autonomous-uav-ai",
+      "key_takeaway": "This holds even for the UAV system that is otherwise closest to ours in sensing: Bultmann et al.",
+      "ai_summary": "This holds even for the UAV system that is otherwise closest to ours in sensing: Bultmann et al. (2023) fuse LiDAR, RGB and thermal data on-board a DJI Matrice ...",
+      "innovation_score": 98
     },
     {
       "title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding",
@@ -596,6 +614,29 @@
       "innovation_score": 94
     },
     {
+      "title": "Bounding Observation Reuse in Feedback-Free Air-to-Ground Cooperative Perception",
+      "url": "https://arxiv.org/abs/2612.48843v1",
+      "source_name": "arXiv Preprint",
+      "source_domain": "arxiv.org",
+      "source_tier": "scientific",
+      "publication_type": "Preprint",
+      "authors": [
+        "Yangxiao Zhu",
+        "Zhibin Gao",
+        "Changjin Yang",
+        "Zhenpu Zhang"
+      ],
+      "published_date": "2026-12-30",
+      "doi": "10.48550/arXiv.2612.48843",
+      "raw_abstract": "An unmanned aerial vehicle (UAV) may repeatedly detect a car hidden from a ground vehicle. Without feedback, the UAV cannot tell which detections reached the vehicle and survived fusion. Our scheduler limits how much observation weight each unconfirmed detection can offset when the UAV skips later reports. The remaining weight consumes a budget shared across frames. With one-to-one matching over two opportunities, spending the earliest expiring allowance first gives the exact worst-case net omission cost for a fixed transmission history. We test three frozen LiDAR detectors with a common receiver on 2,474 V2U4Real validation pairs and 5,808 OPV2V-Air pairs. In the original format, the scheduler reduces attempted application-layer bytes by 38.47% and 32.42%, respectively, relative to sending every eligible report. With timely delivery, mean bird's-eye-view average precision at an intersection-over-union threshold of 0.50 falls by 1.68 and 0.19 percentage points. With budget reservation fixed, historical reuse adds 13.87 and 11.39 percentage points to the savings rates.",
+      "id": "a7a0045e5196",
+      "date_scraped": "2026-12-31",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "An unmanned aerial vehicle (UAV) may repeatedly detect a car hidden from a ground vehicle.",
+      "ai_summary": "An unmanned aerial vehicle (UAV) may repeatedly detect a car hidden from a ground vehicle. Without feedback, the UAV cannot tell which detections reached the vehicle and survived fusion. Our scheduler limits how much observation weight each unconfirmed detection can offset when the UAV skips later reports.",
+      "innovation_score": 93
+    },
+    {
       "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
       "url": "https://arxiv.org/abs/2612.45884v1",
       "source_name": "arXiv Preprint",
@@ -775,6 +816,27 @@
       "key_takeaway": "Geometry-aware spatial surprise diffusion removes cast shadows from 4K low-altitude UAV imagery without bleaching dark surfaces.",
       "ai_summary": "Deep cast shadows in low-altitude remote sensing (LARS) degrade photogrammetric matching and land-cover segmentation, yet existing removers distort genuinely dark rooftops and asphalt or break at 4K resolution. Researchers release CCSR—over 11,000 aligned real-world urban shadow pairs covering 4.44 km²—and introduce GeoSurprise, a diffusion model guided by locally geometry-consistent illumination anomalies. Hierarchical Lab-space fusion restores full-resolution 4K imagery with consistent radiometry across UAV-SC and CCSR.",
       "innovation_score": 92
+    },
+    {
+      "title": "Near-Real-Time Automated Mapping of Wildfire Perimeters from Drone Thermal Imagery",
+      "url": "https://doi.org/10.7780/kjrs.2026.42.6.18",
+      "source_name": "대한원격탐사학회지",
+      "source_domain": "doi.org",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [
+        "Jangwoo Cheon",
+        "Impyeong Lee"
+      ],
+      "published_date": "2026-12-30",
+      "doi": "10.7780/kjrs.2026.42.6.18",
+      "raw_abstract": "Mapping large wildfires from drone thermal imagery often requires several flights, and waiting for all flights to end delays access to observations from the first flights. We developed an automated method that processes each new flight, accumulates the fire cells identified over the night, and regenerates the perimeter together with segment information, including the last observation time of each segment. The perimeter encloses the fire cells accumulated so far that night, including places that may have cooled since, and can span unobserved gaps; it does not represent the instantaneous active fire front. We replayed 18 night flights comprising 2,267 thermal images over five nights at four wildfires in Korea. Processing took 51–104 s per flight after data reception, excluding data transfer. In all 13 within-night comparisons, the processing time was shorter than the interval between the last image of one flight and the first image of the next. The 13 perimeters generated before the last flight of each night were available a median of 44 min and up to 114 min earlier than the estimated time of a single perimeter generated after all capture. Within the areas captured by the drone, the intersection over union between the final perimeters and Sentinel-2-derived burn areas was 0.52–0.80 for the four wildfires. In all four wildfires, a smaller share of the length of unobserved segments than of recently observed segments lay within 40 m of the burn-area edge, whereas differences between older and recent observations varied by wildfire. These results demonstrate that cumulative perimeters can be updated between flights under the tested processing conditions.",
+      "id": "a86c840cabfd",
+      "date_scraped": "2026-12-31",
+      "category": "forestry-wildfire",
+      "key_takeaway": "Mapping large wildfires from drone thermal imagery often requires several flights, and waiting for all flights to end delays access to observations from the...",
+      "ai_summary": "Mapping large wildfires from drone thermal imagery often requires several flights, and waiting for all flights to end delays access to observations from the first flights. We developed an automated method that processes each new flight, accumulates the fire cells identified over the night, and regenerates the perimeter together with segment information, including the last observation time of each segment. The perimeter encloses the fire cells...",
+      "innovation_score": 91
     },
     {
       "title": "Alternative Positioning and Navigation for UAVs in GNSS-Denied Environments—Existing and Developing Systems",
@@ -1000,6 +1062,24 @@
       "key_takeaway": "Only 9.3% of AI Earth-observation coffee studies validate on held-out regions or seasons, exposing severe operational transfer gaps.",
       "ai_summary": "Random train-test splits in agricultural Earth observation routinely inflate accuracy by leaking local shade, terrain, and phenological cues. In a PRISMA-ScR scoping review of 97 primary predictive AI-EO studies (2015–2026), researchers found fewer than one in ten tested cross-region, cross-season, or cross-sensor transfer. They propose the six-stage Coffee Intelligence framework and CoffeeBench checklist mandating pre-fixed spatiotemporal splits and calibrated uncertainty before operational deployment.",
       "innovation_score": 90
+    },
+    {
+      "title": "Transformer-Based Sentiment Analysis and Topic Modeling - MDPI",
+      "url": "https://www.mdpi.com/2076-3417/16/24/12148",
+      "source_name": "MDPI Journals",
+      "source_domain": "mdpi.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2026-12-31",
+      "doi": "",
+      "raw_abstract": "Dec 8, 2026 ... In the neutral category, concepts related to sustainable agriculture, product tracking, remote sensing, and agricultural drones are more prominent. This ...",
+      "id": "d0522df56c60",
+      "date_scraped": "2026-12-31",
+      "category": "precision-agriculture",
+      "key_takeaway": "In the neutral category, concepts related to sustainable agriculture, product tracking, remote sensing, and agricultural drones are more prominent.",
+      "ai_summary": "In the neutral category, concepts related to sustainable agriculture, product tracking, remote sensing, and agricultural drones are more prominent.",
+      "innovation_score": 88
     },
     {
       "title": "Evaluating Handheld Mobile Laser Scanning for Vegetation ... - MDPI",
@@ -1458,6 +1538,24 @@
       "key_takeaway": "A new WERK dataset turns 118 USGS 3DEP airborne lidar surveys into consistent 1 m terrain and canopy structure layers for wildfire fuel mapping.",
       "ai_summary": "NASA has merged a decade of public airborne lidar over California into one set of terrain and vegetation structure maps. The release, announced November 18 through the agency’s Wildfire, Ecosystem Resilience, .",
       "innovation_score": 66
+    },
+    {
+      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "source_name": "Phys.org Earth Sciences",
+      "source_domain": "phys.org",
+      "source_tier": "editorial",
+      "publication_type": "Technical Editorial",
+      "authors": [],
+      "published_date": "2026-12-30",
+      "doi": "",
+      "raw_abstract": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+      "id": "13491eff2f03",
+      "date_scraped": "2026-12-31",
+      "category": "forestry-wildfire",
+      "key_takeaway": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread.",
+      "ai_summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+      "innovation_score": 64
     },
     {
       "title": "The Changing Rules of Drone Warfare: Why Where Drones Are Made Matters",
