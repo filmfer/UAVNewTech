@@ -1,3 +1,31 @@
+Date Scraped: 2027-01-01
+Tier: scientific | Category: satellite-sar
+Source: ScienceDirect / Elsevier
+Title: Coupling PROSAIL and LESS radiative transfer models for forest ...
+Snippet: Although LiDAR and multisource remote sensing can improve LAI estimation, applications based on machine learning models still depend on sufficient and ...
+Link: https://www.sciencedirect.com/science/article/pii/S266601722600177X
+----------------------------------------
+Date Scraped: 2027-01-01
+Tier: scientific | Category: lidar-photogrammetry
+Source: Springer Nature
+Title: Multi-platform strategies integrating UAV-based LiDAR and satellite ...
+Snippet: Aboveground biomass (AGB) monitoring is imperative for the estimation of carbon stock. Conventionally, AGB and associated carbon stocks are estimated throu.
+Link: https://link.springer.com/article/10.1007/s00468-026-02861-9
+----------------------------------------
+Date Scraped: 2027-01-01
+Tier: scientific | Category: lidar-photogrammetry
+Source: MDPI Journals
+Title: Reviewer Board (Page 14) | Remote Sensing | MDPI
+Snippet: Interests: remote sensing; LiDAR; photogrammetry; laser scanning; geomatics ... remote sensing; uav or drones for remote sensing surveying.
+Link: https://www.mdpi.com/journal/remotesensing/submission_reviewers?page=14
+----------------------------------------
+Date Scraped: 2027-01-01
+Tier: scientific | Category: autonomous-uav-ai
+Source: Drones
+Title: Trustworthy Foundation Models for UAV Autonomy: A Review of Edge Deployment, Safety Verification, and Human-in-the-Loop Control
+Snippet: Unmanned aerial vehicles (UAVs) have moved from manually piloted cameras towards increasingly autonomous aerial robots [...]
+Link: https://doi.org/10.3390/drones0004723003
+----------------------------------------
 Date Scraped: 2026-12-26
 Tier: scientific | Category: precision-agriculture
 Source: Plant Innovation Journal
@@ -61,6 +89,13 @@ Title: A unified framework for autonomous indoor UAV exploration and ...
 Snippet: This holds even for the UAV system that is otherwise closest to ours in sensing: Bultmann et al. (2023) fuse LiDAR, RGB and thermal data on-board a DJI Matrice ...
 Link: https://www.sciencedirect.com/science/article/pii/S2667393226000542
 ----------------------------------------
+Date Scraped: 2027-01-01
+Tier: scientific | Category: autonomous-uav-ai
+Source: arXiv Preprint
+Title: FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation
+Snippet: Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex...
+Link: https://arxiv.org/abs/2612.50793v1
+----------------------------------------
 Date Scraped: 2026-12-29
 Tier: scientific | Category: lidar-photogrammetry
 Source: arXiv Preprint
@@ -102,6 +137,13 @@ Source: arXiv Preprint
 Title: Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR
 Snippet: Direct field measurement of forest Leaf Area Index (LAI) at stand scale remains practically impossible, forcing reliance on simplified gap-fraction approximations. Researchers paired procedural 3D tree meshes with the HELIOS++ ray-tracing laser simulator to train transfer-ready machine learning retrievers. Validated against real DJI Zenmuse L2 discrete-return UAV LiDAR in mixed temperate forest, synthetic-only models reached R² = 0.77 (vs. 0.59 baseline) and climbed to R² = 0.85 (RMSE 0.97) after local calibration.
 Link: https://arxiv.org/abs/2612.35271v1
+----------------------------------------
+Date Scraped: 2027-01-01
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality
+Snippet: UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB...
+Link: https://arxiv.org/abs/2612.51029v1
 ----------------------------------------
 Date Scraped: 2026-12-24
 Tier: scientific | Category: precision-agriculture
@@ -270,6 +312,13 @@ Source: arXiv Preprint
 Title: GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal
 Snippet: Deep cast shadows in low-altitude remote sensing (LARS) degrade photogrammetric matching and land-cover segmentation, yet existing removers distort genuinely dark rooftops and asphalt or break at 4K resolution. Researchers release CCSR—over 11,000 aligned real-world urban shadow pairs covering 4.44 km²—and introduce GeoSurprise, a diffusion model guided by locally geometry-consistent illumination anomalies. Hierarchical Lab-space fusion restores full-resolution 4K imagery with consistent radiometry across UAV-SC and CCSR.
 Link: https://arxiv.org/abs/2612.14367v1
+----------------------------------------
+Date Scraped: 2027-01-01
+Tier: scientific | Category: lidar-photogrammetry
+Source: arXiv Preprint
+Title: Heterogeneous Multi-Robot Air-Ground Collaborative SLAM
+Snippet: Aerial and ground robots explore scenes from complementary sides: UAVs cover large areas quickly and look over buildings and canopy, while UGVs move under the trees and along the facades. A team that combines them maps large sites faster and more completely than either kind of robot alone, provided that all robots build one global map. Collaborative SLAM merges the robots' maps through inter-robot loop closures, places that different robots recognize...
+Link: https://arxiv.org/abs/2612.50084v1
 ----------------------------------------
 Date Scraped: 2026-12-31
 Tier: scientific | Category: forestry-wildfire

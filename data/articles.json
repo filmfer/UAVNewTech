@@ -1,9 +1,86 @@
 {
-  "updated_at": "2026-12-31T16:54:21Z",
-  "total_count": 155,
-  "scientific_count": 131,
+  "updated_at": "2027-01-01T17:00:20Z",
+  "total_count": 162,
+  "scientific_count": 138,
   "editorial_count": 24,
   "articles": [
+    {
+      "title": "Coupling PROSAIL and LESS radiative transfer models for forest ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S266601722600177X",
+      "source_name": "ScienceDirect / Elsevier",
+      "source_domain": "sciencedirect.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2027-01-01",
+      "doi": "",
+      "raw_abstract": "Dec 20, 2026 ... Although LiDAR and multisource remote sensing can improve LAI estimation, applications based on machine learning models still depend on sufficient and ...",
+      "id": "df01a3ba9f25",
+      "date_scraped": "2027-01-01",
+      "category": "satellite-sar",
+      "key_takeaway": "Although LiDAR and multisource remote sensing can improve LAI estimation, applications based on machine learning models still depend on sufficient and ...",
+      "ai_summary": "Although LiDAR and multisource remote sensing can improve LAI estimation, applications based on machine learning models still depend on sufficient and ...",
+      "innovation_score": 96
+    },
+    {
+      "title": "Multi-platform strategies integrating UAV-based LiDAR and satellite ...",
+      "url": "https://link.springer.com/article/10.1007/s00468-026-02861-9",
+      "source_name": "Springer Nature",
+      "source_domain": "link.springer.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2027-01-01",
+      "doi": "",
+      "raw_abstract": "Dec 16, 2026 ... Aboveground biomass (AGB) monitoring is imperative for the estimation of carbon stock. Conventionally, AGB and associated carbon stocks are estimated throu.",
+      "id": "d9e0b7be8055",
+      "date_scraped": "2027-01-01",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "Aboveground biomass (AGB) monitoring is imperative for the estimation of carbon stock.",
+      "ai_summary": "Aboveground biomass (AGB) monitoring is imperative for the estimation of carbon stock. Conventionally, AGB and associated carbon stocks are estimated throu.",
+      "innovation_score": 96
+    },
+    {
+      "title": "Reviewer Board (Page 14) | Remote Sensing | MDPI",
+      "url": "https://www.mdpi.com/journal/remotesensing/submission_reviewers?page=14",
+      "source_name": "MDPI Journals",
+      "source_domain": "mdpi.com",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [],
+      "published_date": "2027-01-01",
+      "doi": "",
+      "raw_abstract": "2 days ago ... Interests: remote sensing; LiDAR; photogrammetry; laser scanning; geomatics ... remote sensing; uav or drones for remote sensing surveying. Paavo Nevalainen.",
+      "id": "93c63da30461",
+      "date_scraped": "2027-01-01",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "Interests: remote sensing; LiDAR; photogrammetry; laser scanning; geomatics ...",
+      "ai_summary": "Interests: remote sensing; LiDAR; photogrammetry; laser scanning; geomatics ... remote sensing; uav or drones for remote sensing surveying.",
+      "innovation_score": 86
+    },
+    {
+      "title": "Trustworthy Foundation Models for UAV Autonomy: A Review of Edge Deployment, Safety Verification, and Human-in-the-Loop Control",
+      "url": "https://doi.org/10.3390/drones0004723003",
+      "source_name": "Drones",
+      "source_domain": "doi.org",
+      "source_tier": "scientific",
+      "publication_type": "Peer-Reviewed Paper",
+      "authors": [
+        "Olivia Peijin Li",
+        "Bin Zhang",
+        "Ziyi Zhou",
+        "Pengfei Zhao"
+      ],
+      "published_date": "2026-12-30",
+      "doi": "10.3390/drones0004723003",
+      "raw_abstract": "Unmanned aerial vehicles (UAVs) have moved from manually piloted cameras towards increasingly autonomous aerial robots [...]",
+      "id": "97a186b341d0",
+      "date_scraped": "2027-01-01",
+      "category": "autonomous-uav-ai",
+      "key_takeaway": "Unmanned aerial vehicles (UAVs) have moved from manually piloted cameras towards increasingly autonomous aerial robots [...]",
+      "ai_summary": "Unmanned aerial vehicles (UAVs) have moved from manually piloted cameras towards increasingly autonomous aerial robots [...]",
+      "innovation_score": 99
+    },
     {
       "title": "Autonomous Ground Vehicles and Aerial Robots for Plant Phenotyping and Precision Agriculture: A Review of Perception, Localization, and Intelligent Control",
       "url": "https://doi.org/10.62762/pij.2026.984328",
@@ -199,6 +276,29 @@
       "innovation_score": 98
     },
     {
+      "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+      "url": "https://arxiv.org/abs/2612.50793v1",
+      "source_name": "arXiv Preprint",
+      "source_domain": "arxiv.org",
+      "source_tier": "scientific",
+      "publication_type": "Preprint",
+      "authors": [
+        "Huaiyuan Peng",
+        "Bimei Wang",
+        "Jingwen Zhao",
+        "Wenjun Ma"
+      ],
+      "published_date": "2026-12-31",
+      "doi": "10.48550/arXiv.2612.50793",
+      "raw_abstract": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Aware Correction (FRAC), a two-stage framework that decouples global-local evidence integration from residual error correction, adding only 1.37M parameters to a frozen foundation model. First, to reconcile the context-resolution trade-off, an adaptive evidence fusion stage reuses cropped visual features within a prediction-guided region of interest to generate three semantically conditioned mask hypotheses, which are fused with the whole-image prediction via pixel-wise weighting and multi-level acceptance gating to build a reliable fusion anchor. Second, to repair shared errors beyond the convex hull, a relation-aware signed residual correction stage encodes anchor-relative deviations together with directional and absolute inter-candidate conflicts, predicting gated signed logit-space updates for bidirectional foreground recovery and false-positive suppression. On DRSeg and RIS-LAD, FRAC achieves state-of-the-art results, reaching 79.82% generalized and 76.88% cumulative intersection-over-union (IoU) on DRSeg, and 55.04% mean and 58.41% overall IoU on RIS-LAD. Compared with matched global baselines, FRAC improves instance-level IoU by 2.10% and 2.49%, and raises precision at an IoU t",
+      "id": "85fe90fdb554",
+      "date_scraped": "2027-01-01",
+      "category": "autonomous-uav-ai",
+      "key_takeaway": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small...",
+      "ai_summary": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex...",
+      "innovation_score": 97
+    },
+    {
       "title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding",
       "url": "https://arxiv.org/abs/2612.43200v1",
       "source_name": "arXiv Preprint",
@@ -320,6 +420,28 @@
       "key_takeaway": "Models trained purely on ray-traced synthetic LiDAR beat parametric gap-fraction baselines on real DJI Zenmuse L2 forest scans.",
       "ai_summary": "Direct field measurement of forest Leaf Area Index (LAI) at stand scale remains practically impossible, forcing reliance on simplified gap-fraction approximations. Researchers paired procedural 3D tree meshes with the HELIOS++ ray-tracing laser simulator to train transfer-ready machine learning retrievers. Validated against real DJI Zenmuse L2 discrete-return UAV LiDAR in mixed temperate forest, synthetic-only models reached R² = 0.77 (vs. 0.59 baseline) and climbed to R² = 0.85 (RMSE 0.97) after local calibration.",
       "innovation_score": 96
+    },
+    {
+      "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+      "url": "https://arxiv.org/abs/2612.51029v1",
+      "source_name": "arXiv Preprint",
+      "source_domain": "arxiv.org",
+      "source_tier": "scientific",
+      "publication_type": "Preprint",
+      "authors": [
+        "Saqib Alam Ansari",
+        "Jaya Sreevalsan-Nair",
+        "Atef Abdrabou"
+      ],
+      "published_date": "2026-12-31",
+      "doi": "10.48550/arXiv.2612.51029",
+      "raw_abstract": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates the new feature without another image-encoder pass. ARISA is a lightweight model that attains foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries.",
+      "id": "4a2ce50e68d0",
+      "date_scraped": "2027-01-01",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively.",
+      "ai_summary": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB...",
+      "innovation_score": 95
     },
     {
       "title": "Hyperspectral Remote Sensing of Corn Nutrient Concentration Across Diverse Production Systems with Unmanned Aerial Vehicles",
@@ -816,6 +938,26 @@
       "key_takeaway": "Geometry-aware spatial surprise diffusion removes cast shadows from 4K low-altitude UAV imagery without bleaching dark surfaces.",
       "ai_summary": "Deep cast shadows in low-altitude remote sensing (LARS) degrade photogrammetric matching and land-cover segmentation, yet existing removers distort genuinely dark rooftops and asphalt or break at 4K resolution. Researchers release CCSR—over 11,000 aligned real-world urban shadow pairs covering 4.44 km²—and introduce GeoSurprise, a diffusion model guided by locally geometry-consistent illumination anomalies. Hierarchical Lab-space fusion restores full-resolution 4K imagery with consistent radiometry across UAV-SC and CCSR.",
       "innovation_score": 92
+    },
+    {
+      "title": "Heterogeneous Multi-Robot Air-Ground Collaborative SLAM",
+      "url": "https://arxiv.org/abs/2612.50084v1",
+      "source_name": "arXiv Preprint",
+      "source_domain": "arxiv.org",
+      "source_tier": "scientific",
+      "publication_type": "Preprint",
+      "authors": [
+        "Haichuan Li"
+      ],
+      "published_date": "2026-12-31",
+      "doi": "10.48550/arXiv.2612.50084",
+      "raw_abstract": "Aerial and ground robots explore scenes from complementary sides: UAVs cover large areas quickly and look over buildings and canopy, while UGVs move under the trees and along the facades. A team that combines them maps large sites faster and more completely than either kind of robot alone, provided that all robots build one global map. Collaborative SLAM merges the robots' maps through inter-robot loop closures, places that different robots recognize as the same. Between UAVs and UGVs this recognition is the hard part, because the same object looks entirely different from the two viewpoints: a tree is a crown from 25\\,m above and a trunk from the street, a building a roof for one robot and a facade for the other. The robots fail to agree that they have seen the same place, or agree on the wrong one, and a single wrong loop corrupts the shared map. We observe that, although the two views differ almost everywhere, they share the top layer of a scene: wherever a structure rises above the ground, the ground robot sees it from below and the UAV from above. \\name{} is a heterogeneous multi-robot collaborative LiDAR SLAM system built on this observation. Each robot runs its own local SLAM; every robot communicates with every other robot and searches its submaps for loops with a training-free detector that describes and verifies places by their top layer, on submaps of both robots, confirmed by the querying robot's neighboring keyframes; and one pose graph merges all robots, without any initial guess of their relative poses. In simulation and in real-world experiments, \\name{} finds inter-robot loops between UAVs and ground robots where existing place recognition finds almost none, and merges a team of two UAVs and two ground robots into one consistent map without a single wron",
+      "id": "3611b1aaf9aa",
+      "date_scraped": "2027-01-01",
+      "category": "lidar-photogrammetry",
+      "key_takeaway": "Aerial and ground robots explore scenes from complementary sides: UAVs cover large areas quickly and look over buildings and canopy, while UGVs move under...",
+      "ai_summary": "Aerial and ground robots explore scenes from complementary sides: UAVs cover large areas quickly and look over buildings and canopy, while UGVs move under the trees and along the facades. A team that combines them maps large sites faster and more completely than either kind of robot alone, provided that all robots build one global map. Collaborative SLAM merges the robots' maps through inter-robot loop closures, places that different robots recognize...",
+      "innovation_score": 91
     },
     {
       "title": "Near-Real-Time Automated Mapping of Wildfire Perimeters from Drone Thermal Imagery",
